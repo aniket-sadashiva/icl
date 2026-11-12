@@ -1,0 +1,121 @@
+{
+  "trained_task": "linear",
+  "evaluation_task": "linear",
+  "dimension": 5,
+  "checkpoint_step": 14000,
+  "checkpoint": "/scratch/aniketsadashiva/tmp/icl-2208.01066/diagnostic_paper_lr/checkpoint_latest.pt",
+  "paper_budget_complete": false,
+  "shift": "repeat",
+  "seed": 314159,
+  "bootstrap_trials": 100,
+  "ci": "90% percentile bootstrap",
+  "config": {
+    "task": "linear",
+    "dimension": 5,
+    "size": "tiny",
+    "steps": 20000,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "curriculum": false,
+    "curriculum_interval": 2000,
+    "seed": 0,
+    "sparsity": 3,
+    "hidden": 100,
+    "depth": 4,
+    "precision": "fp32",
+    "log_every": 1000,
+    "save_every": 1000,
+    "pool_functions": 0,
+    "pool_prompts": 0
+  },
+  "rows": [
+    {
+      "context": 0,
+      "estimators": {
+        "transformer": {
+          "mean": 0.787426460910865,
+          "ci90_low": 0.4879307353025979,
+          "ci90_high": 1.13805413088985,
+          "prompts": 32
+        },
+        "least_squares": {
+          "mean": 0.7773984347529375,
+          "ci90_low": 0.4817535910017168,
+          "ci90_high": 1.1462466490640508,
+          "prompts": 32
+        },
+        "knn": {
+          "mean": 0.7773984347529375,
+          "ci90_low": 0.4817535910017168,
+          "ci90_high": 1.1462466490640508,
+          "prompts": 32
+        },
+        "averaging": {
+          "mean": 0.7773984347529375,
+          "ci90_low": 0.4817535910017168,
+          "ci90_high": 1.1462466490640508,
+          "prompts": 32
+        }
+      }
+    },
+    {
+      "context": 5,
+      "estimators": {
+        "transformer": {
+          "mean": 0.02565005904921236,
+          "ci90_low": 0.014320483029749198,
+          "ci90_high": 0.03964128475675181,
+          "prompts": 32
+        },
+        "least_squares": {
+          "mean": 0.0,
+          "ci90_low": 0.0,
+          "ci90_high": 0.0,
+          "prompts": 32
+        },
+        "knn": {
+          "mean": 0.5544044544985809,
+          "ci90_low": 0.34766246192884864,
+          "ci90_high": 0.7816655803100728,
+          "prompts": 32
+        },
+        "averaging": {
+          "mean": 7.345712752639997,
+          "ci90_low": 1.4141527904767883,
+          "ci90_high": 14.402068818286379,
+          "prompts": 32
+        }
+      }
+    },
+    {
+      "context": 10,
+      "estimators": {
+        "transformer": {
+          "mean": 0.023709131595751387,
+          "ci90_low": 0.014004158480548767,
+          "ci90_high": 0.03308030642741926,
+          "prompts": 32
+        },
+        "least_squares": {
+          "mean": 1.0739890012762603e-15,
+          "ci90_low": 5.392084390993032e-16,
+          "ci90_high": 1.7850868591190074e-15,
+          "prompts": 32
+        },
+        "knn": {
+          "mean": 0.20758833115723974,
+          "ci90_low": 0.13072502557488405,
+          "ci90_high": 0.2891903387959246,
+          "prompts": 32
+        },
+        "averaging": {
+          "mean": 0.6211098954058798,
+          "ci90_low": 0.17341618013322205,
+          "ci90_high": 1.0725607303994138,
+          "prompts": 32
+        }
+      }
+    }
+  ],
+  "updated_unix": 1794243976.7073398
+}

@@ -1,0 +1,83 @@
+{
+  "checkpoint_step": 500000,
+  "seed": 48291,
+  "prompts": 1024,
+  "baseline_nmse": 0.3326262831687927,
+  "randomize_label_groups": {
+    "0:12": {
+      "nmse": 1.9091323614120483,
+      "prediction_change_nmse": 1.573402762413025
+    },
+    "12:40": {
+      "nmse": 0.4608766734600067,
+      "prediction_change_nmse": 0.12000250816345215
+    },
+    "0:6": {
+      "nmse": 1.4387716054916382,
+      "prediction_change_nmse": 1.0697259902954102
+    },
+    "6:12": {
+      "nmse": 1.2599276304244995,
+      "prediction_change_nmse": 0.961552619934082
+    },
+    "12:20": {
+      "nmse": 0.3701265752315521,
+      "prediction_change_nmse": 0.03312244638800621
+    },
+    "20:40": {
+      "nmse": 0.4221019744873047,
+      "prediction_change_nmse": 0.0851316973567009
+    }
+  },
+  "repeat_query_at_context_index": {
+    "0": 0.03396545723080635,
+    "5": 0.026630772277712822,
+    "10": 0.01283500250428915,
+    "11": 0.007323619909584522,
+    "12": 0.28206953406333923,
+    "13": 0.28644537925720215,
+    "15": 0.3235653340816498,
+    "20": 0.30166730284690857,
+    "30": 0.3042297959327698,
+    "39": 0.276480108499527
+  },
+  "restricted_least_squares": {
+    "10": {
+      "nmse": 0.5014917254447937,
+      "model_vs_fit_nmse": 0.17405705153942108
+    },
+    "11": {
+      "nmse": 0.4470602571964264,
+      "model_vs_fit_nmse": 0.13247597217559814
+    },
+    "12": {
+      "nmse": 0.4019850194454193,
+      "model_vs_fit_nmse": 0.08857530355453491
+    },
+    "12_plus_oracle_w0": {
+      "nmse": 0.3402934670448303,
+      "model_vs_fit_nmse": 0.0551571361720562
+    },
+    "13": {
+      "nmse": 0.3448781371116638,
+      "model_vs_fit_nmse": 0.10859692096710205
+    },
+    "14": {
+      "nmse": 0.3046942353248596,
+      "model_vs_fit_nmse": 0.13945181667804718
+    },
+    "15": {
+      "nmse": 0.24052028357982635,
+      "model_vs_fit_nmse": 0.16760006546974182
+    },
+    "20": {
+      "nmse": 1.140310956770918e-09,
+      "model_vs_fit_nmse": 0.3326258361339569
+    },
+    "40": {
+      "nmse": 1.1157784596163133e-14,
+      "model_vs_fit_nmse": 0.3326262831687927
+    }
+  }
+}
+TOP_QUERY_LABEL_HEADS [{"layer": 3, "head": 0, "last_query_top_tokens": [21, 19, 54, 73, 38], "top_weights": [0.9938747882843018, 0.004981278907507658, 0.00029499884112738073, 5.2316921937745064e-05, 4.803137926501222e-05], "last_query_mass_first12_labels": 0.9988742470741272, "last_query_mass_later_labels": 0.0006248335121199489, "label_to_paired_input_attention": 0.0112149054184556}, {"layer": 2, "head": 6, "last_query_top_tokens": [7, 5, 9, 3, 1], "top_weights": [0.39288023114204407, 0.20847372710704803, 0.19472427666187286, 0.07500933110713959, 0.028077382594347], "last_query_mass_first12_labels": 0.931834876537323, "last_query_mass_later_labels": 0.0023576351813971996, "label_to_paired_input_attention": 0.009296240285038948}, {"layer": 8, "head": 5, "last_query_top_tokens": [9, 11, 7, 5, 13], "top_weights": [0.22325670719146729, 0.17956851422786713, 0.1779601275920868, 0.14787542819976807, 0.05781952664256096], "last_query_mass_first12_labels": 0.9109418392181396, "last_query_mass_later_labels": 0.003944206517189741, "label_to_paired_input_attention": 0.015720343217253685}, {"layer": 6, "head": 4, "last_query_top_tokens": [17, 13, 15, 11, 9], "top_weights": [0.20809638500213623, 0.16784554719924927, 0.1454722285270691, 0.12668602168560028, 0.06482028216123581], "last_query_mass_first12_labels": 0.9052058458328247, "last_query_mass_later_labels": 0.01649508997797966, "label_to_paired_input_attention": 0.020404279232025146}, {"layer": 6, "head": 6, "last_query_top_tokens": [5, 3, 1, 9, 0], "top_weights": [0.46940603852272034, 0.18738801777362823, 0.09724034368991852, 0.08886818587779999, 0.06870776414871216], "last_query_mass_first12_labels": 0.9016273021697998, "last_query_mass_later_labels": 0.0019350122893229127, "label_to_paired_input_attention": 0.01162573043256998}, {"layer": 2, "head": 5, "last_query_top_tokens": [3, 2, 5, 1, 7], "top_weights": [0.8684629201889038, 0.1076764389872551, 0.008368796668946743, 0.00618915306404233, 0.003636195557191968], "last_query_mass_first12_labels": 0.8874459266662598, "last_query_mass_later_labels": 0.0007014716393314302, "label_to_paired_input_attention": 0.011720659211277962}, {"layer": 3, "head": 2, "last_query_top_tokens": [5, 4, 7, 3, 0], "top_weights": [0.673772931098938, 0.12655960023403168, 0.05730817839503288, 0.043399468064308167, 0.0232415609061718], "last_query_mass_first12_labels": 0.8227691650390625, "last_query_mass_later_labels": 0.0035987822338938713, "label_to_paired_input_attention": 0.01985452137887478}, {"layer": 4, "head": 3, "last_query_top_tokens": [7, 9, 3, 5, 0], "top_weights": [0.4207282066345215, 0.11969985067844391, 0.09187807887792587, 0.08739541471004486, 0.06965339183807373], "last_query_mass_first12_labels": 0.8114475607872009, "last_query_mass_later_labels": 0.005973179824650288, "label_to_paired_input_attention": 0.017796456813812256}, {"layer": 9, "head": 5, "last_query_top_tokens": [15, 17, 19, 13, 0], "top_weights": [0.16226661205291748, 0.15980422496795654, 0.13292887806892395, 0.13112272322177887, 0.061126481741666794], "last_query_mass_first12_labels": 0.8089509010314941, "last_query_mass_later_labels": 0.02526271715760231, "label_to_paired_input_attention": 0.020999152213335037}, {"layer": 9, "head": 2, "last_query_top_tokens": [17, 13, 15, 11, 0], "top_weights": [0.24236108362674713, 0.19171969592571259, 0.12922540307044983, 0.06210293248295784, 0.05849094316363335], "last_query_mass_first12_labels": 0.8082630634307861, "last_query_mass_later_labels": 0.019064299762248993, "label_to_paired_input_attention": 0.02527446113526821}, {"layer": 7, "head": 7, "last_query_top_tokens": [17, 15, 19, 13, 11], "top_weights": [0.13456885516643524, 0.13416536152362823, 0.1304991990327835, 0.09468410909175873, 0.08386153727769852], "last_query_mass_first12_labels": 0.8029713034629822, "last_query_mass_later_labels": 0.032134294509887695, "label_to_paired_input_attention": 0.03321859613060951}, {"layer": 2, "head": 2, "last_query_top_tokens": [1, 0, 3, 2, 5], "top_weights": [0.6521894931793213, 0.1725146621465683, 0.12564495205879211, 0.036288052797317505, 0.007398461923003197], "last_query_mass_first12_labels": 0.7884202599525452, "last_query_mass_later_labels": 0.0005594567628577352, "label_to_paired_input_attention": 0.005006260238587856}]

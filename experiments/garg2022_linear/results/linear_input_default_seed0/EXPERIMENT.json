@@ -1,0 +1,33 @@
+{
+  "experiment_id": "linear_input_default_seed0",
+  "variant": "input_default",
+  "diagnostic_variant": "Only read_in initialization changed to nn.Linear defaults, seed 9281; paper curriculum unchanged.",
+  "projection_seed": 9281,
+  "training_seed": 0,
+  "source_checkpoint": "/scratch/aniketsadashiva/icl-paper-reproduction/results/investigation_20261109/curriculum_input_default_10k/checkpoint_latest.pt",
+  "source_checkpoint_sha256": "2ac8d5a1254eeb81c1dc4f8f35f6561638ce814e0a889d98fdcaff947a0254ee",
+  "resumed_from_step": 10000,
+  "target_steps": 500000,
+  "created_unix": 1794264360.0626621,
+  "initialization": {
+    "read_in": "torch.nn.Linear(20, 256) default weight and bias initialization, seed 9281",
+    "backbone_and_read_out": "Unchanged from the original experiment",
+    "protocol_override": "Replaces only the numeric input projection initialization assumption in PROTOCOL.md"
+  },
+  "source_experiment": {
+    "variant": "input_default",
+    "projection_seed": 9281,
+    "additional_training_updates": 10000,
+    "reference": "results/linear_seed0/training/checkpoint_step_10000.pt",
+    "scope": "Matched original backbone seed, data seed, optimizer and curriculum; input projection initialization only differs. This is not a full-budget reproduction."
+  },
+  "source_hashes": {
+    "icl/model.py": "fbd6566fce013ccdf1105e4b71bd6e39e4eefeaad11cebff5178296be061e814",
+    "icl/train.py": "dd368786c34612c89c6570dab9d70ab3e6f9935897268e45e7351d1d92dfe3f2",
+    "icl/run_linear.py": "15111042a0c3605ad506b6f05a2bd87a321d530e24f9b4e3b667e6e67d856b8a",
+    "icl/evaluate.py": "36fff9dea68e35c77fc579075f268aa85758fd28882366a3a77b074e88e5512b",
+    "icl/analyze.py": "06efc4a945e3792545fc44bc3b1c96ed2bf53462003ae66d84cec7136f75284e"
+  },
+  "runtime_log": "/scratch/aniketsadashiva/tmp/icl-2208.01066/input_default_pipeline.log",
+  "scope": "One seed, standard d=20 linear regression, original 500k budget and curriculum; full IID, shifts and gradient analyses."
+}

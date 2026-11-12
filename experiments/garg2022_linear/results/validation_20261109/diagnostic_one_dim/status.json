@@ -1,0 +1,7 @@
+{
+  "status": "trained",
+  "step": 1000,
+  "total_steps": 1000,
+  "checkpoint": "/scratch/aniketsadashiva/tmp/icl-2208.01066/diagnostic_one_dim/checkpoint_latest.pt",
+  "updated_unix": 1794243896.985762
+}

@@ -1,0 +1,8 @@
+{
+  "python": "3.11.5",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "device": "cpu",
+  "parameters": 150657,
+  "authors_code_accessed": false
+}

@@ -1,0 +1,6 @@
+{"step": 500, "active_dimension": 5, "points": 11, "loss": 4.988303184509277, "normalizer": 5.0, "seconds_per_step": 0.006387168699875474, "remaining_hours": 0.004435533819357968}
+{"step": 1000, "active_dimension": 5, "points": 11, "loss": 5.0642619132995605, "normalizer": 5.0, "seconds_per_step": 0.006407497731968761, "remaining_hours": 0.0035597209622048667}
+{"step": 1500, "active_dimension": 5, "points": 11, "loss": 5.020017147064209, "normalizer": 5.0, "seconds_per_step": 0.005652312727645039, "remaining_hours": 0.0023551303031854333}
+{"step": 2000, "active_dimension": 5, "points": 11, "loss": 4.984623432159424, "normalizer": 5.0, "seconds_per_step": 0.004440763304010034, "remaining_hours": 0.0012335453622250093}
+{"step": 2500, "active_dimension": 5, "points": 11, "loss": 4.985878944396973, "normalizer": 5.0, "seconds_per_step": 0.004581993428990245, "remaining_hours": 0.0006363879762486452}
+{"step": 3000, "active_dimension": 5, "points": 11, "loss": 4.998492240905762, "normalizer": 5.0, "seconds_per_step": 0.004469669234007597, "remaining_hours": 0.0}

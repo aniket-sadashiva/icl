@@ -1,0 +1,26 @@
+{
+  "status": "complete",
+  "detail": "500,000 updates, held-out learning curves, all specified shifts, and gradient probes completed.",
+  "pid": 1378379,
+  "started_unix": 1794264395.9003701,
+  "updated_unix": 1794279613.3401215,
+  "config": {
+    "task": "linear",
+    "dimension": 20,
+    "size": "standard",
+    "steps": 500000,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "curriculum": true,
+    "curriculum_interval": 2000,
+    "seed": 0,
+    "sparsity": 3,
+    "hidden": 100,
+    "depth": 4,
+    "precision": "fp32",
+    "log_every": 100,
+    "save_every": 10000,
+    "pool_functions": 0,
+    "pool_prompts": 0
+  }
+}

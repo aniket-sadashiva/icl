@@ -1,0 +1,4 @@
+{"preflight": "passed", "checkpoint_step": 10000, "root": "/scratch/aniketsadashiva/tmp/icl-2208.01066/archive-validation-20261111-6lawn_g_/runs/continuation_preflight", "source_sha256": "2ac8d5a1254eeb81c1dc4f8f35f6561638ce814e0a889d98fdcaff947a0254ee", "optimizer_steps": [10000]}
+{"shift": "iid", "context": 20, "transformer_error": 0.025635307304815523}
+{"shift": "iid", "context": 40, "transformer_error": 0.0005229857856596835}
+Archived errors reproduced exactly at k=20 and k=40 for all four estimators.

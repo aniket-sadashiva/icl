@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "independent-icl-reproduction"
+version = "0.1.0"
+description = "Independent paper-only reproduction of arXiv:2208.01066"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.2", "numpy>=1.24", "matplotlib>=3.7", "scikit-learn>=1.2"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+boosting = ["xgboost>=1.7"]
+
+[tool.setuptools.packages.find]
+include = ["icl*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

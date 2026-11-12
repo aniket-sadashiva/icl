@@ -1,0 +1,7 @@
+{
+  "transformers_version": "4.53.2",
+  "forward_max_abs_difference": 1.1102230246251565e-16,
+  "input_gradient_max_abs_difference": 2.7755575615628914e-17,
+  "label_gradient_max_abs_difference": 2.3852447794681098e-18,
+  "scope": "Tiny dimensions, identical weights, CPU float64, eager GPT-2 versus PyTorch SDPA; no pretrained weights."
+}

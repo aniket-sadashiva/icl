@@ -1,0 +1,7 @@
+{
+  "status": "trained",
+  "step": 20000,
+  "total_steps": 20000,
+  "checkpoint": "/scratch/aniketsadashiva/tmp/icl-2208.01066/diagnostic_paper_lr/checkpoint_latest.pt",
+  "updated_unix": 1794243986.8055022
+}

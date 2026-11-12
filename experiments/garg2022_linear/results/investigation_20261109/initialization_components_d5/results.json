@@ -1,0 +1,100 @@
+{
+  "scope": "Fixed d=5, 11 points, standard 12-layer model with 20 input slots; same backbone, data and Adam settings. Only initialization differs. This is a diagnostic, not a paper replication.",
+  "steps": 2000,
+  "variants": [
+    "scale_only",
+    "bias_only"
+  ],
+  "model_seed": 0,
+  "data_seed": 10000,
+  "projection_seed": 9281,
+  "evaluations": [
+    {
+      "step": 0,
+      "seconds": 2.5704503059387207e-06,
+      "variants": {
+        "scale_only": {
+          "last_nmse": 1.1052225828170776,
+          "all_positions_raw_mse": 5.112619400024414
+        },
+        "bias_only": {
+          "last_nmse": 1.075238585472107,
+          "all_positions_raw_mse": 5.023231506347656
+        }
+      }
+    },
+    {
+      "step": 500,
+      "seconds": 25.23881946783513,
+      "variants": {
+        "scale_only": {
+          "last_nmse": 0.5667739510536194,
+          "all_positions_raw_mse": 3.276968002319336
+        },
+        "bias_only": {
+          "last_nmse": 1.0657250881195068,
+          "all_positions_raw_mse": 4.997776031494141
+        }
+      }
+    },
+    {
+      "step": 1000,
+      "seconds": 50.24515876267105,
+      "variants": {
+        "scale_only": {
+          "last_nmse": 0.24240703880786896,
+          "all_positions_raw_mse": 2.3125648498535156
+        },
+        "bias_only": {
+          "last_nmse": 1.0681012868881226,
+          "all_positions_raw_mse": 5.007317066192627
+        }
+      }
+    },
+    {
+      "step": 2000,
+      "seconds": 100.76993181556463,
+      "variants": {
+        "scale_only": {
+          "last_nmse": 0.09095572680234909,
+          "all_positions_raw_mse": 1.8617963790893555
+        },
+        "bias_only": {
+          "last_nmse": 0.8974491357803345,
+          "all_positions_raw_mse": 4.31695556640625
+        }
+      }
+    }
+  ],
+  "training_windows": [
+    {
+      "step": 500,
+      "training_loss": {
+        "scale_only": 4.488344192504883,
+        "bias_only": 5.012929916381836
+      }
+    },
+    {
+      "step": 1000,
+      "training_loss": {
+        "scale_only": 2.773272752761841,
+        "bias_only": 5.02511739730835
+      }
+    },
+    {
+      "step": 1500,
+      "training_loss": {
+        "scale_only": 2.1465988159179688,
+        "bias_only": 5.017789363861084
+      }
+    },
+    {
+      "step": 2000,
+      "training_loss": {
+        "scale_only": 1.9320515394210815,
+        "bias_only": 4.65604305267334
+      }
+    }
+  ],
+  "status": "complete"
+}

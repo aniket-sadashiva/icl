@@ -1,0 +1,19 @@
+{
+  "task": "linear",
+  "dimension": 5,
+  "size": "tiny",
+  "steps": 3000,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "curriculum": false,
+  "curriculum_interval": 2000,
+  "seed": 0,
+  "sparsity": 3,
+  "hidden": 100,
+  "depth": 4,
+  "precision": "fp32",
+  "log_every": 500,
+  "save_every": 500,
+  "pool_functions": 0,
+  "pool_prompts": 0
+}

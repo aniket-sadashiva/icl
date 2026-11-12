@@ -1,0 +1,8 @@
+# Direct package versions used on Armada; Python 3.11.5, A100, CUDA 12.8.
+# Use the CUDA 12.8 PyTorch build to match torch 2.9.1+cu128 exactly.
+torch==2.9.1
+numpy==1.26.4
+matplotlib==3.10.3
+scikit-learn==1.2.2
+pytest==7.4.0
+transformers==4.53.2

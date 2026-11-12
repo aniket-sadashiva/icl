@@ -1,0 +1,7 @@
+{
+  "variant": "input_default",
+  "projection_seed": 9281,
+  "additional_training_updates": 10000,
+  "reference": "results/linear_seed0/training/checkpoint_step_10000.pt",
+  "scope": "Matched original backbone seed, data seed, optimizer and curriculum; input projection initialization only differs. This is not a full-budget reproduction."
+}

@@ -1,0 +1,7 @@
+{
+  "status": "paused",
+  "step": 10000,
+  "total_steps": 500000,
+  "checkpoint": "/scratch/aniketsadashiva/icl-paper-reproduction/results/investigation_20261109/curriculum_input_default_10k/checkpoint_latest.pt",
+  "updated_unix": 1794260733.4376297
+}

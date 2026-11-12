@@ -1,0 +1,26 @@
+[
+  {
+    "through_step": 500,
+    "original_run_loss": 4.899806118011474,
+    "diagnostic_repeat_loss": 4.899806976318359,
+    "abs_difference": 8.583068851208964e-07
+  },
+  {
+    "through_step": 1000,
+    "original_run_loss": 4.514396095275879,
+    "diagnostic_repeat_loss": 4.514396667480469,
+    "abs_difference": 5.722045894884786e-07
+  },
+  {
+    "through_step": 1500,
+    "original_run_loss": 4.295940780639649,
+    "diagnostic_repeat_loss": 4.295941352844238,
+    "abs_difference": 5.722045894884786e-07
+  },
+  {
+    "through_step": 2000,
+    "original_run_loss": 4.250982570648193,
+    "diagnostic_repeat_loss": 4.250982761383057,
+    "abs_difference": 1.9073486345888568e-07
+  }
+]

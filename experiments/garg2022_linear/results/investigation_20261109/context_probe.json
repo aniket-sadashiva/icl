@@ -1,0 +1,2100 @@
+{
+  "checkpoint_step": 500000,
+  "seed": 48291,
+  "prompts": 1024,
+  "baseline_nmse": 0.3326262831687927,
+  "randomize_label_groups": {
+    "0:12": {
+      "nmse": 1.9091323614120483,
+      "prediction_change_nmse": 1.573402762413025
+    },
+    "12:40": {
+      "nmse": 0.4608766734600067,
+      "prediction_change_nmse": 0.12000250816345215
+    },
+    "0:6": {
+      "nmse": 1.4387716054916382,
+      "prediction_change_nmse": 1.0697259902954102
+    },
+    "6:12": {
+      "nmse": 1.2599276304244995,
+      "prediction_change_nmse": 0.961552619934082
+    },
+    "12:20": {
+      "nmse": 0.3701265752315521,
+      "prediction_change_nmse": 0.03312244638800621
+    },
+    "20:40": {
+      "nmse": 0.4221019744873047,
+      "prediction_change_nmse": 0.0851316973567009
+    }
+  },
+  "repeat_query_at_context_index": {
+    "0": 0.03396545723080635,
+    "5": 0.026630772277712822,
+    "10": 0.01283500250428915,
+    "11": 0.007323619909584522,
+    "12": 0.28206953406333923,
+    "13": 0.28644537925720215,
+    "15": 0.3235653340816498,
+    "20": 0.30166730284690857,
+    "30": 0.3042297959327698,
+    "39": 0.276480108499527
+  },
+  "restricted_least_squares": {
+    "10": {
+      "nmse": 0.5014917254447937,
+      "model_vs_fit_nmse": 0.17405705153942108
+    },
+    "11": {
+      "nmse": 0.4470602571964264,
+      "model_vs_fit_nmse": 0.13247597217559814
+    },
+    "12": {
+      "nmse": 0.4019850194454193,
+      "model_vs_fit_nmse": 0.08857530355453491
+    },
+    "12_plus_oracle_w0": {
+      "nmse": 0.3402934670448303,
+      "model_vs_fit_nmse": 0.0551571361720562
+    },
+    "13": {
+      "nmse": 0.3448781371116638,
+      "model_vs_fit_nmse": 0.10859692096710205
+    },
+    "14": {
+      "nmse": 0.3046942353248596,
+      "model_vs_fit_nmse": 0.13945181667804718
+    },
+    "15": {
+      "nmse": 0.24052028357982635,
+      "model_vs_fit_nmse": 0.16760006546974182
+    },
+    "20": {
+      "nmse": 1.140310956770918e-09,
+      "model_vs_fit_nmse": 0.3326258361339569
+    },
+    "40": {
+      "nmse": 1.1157784596163133e-14,
+      "model_vs_fit_nmse": 0.3326262831687927
+    }
+  },
+  "attention_heads": [
+    {
+      "layer": 0,
+      "head": 0,
+      "last_query_top_tokens": [
+        3,
+        7,
+        1,
+        5,
+        0
+      ],
+      "top_weights": [
+        0.08411546796560287,
+        0.07534854859113693,
+        0.07219985872507095,
+        0.06139499694108963,
+        0.057765379548072815
+      ],
+      "last_query_mass_first12_labels": 0.38410869240760803,
+      "last_query_mass_later_labels": 0.13019999861717224,
+      "label_to_paired_input_attention": 0.03547593578696251
+    },
+    {
+      "layer": 0,
+      "head": 1,
+      "last_query_top_tokens": [
+        1,
+        8,
+        22,
+        5,
+        9
+      ],
+      "top_weights": [
+        0.3495326340198517,
+        0.3393056094646454,
+        0.14779019355773926,
+        0.14392626285552979,
+        0.004719400778412819
+      ],
+      "last_query_mass_first12_labels": 0.5011397004127502,
+      "last_query_mass_later_labels": 0.0004923673695884645,
+      "label_to_paired_input_attention": 0.013260358944535255
+    },
+    {
+      "layer": 0,
+      "head": 2,
+      "last_query_top_tokens": [
+        0,
+        1,
+        7,
+        5,
+        18
+      ],
+      "top_weights": [
+        0.6517130136489868,
+        0.32908788323402405,
+        0.00841354951262474,
+        0.005141543690115213,
+        0.0010369630763307214
+      ],
+      "last_query_mass_first12_labels": 0.3440946936607361,
+      "last_query_mass_later_labels": 0.0002079509140457958,
+      "label_to_paired_input_attention": 0.01633623242378235
+    },
+    {
+      "layer": 0,
+      "head": 3,
+      "last_query_top_tokens": [
+        1,
+        6,
+        18,
+        0,
+        5
+      ],
+      "top_weights": [
+        0.34275734424591064,
+        0.23409268260002136,
+        0.14626961946487427,
+        0.09748150408267975,
+        0.09146733582019806
+      ],
+      "last_query_mass_first12_labels": 0.46542906761169434,
+      "last_query_mass_later_labels": 0.008741581812500954,
+      "label_to_paired_input_attention": 0.01794380508363247
+    },
+    {
+      "layer": 0,
+      "head": 4,
+      "last_query_top_tokens": [
+        2,
+        3,
+        80,
+        9,
+        7
+      ],
+      "top_weights": [
+        0.5102136135101318,
+        0.4820026457309723,
+        0.0008880709065124393,
+        0.0004301265289541334,
+        0.00038229129859246314
+      ],
+      "last_query_mass_first12_labels": 0.48338666558265686,
+      "last_query_mass_later_labels": 0.001834379741922021,
+      "label_to_paired_input_attention": 0.031294215470552444
+    },
+    {
+      "layer": 0,
+      "head": 5,
+      "last_query_top_tokens": [
+        12,
+        1,
+        14,
+        5,
+        20
+      ],
+      "top_weights": [
+        0.24115268886089325,
+        0.22822871804237366,
+        0.17098288238048553,
+        0.1519140750169754,
+        0.13160274922847748
+      ],
+      "last_query_mass_first12_labels": 0.40973177552223206,
+      "last_query_mass_later_labels": 0.002615162171423435,
+      "label_to_paired_input_attention": 0.02140193060040474
+    },
+    {
+      "layer": 0,
+      "head": 6,
+      "last_query_top_tokens": [
+        4,
+        5,
+        80,
+        0,
+        22
+      ],
+      "top_weights": [
+        0.5227454304695129,
+        0.4678206443786621,
+        0.0007826931541785598,
+        0.00035632698563858867,
+        0.00034632213646546006
+      ],
+      "last_query_mass_first12_labels": 0.46952173113822937,
+      "last_query_mass_later_labels": 0.0024686423130333424,
+      "label_to_paired_input_attention": 0.03647783398628235
+    },
+    {
+      "layer": 0,
+      "head": 7,
+      "last_query_top_tokens": [
+        10,
+        7,
+        16,
+        9,
+        8
+      ],
+      "top_weights": [
+        0.27309650182724,
+        0.2296464741230011,
+        0.22905439138412476,
+        0.2162925750017166,
+        0.009380454197525978
+      ],
+      "last_query_mass_first12_labels": 0.46415090560913086,
+      "last_query_mass_later_labels": 0.0034168679267168045,
+      "label_to_paired_input_attention": 0.039333734661340714
+    },
+    {
+      "layer": 1,
+      "head": 0,
+      "last_query_top_tokens": [
+        4,
+        5,
+        7,
+        9,
+        0
+      ],
+      "top_weights": [
+        0.6251295208930969,
+        0.2618440091609955,
+        0.03162464126944542,
+        0.01771456189453602,
+        0.012670546770095825
+      ],
+      "last_query_mass_first12_labels": 0.3353138267993927,
+      "last_query_mass_later_labels": 0.006966799963265657,
+      "label_to_paired_input_attention": 0.04372066259384155
+    },
+    {
+      "layer": 1,
+      "head": 1,
+      "last_query_top_tokens": [
+        73,
+        77,
+        79,
+        75,
+        55
+      ],
+      "top_weights": [
+        0.017638958990573883,
+        0.017585400491952896,
+        0.017457984387874603,
+        0.017400454729795456,
+        0.017341354861855507
+      ],
+      "last_query_mass_first12_labels": 0.0798058956861496,
+      "last_query_mass_later_labels": 0.473230242729187,
+      "label_to_paired_input_attention": 0.06324420869350433
+    },
+    {
+      "layer": 1,
+      "head": 2,
+      "last_query_top_tokens": [
+        2,
+        3,
+        5,
+        1,
+        7
+      ],
+      "top_weights": [
+        0.5520086884498596,
+        0.3449524939060211,
+        0.037914834916591644,
+        0.028927218168973923,
+        0.015528509393334389
+      ],
+      "last_query_mass_first12_labels": 0.4297666549682617,
+      "last_query_mass_later_labels": 0.002239211928099394,
+      "label_to_paired_input_attention": 0.019910741597414017
+    },
+    {
+      "layer": 1,
+      "head": 3,
+      "last_query_top_tokens": [
+        2,
+        3,
+        1,
+        5,
+        7
+      ],
+      "top_weights": [
+        0.5541141033172607,
+        0.36214226484298706,
+        0.02697817049920559,
+        0.02264653891324997,
+        0.011812576092779636
+      ],
+      "last_query_mass_first12_labels": 0.42543816566467285,
+      "last_query_mass_later_labels": 0.002727146726101637,
+      "label_to_paired_input_attention": 0.02253648079931736
+    },
+    {
+      "layer": 1,
+      "head": 4,
+      "last_query_top_tokens": [
+        2,
+        4,
+        3,
+        5,
+        7
+      ],
+      "top_weights": [
+        0.9713157415390015,
+        0.009189864620566368,
+        0.008512917906045914,
+        0.00683347973972559,
+        0.0014708902454003692
+      ],
+      "last_query_mass_first12_labels": 0.017677463591098785,
+      "last_query_mass_later_labels": 0.0005202390602789819,
+      "label_to_paired_input_attention": 0.032507892698049545
+    },
+    {
+      "layer": 1,
+      "head": 5,
+      "last_query_top_tokens": [
+        2,
+        3,
+        0,
+        5,
+        1
+      ],
+      "top_weights": [
+        0.5196366906166077,
+        0.16147802770137787,
+        0.12494724988937378,
+        0.05106277018785477,
+        0.033470939844846725
+      ],
+      "last_query_mass_first12_labels": 0.2893843948841095,
+      "last_query_mass_later_labels": 0.02181558683514595,
+      "label_to_paired_input_attention": 0.03988117352128029
+    },
+    {
+      "layer": 1,
+      "head": 6,
+      "last_query_top_tokens": [
+        14,
+        15,
+        12,
+        16,
+        17
+      ],
+      "top_weights": [
+        0.03380362689495087,
+        0.026337359100580215,
+        0.025075113400816917,
+        0.02491917833685875,
+        0.024488301947712898
+      ],
+      "last_query_mass_first12_labels": 0.15837639570236206,
+      "last_query_mass_later_labels": 0.306835412979126,
+      "label_to_paired_input_attention": 0.13560543954372406
+    },
+    {
+      "layer": 1,
+      "head": 7,
+      "last_query_top_tokens": [
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "top_weights": [
+        0.4187062680721283,
+        0.3794068396091461,
+        0.10313589870929718,
+        0.04945332556962967,
+        0.03669343888759613
+      ],
+      "last_query_mass_first12_labels": 0.5404564142227173,
+      "last_query_mass_later_labels": 0.000367282482329756,
+      "label_to_paired_input_attention": 0.016124745830893517
+    },
+    {
+      "layer": 2,
+      "head": 0,
+      "last_query_top_tokens": [
+        4,
+        5,
+        0,
+        2,
+        3
+      ],
+      "top_weights": [
+        0.5673390030860901,
+        0.2881265878677368,
+        0.03717845678329468,
+        0.03598014637827873,
+        0.02440844103693962
+      ],
+      "last_query_mass_first12_labels": 0.34967583417892456,
+      "last_query_mass_later_labels": 0.002613391960039735,
+      "label_to_paired_input_attention": 0.050020813941955566
+    },
+    {
+      "layer": 2,
+      "head": 1,
+      "last_query_top_tokens": [
+        4,
+        5,
+        7,
+        6,
+        9
+      ],
+      "top_weights": [
+        0.8245555758476257,
+        0.14024268090724945,
+        0.009041463024914265,
+        0.0046657477505505085,
+        0.003988118376582861
+      ],
+      "last_query_mass_first12_labels": 0.15974782407283783,
+      "last_query_mass_later_labels": 0.0012736496282741427,
+      "label_to_paired_input_attention": 0.03949592262506485
+    },
+    {
+      "layer": 2,
+      "head": 2,
+      "last_query_top_tokens": [
+        1,
+        0,
+        3,
+        2,
+        5
+      ],
+      "top_weights": [
+        0.6521894931793213,
+        0.1725146621465683,
+        0.12564495205879211,
+        0.036288052797317505,
+        0.007398461923003197
+      ],
+      "last_query_mass_first12_labels": 0.7884202599525452,
+      "last_query_mass_later_labels": 0.0005594567628577352,
+      "label_to_paired_input_attention": 0.005006260238587856
+    },
+    {
+      "layer": 2,
+      "head": 3,
+      "last_query_top_tokens": [
+        18,
+        19,
+        0,
+        1,
+        2
+      ],
+      "top_weights": [
+        0.7176439762115479,
+        0.040424250066280365,
+        0.03597243130207062,
+        0.029439635574817657,
+        0.011438805609941483
+      ],
+      "last_query_mass_first12_labels": 0.10546006262302399,
+      "last_query_mass_later_labels": 0.019804853945970535,
+      "label_to_paired_input_attention": 0.05344850569963455
+    },
+    {
+      "layer": 2,
+      "head": 4,
+      "last_query_top_tokens": [
+        5,
+        4,
+        7,
+        3,
+        1
+      ],
+      "top_weights": [
+        0.6347777247428894,
+        0.27428048849105835,
+        0.029381712898612022,
+        0.017982270568609238,
+        0.009243091568350792
+      ],
+      "last_query_mass_first12_labels": 0.7007945775985718,
+      "last_query_mass_later_labels": 0.0012267529964447021,
+      "label_to_paired_input_attention": 0.02454547956585884
+    },
+    {
+      "layer": 2,
+      "head": 5,
+      "last_query_top_tokens": [
+        3,
+        2,
+        5,
+        1,
+        7
+      ],
+      "top_weights": [
+        0.8684629201889038,
+        0.1076764389872551,
+        0.008368796668946743,
+        0.00618915306404233,
+        0.003636195557191968
+      ],
+      "last_query_mass_first12_labels": 0.8874459266662598,
+      "last_query_mass_later_labels": 0.0007014716393314302,
+      "label_to_paired_input_attention": 0.011720659211277962
+    },
+    {
+      "layer": 2,
+      "head": 6,
+      "last_query_top_tokens": [
+        7,
+        5,
+        9,
+        3,
+        1
+      ],
+      "top_weights": [
+        0.39288023114204407,
+        0.20847372710704803,
+        0.19472427666187286,
+        0.07500933110713959,
+        0.028077382594347
+      ],
+      "last_query_mass_first12_labels": 0.931834876537323,
+      "last_query_mass_later_labels": 0.0023576351813971996,
+      "label_to_paired_input_attention": 0.009296240285038948
+    },
+    {
+      "layer": 2,
+      "head": 7,
+      "last_query_top_tokens": [
+        73,
+        79,
+        77,
+        75,
+        71
+      ],
+      "top_weights": [
+        0.03001629002392292,
+        0.029682323336601257,
+        0.02958228439092636,
+        0.029134485870599747,
+        0.028625354170799255
+      ],
+      "last_query_mass_first12_labels": 0.010728353634476662,
+      "last_query_mass_later_labels": 0.6103078722953796,
+      "label_to_paired_input_attention": 0.09622099250555038
+    },
+    {
+      "layer": 3,
+      "head": 0,
+      "last_query_top_tokens": [
+        21,
+        19,
+        54,
+        73,
+        38
+      ],
+      "top_weights": [
+        0.9938747882843018,
+        0.004981278907507658,
+        0.00029499884112738073,
+        5.2316921937745064e-05,
+        4.803137926501222e-05
+      ],
+      "last_query_mass_first12_labels": 0.9988742470741272,
+      "last_query_mass_later_labels": 0.0006248335121199489,
+      "label_to_paired_input_attention": 0.0112149054184556
+    },
+    {
+      "layer": 3,
+      "head": 1,
+      "last_query_top_tokens": [
+        10,
+        11,
+        9,
+        7,
+        8
+      ],
+      "top_weights": [
+        0.3284904658794403,
+        0.14206534624099731,
+        0.1277208924293518,
+        0.08772557228803635,
+        0.07835045456886292
+      ],
+      "last_query_mass_first12_labels": 0.5000284910202026,
+      "last_query_mass_later_labels": 0.0083485571667552,
+      "label_to_paired_input_attention": 0.09131965786218643
+    },
+    {
+      "layer": 3,
+      "head": 2,
+      "last_query_top_tokens": [
+        5,
+        4,
+        7,
+        3,
+        0
+      ],
+      "top_weights": [
+        0.673772931098938,
+        0.12655960023403168,
+        0.05730817839503288,
+        0.043399468064308167,
+        0.0232415609061718
+      ],
+      "last_query_mass_first12_labels": 0.8227691650390625,
+      "last_query_mass_later_labels": 0.0035987822338938713,
+      "label_to_paired_input_attention": 0.01985452137887478
+    },
+    {
+      "layer": 3,
+      "head": 3,
+      "last_query_top_tokens": [
+        2,
+        3,
+        1,
+        0,
+        5
+      ],
+      "top_weights": [
+        0.6735729575157166,
+        0.2820948362350464,
+        0.022760450839996338,
+        0.012397044338285923,
+        0.003270407672971487
+      ],
+      "last_query_mass_first12_labels": 0.3098961412906647,
+      "last_query_mass_later_labels": 0.0008830179576762021,
+      "label_to_paired_input_attention": 0.026006458327174187
+    },
+    {
+      "layer": 3,
+      "head": 4,
+      "last_query_top_tokens": [
+        6,
+        7,
+        5,
+        9,
+        3
+      ],
+      "top_weights": [
+        0.5148485898971558,
+        0.17847856879234314,
+        0.12080886960029602,
+        0.06222858279943466,
+        0.02485356666147709
+      ],
+      "last_query_mass_first12_labels": 0.4324185252189636,
+      "last_query_mass_later_labels": 0.00610219594091177,
+      "label_to_paired_input_attention": 0.026670068502426147
+    },
+    {
+      "layer": 3,
+      "head": 5,
+      "last_query_top_tokens": [
+        1,
+        0,
+        3,
+        5,
+        2
+      ],
+      "top_weights": [
+        0.5383663177490234,
+        0.19526435434818268,
+        0.12861110270023346,
+        0.05491747707128525,
+        0.026406463235616684
+      ],
+      "last_query_mass_first12_labels": 0.7516825199127197,
+      "last_query_mass_later_labels": 0.003792358096688986,
+      "label_to_paired_input_attention": 0.010213849134743214
+    },
+    {
+      "layer": 3,
+      "head": 6,
+      "last_query_top_tokens": [
+        16,
+        8,
+        14,
+        18,
+        20
+      ],
+      "top_weights": [
+        0.1114807203412056,
+        0.06830324232578278,
+        0.06301276385784149,
+        0.061812624335289,
+        0.055126458406448364
+      ],
+      "last_query_mass_first12_labels": 0.1915520429611206,
+      "last_query_mass_later_labels": 0.07511868327856064,
+      "label_to_paired_input_attention": 0.05360870435833931
+    },
+    {
+      "layer": 3,
+      "head": 7,
+      "last_query_top_tokens": [
+        1,
+        0,
+        3,
+        5,
+        7
+      ],
+      "top_weights": [
+        0.4438309669494629,
+        0.2576875686645508,
+        0.18013092875480652,
+        0.08842536807060242,
+        0.011815388686954975
+      ],
+      "last_query_mass_first12_labels": 0.7331780195236206,
+      "last_query_mass_later_labels": 0.0014910302124917507,
+      "label_to_paired_input_attention": 0.009560559876263142
+    },
+    {
+      "layer": 4,
+      "head": 0,
+      "last_query_top_tokens": [
+        12,
+        14,
+        13,
+        15,
+        16
+      ],
+      "top_weights": [
+        0.33056217432022095,
+        0.17026610672473907,
+        0.15055106580257416,
+        0.09632790088653564,
+        0.02665945515036583
+      ],
+      "last_query_mass_first12_labels": 0.3769710958003998,
+      "last_query_mass_later_labels": 0.009233708493411541,
+      "label_to_paired_input_attention": 0.047104962170124054
+    },
+    {
+      "layer": 4,
+      "head": 1,
+      "last_query_top_tokens": [
+        8,
+        9,
+        7,
+        11,
+        13
+      ],
+      "top_weights": [
+        0.4442327618598938,
+        0.34571748971939087,
+        0.07274240255355835,
+        0.03882722929120064,
+        0.016930758953094482
+      ],
+      "last_query_mass_first12_labels": 0.5109878182411194,
+      "last_query_mass_later_labels": 0.005588265135884285,
+      "label_to_paired_input_attention": 0.030545854941010475
+    },
+    {
+      "layer": 4,
+      "head": 2,
+      "last_query_top_tokens": [
+        0,
+        1,
+        2,
+        6,
+        4
+      ],
+      "top_weights": [
+        0.5530484914779663,
+        0.10161323845386505,
+        0.09506966173648834,
+        0.07154329866170883,
+        0.06082399934530258
+      ],
+      "last_query_mass_first12_labels": 0.1966506540775299,
+      "last_query_mass_later_labels": 0.004122523125261068,
+      "label_to_paired_input_attention": 0.03240926191210747
+    },
+    {
+      "layer": 4,
+      "head": 3,
+      "last_query_top_tokens": [
+        7,
+        9,
+        3,
+        5,
+        0
+      ],
+      "top_weights": [
+        0.4207282066345215,
+        0.11969985067844391,
+        0.09187807887792587,
+        0.08739541471004486,
+        0.06965339183807373
+      ],
+      "last_query_mass_first12_labels": 0.8114475607872009,
+      "last_query_mass_later_labels": 0.005973179824650288,
+      "label_to_paired_input_attention": 0.017796456813812256
+    },
+    {
+      "layer": 4,
+      "head": 4,
+      "last_query_top_tokens": [
+        0,
+        1,
+        3,
+        5,
+        9
+      ],
+      "top_weights": [
+        0.6049693822860718,
+        0.12780335545539856,
+        0.11632239073514938,
+        0.07915179431438446,
+        0.027675483375787735
+      ],
+      "last_query_mass_first12_labels": 0.37142255902290344,
+      "last_query_mass_later_labels": 0.003794215153902769,
+      "label_to_paired_input_attention": 0.017152821645140648
+    },
+    {
+      "layer": 4,
+      "head": 5,
+      "last_query_top_tokens": [
+        5,
+        7,
+        1,
+        0,
+        3
+      ],
+      "top_weights": [
+        0.1521172970533371,
+        0.14230726659297943,
+        0.1184874102473259,
+        0.11481688916683197,
+        0.11296214163303375
+      ],
+      "last_query_mass_first12_labels": 0.751824140548706,
+      "last_query_mass_later_labels": 0.05967142432928085,
+      "label_to_paired_input_attention": 0.016810111701488495
+    },
+    {
+      "layer": 4,
+      "head": 6,
+      "last_query_top_tokens": [
+        4,
+        6,
+        5,
+        10,
+        2
+      ],
+      "top_weights": [
+        0.1612098515033722,
+        0.15578250586986542,
+        0.10225929319858551,
+        0.08937931805849075,
+        0.0710887685418129
+      ],
+      "last_query_mass_first12_labels": 0.3637295961380005,
+      "last_query_mass_later_labels": 0.01771588623523712,
+      "label_to_paired_input_attention": 0.03255290538072586
+    },
+    {
+      "layer": 4,
+      "head": 7,
+      "last_query_top_tokens": [
+        1,
+        3,
+        0,
+        2,
+        5
+      ],
+      "top_weights": [
+        0.4692692160606384,
+        0.26966312527656555,
+        0.20936933159828186,
+        0.015403782948851585,
+        0.015287499874830246
+      ],
+      "last_query_mass_first12_labels": 0.7663721442222595,
+      "last_query_mass_later_labels": 0.00231044995598495,
+      "label_to_paired_input_attention": 0.00959303230047226
+    },
+    {
+      "layer": 5,
+      "head": 0,
+      "last_query_top_tokens": [
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "top_weights": [
+        0.7400356531143188,
+        0.07923336327075958,
+        0.060097530484199524,
+        0.03881391882896423,
+        0.01530434563755989
+      ],
+      "last_query_mass_first12_labels": 0.2133580595254898,
+      "last_query_mass_later_labels": 0.001990668475627899,
+      "label_to_paired_input_attention": 0.021517155691981316
+    },
+    {
+      "layer": 5,
+      "head": 1,
+      "last_query_top_tokens": [
+        16,
+        6,
+        14,
+        18,
+        8
+      ],
+      "top_weights": [
+        0.2067621350288391,
+        0.08202128112316132,
+        0.07146529853343964,
+        0.06065141782164574,
+        0.056980978697538376
+      ],
+      "last_query_mass_first12_labels": 0.3323485851287842,
+      "last_query_mass_later_labels": 0.018410447984933853,
+      "label_to_paired_input_attention": 0.041109733283519745
+    },
+    {
+      "layer": 5,
+      "head": 2,
+      "last_query_top_tokens": [
+        0,
+        3,
+        1,
+        2,
+        9
+      ],
+      "top_weights": [
+        0.9829344749450684,
+        0.009603296406567097,
+        0.0055309440940618515,
+        0.0005656341090798378,
+        0.0003683468676172197
+      ],
+      "last_query_mass_first12_labels": 0.016271935775876045,
+      "last_query_mass_later_labels": 8.306938980240375e-06,
+      "label_to_paired_input_attention": 0.024641839787364006
+    },
+    {
+      "layer": 5,
+      "head": 3,
+      "last_query_top_tokens": [
+        9,
+        3,
+        5,
+        0,
+        1
+      ],
+      "top_weights": [
+        0.1567261815071106,
+        0.13438311219215393,
+        0.1315174400806427,
+        0.12859778106212616,
+        0.1032506674528122
+      ],
+      "last_query_mass_first12_labels": 0.6987665891647339,
+      "last_query_mass_later_labels": 0.020307790488004684,
+      "label_to_paired_input_attention": 0.019769946113228798
+    },
+    {
+      "layer": 5,
+      "head": 4,
+      "last_query_top_tokens": [
+        3,
+        2,
+        1,
+        5,
+        7
+      ],
+      "top_weights": [
+        0.5660194158554077,
+        0.39478933811187744,
+        0.014047575183212757,
+        0.007900106720626354,
+        0.003467722563073039
+      ],
+      "last_query_mass_first12_labels": 0.595946729183197,
+      "last_query_mass_later_labels": 0.0007516136392951012,
+      "label_to_paired_input_attention": 0.01508747972548008
+    },
+    {
+      "layer": 5,
+      "head": 5,
+      "last_query_top_tokens": [
+        15,
+        17,
+        13,
+        11,
+        19
+      ],
+      "top_weights": [
+        0.13625049591064453,
+        0.13077855110168457,
+        0.12353640794754028,
+        0.09202709794044495,
+        0.05760258808732033
+      ],
+      "last_query_mass_first12_labels": 0.683671236038208,
+      "last_query_mass_later_labels": 0.022206474095582962,
+      "label_to_paired_input_attention": 0.029813695698976517
+    },
+    {
+      "layer": 5,
+      "head": 6,
+      "last_query_top_tokens": [
+        14,
+        16,
+        12,
+        8,
+        18
+      ],
+      "top_weights": [
+        0.1706562340259552,
+        0.14662857353687286,
+        0.1313282698392868,
+        0.09002766013145447,
+        0.08077188581228256
+      ],
+      "last_query_mass_first12_labels": 0.12330343574285507,
+      "last_query_mass_later_labels": 0.03259328380227089,
+      "label_to_paired_input_attention": 0.16316111385822296
+    },
+    {
+      "layer": 5,
+      "head": 7,
+      "last_query_top_tokens": [
+        10,
+        0,
+        12,
+        1,
+        2
+      ],
+      "top_weights": [
+        0.30150848627090454,
+        0.202174574136734,
+        0.09065554291009903,
+        0.0850517749786377,
+        0.05910688266158104
+      ],
+      "last_query_mass_first12_labels": 0.16085125505924225,
+      "last_query_mass_later_labels": 0.0025895186699926853,
+      "label_to_paired_input_attention": 0.03557306155562401
+    },
+    {
+      "layer": 6,
+      "head": 0,
+      "last_query_top_tokens": [
+        0,
+        3,
+        1,
+        5,
+        2
+      ],
+      "top_weights": [
+        0.19583380222320557,
+        0.1533929407596588,
+        0.14798647165298462,
+        0.10553709417581558,
+        0.08006782829761505
+      ],
+      "last_query_mass_first12_labels": 0.5254170298576355,
+      "last_query_mass_later_labels": 0.010981449857354164,
+      "label_to_paired_input_attention": 0.02384829893708229
+    },
+    {
+      "layer": 6,
+      "head": 1,
+      "last_query_top_tokens": [
+        1,
+        0,
+        3,
+        5,
+        2
+      ],
+      "top_weights": [
+        0.057922136038541794,
+        0.05754416435956955,
+        0.05713248252868652,
+        0.04249943420290947,
+        0.03395118564367294
+      ],
+      "last_query_mass_first12_labels": 0.30293866991996765,
+      "last_query_mass_later_labels": 0.2737293839454651,
+      "label_to_paired_input_attention": 0.058522310107946396
+    },
+    {
+      "layer": 6,
+      "head": 2,
+      "last_query_top_tokens": [
+        14,
+        18,
+        16,
+        15,
+        17
+      ],
+      "top_weights": [
+        0.20573681592941284,
+        0.1528944969177246,
+        0.11413110792636871,
+        0.09432201087474823,
+        0.07763849943876266
+      ],
+      "last_query_mass_first12_labels": 0.32125550508499146,
+      "last_query_mass_later_labels": 0.016453541815280914,
+      "label_to_paired_input_attention": 0.09048807621002197
+    },
+    {
+      "layer": 6,
+      "head": 3,
+      "last_query_top_tokens": [
+        10,
+        11,
+        13,
+        9,
+        15
+      ],
+      "top_weights": [
+        0.546644926071167,
+        0.13335032761096954,
+        0.05488356202840805,
+        0.0319686084985733,
+        0.03192882612347603
+      ],
+      "last_query_mass_first12_labels": 0.3242807388305664,
+      "last_query_mass_later_labels": 0.007301005534827709,
+      "label_to_paired_input_attention": 0.04021375626325607
+    },
+    {
+      "layer": 6,
+      "head": 4,
+      "last_query_top_tokens": [
+        17,
+        13,
+        15,
+        11,
+        9
+      ],
+      "top_weights": [
+        0.20809638500213623,
+        0.16784554719924927,
+        0.1454722285270691,
+        0.12668602168560028,
+        0.06482028216123581
+      ],
+      "last_query_mass_first12_labels": 0.9052058458328247,
+      "last_query_mass_later_labels": 0.01649508997797966,
+      "label_to_paired_input_attention": 0.020404279232025146
+    },
+    {
+      "layer": 6,
+      "head": 5,
+      "last_query_top_tokens": [
+        8,
+        12,
+        9,
+        10,
+        11
+      ],
+      "top_weights": [
+        0.22420397400856018,
+        0.11991719156503677,
+        0.08244023472070694,
+        0.07641814649105072,
+        0.06000420078635216
+      ],
+      "last_query_mass_first12_labels": 0.36924469470977783,
+      "last_query_mass_later_labels": 0.014354372397065163,
+      "label_to_paired_input_attention": 0.0353296659886837
+    },
+    {
+      "layer": 6,
+      "head": 6,
+      "last_query_top_tokens": [
+        5,
+        3,
+        1,
+        9,
+        0
+      ],
+      "top_weights": [
+        0.46940603852272034,
+        0.18738801777362823,
+        0.09724034368991852,
+        0.08886818587779999,
+        0.06870776414871216
+      ],
+      "last_query_mass_first12_labels": 0.9016273021697998,
+      "last_query_mass_later_labels": 0.0019350122893229127,
+      "label_to_paired_input_attention": 0.01162573043256998
+    },
+    {
+      "layer": 6,
+      "head": 7,
+      "last_query_top_tokens": [
+        4,
+        5,
+        6,
+        7,
+        9
+      ],
+      "top_weights": [
+        0.18677020072937012,
+        0.15671612322330475,
+        0.12742531299591064,
+        0.09967971593141556,
+        0.09756313264369965
+      ],
+      "last_query_mass_first12_labels": 0.4956793487071991,
+      "last_query_mass_later_labels": 0.01166306808590889,
+      "label_to_paired_input_attention": 0.039585214108228683
+    },
+    {
+      "layer": 7,
+      "head": 0,
+      "last_query_top_tokens": [
+        11,
+        9,
+        7,
+        3,
+        1
+      ],
+      "top_weights": [
+        0.21691572666168213,
+        0.16287830471992493,
+        0.15032485127449036,
+        0.06019124388694763,
+        0.05762621387839317
+      ],
+      "last_query_mass_first12_labels": 0.755879282951355,
+      "last_query_mass_later_labels": 0.006280787754803896,
+      "label_to_paired_input_attention": 0.022540394216775894
+    },
+    {
+      "layer": 7,
+      "head": 1,
+      "last_query_top_tokens": [
+        18,
+        16,
+        14,
+        12,
+        10
+      ],
+      "top_weights": [
+        0.17691868543624878,
+        0.14239908754825592,
+        0.12350217998027802,
+        0.10195918381214142,
+        0.09558814764022827
+      ],
+      "last_query_mass_first12_labels": 0.09042017161846161,
+      "last_query_mass_later_labels": 0.0036185337230563164,
+      "label_to_paired_input_attention": 0.07327379286289215
+    },
+    {
+      "layer": 7,
+      "head": 2,
+      "last_query_top_tokens": [
+        22,
+        21,
+        23,
+        19,
+        17
+      ],
+      "top_weights": [
+        0.5243303775787354,
+        0.211061492562294,
+        0.04142364114522934,
+        0.03454349935054779,
+        0.019574567675590515
+      ],
+      "last_query_mass_first12_labels": 0.33688050508499146,
+      "last_query_mass_later_labels": 0.062060605734586716,
+      "label_to_paired_input_attention": 0.04165984317660332
+    },
+    {
+      "layer": 7,
+      "head": 3,
+      "last_query_top_tokens": [
+        3,
+        0,
+        1,
+        5,
+        9
+      ],
+      "top_weights": [
+        0.18477573990821838,
+        0.17369022965431213,
+        0.15596504509449005,
+        0.1136590912938118,
+        0.06941693276166916
+      ],
+      "last_query_mass_first12_labels": 0.612201452255249,
+      "last_query_mass_later_labels": 0.09302031248807907,
+      "label_to_paired_input_attention": 0.01570277288556099
+    },
+    {
+      "layer": 7,
+      "head": 4,
+      "last_query_top_tokens": [
+        16,
+        14,
+        18,
+        12,
+        15
+      ],
+      "top_weights": [
+        0.11332433670759201,
+        0.10843855142593384,
+        0.09645917266607285,
+        0.08483198285102844,
+        0.08149590343236923
+      ],
+      "last_query_mass_first12_labels": 0.32291847467422485,
+      "last_query_mass_later_labels": 0.014663539826869965,
+      "label_to_paired_input_attention": 0.04311970993876457
+    },
+    {
+      "layer": 7,
+      "head": 5,
+      "last_query_top_tokens": [
+        20,
+        19,
+        16,
+        17,
+        21
+      ],
+      "top_weights": [
+        0.2997155487537384,
+        0.19035473465919495,
+        0.15101933479309082,
+        0.12470649182796478,
+        0.07145047187805176
+      ],
+      "last_query_mass_first12_labels": 0.48807892203330994,
+      "last_query_mass_later_labels": 0.01383881364017725,
+      "label_to_paired_input_attention": 0.042409490793943405
+    },
+    {
+      "layer": 7,
+      "head": 6,
+      "last_query_top_tokens": [
+        12,
+        13,
+        11,
+        15,
+        9
+      ],
+      "top_weights": [
+        0.4069201946258545,
+        0.3452320694923401,
+        0.06594450771808624,
+        0.041577741503715515,
+        0.02206074446439743
+      ],
+      "last_query_mass_first12_labels": 0.5395912528038025,
+      "last_query_mass_later_labels": 0.0024669431149959564,
+      "label_to_paired_input_attention": 0.03193898871541023
+    },
+    {
+      "layer": 7,
+      "head": 7,
+      "last_query_top_tokens": [
+        17,
+        15,
+        19,
+        13,
+        11
+      ],
+      "top_weights": [
+        0.13456885516643524,
+        0.13416536152362823,
+        0.1304991990327835,
+        0.09468410909175873,
+        0.08386153727769852
+      ],
+      "last_query_mass_first12_labels": 0.8029713034629822,
+      "last_query_mass_later_labels": 0.032134294509887695,
+      "label_to_paired_input_attention": 0.03321859613060951
+    },
+    {
+      "layer": 8,
+      "head": 0,
+      "last_query_top_tokens": [
+        18,
+        19,
+        20,
+        17,
+        21
+      ],
+      "top_weights": [
+        0.3525480329990387,
+        0.2400662899017334,
+        0.20964446663856506,
+        0.054468944668769836,
+        0.03082551248371601
+      ],
+      "last_query_mass_first12_labels": 0.3725058138370514,
+      "last_query_mass_later_labels": 0.005288852844387293,
+      "label_to_paired_input_attention": 0.06735967844724655
+    },
+    {
+      "layer": 8,
+      "head": 1,
+      "last_query_top_tokens": [
+        80,
+        78,
+        76,
+        79,
+        74
+      ],
+      "top_weights": [
+        0.9995063543319702,
+        0.0004922256339341402,
+        1.3788247770207818e-06,
+        4.6432340639057657e-08,
+        1.9953065866218367e-09
+      ],
+      "last_query_mass_first12_labels": 0.0,
+      "last_query_mass_later_labels": 4.655377239259906e-08,
+      "label_to_paired_input_attention": 0.9988738298416138
+    },
+    {
+      "layer": 8,
+      "head": 2,
+      "last_query_top_tokens": [
+        23,
+        21,
+        25,
+        27,
+        29
+      ],
+      "top_weights": [
+        0.3828192353248596,
+        0.30392229557037354,
+        0.07793514430522919,
+        0.05235038325190544,
+        0.03465798869729042
+      ],
+      "last_query_mass_first12_labels": 0.7017701864242554,
+      "last_query_mass_later_labels": 0.28824591636657715,
+      "label_to_paired_input_attention": 0.021679289638996124
+    },
+    {
+      "layer": 8,
+      "head": 3,
+      "last_query_top_tokens": [
+        14,
+        15,
+        13,
+        12,
+        17
+      ],
+      "top_weights": [
+        0.3936089873313904,
+        0.14560221135616302,
+        0.09861528873443604,
+        0.06477966904640198,
+        0.05135106295347214
+      ],
+      "last_query_mass_first12_labels": 0.42689913511276245,
+      "last_query_mass_later_labels": 0.0028478146996349096,
+      "label_to_paired_input_attention": 0.0407414548099041
+    },
+    {
+      "layer": 8,
+      "head": 4,
+      "last_query_top_tokens": [
+        73,
+        75,
+        71,
+        61,
+        67
+      ],
+      "top_weights": [
+        0.0881071537733078,
+        0.06567491590976715,
+        0.06083175539970398,
+        0.05953401327133179,
+        0.05938079208135605
+      ],
+      "last_query_mass_first12_labels": 4.4212647480890155e-05,
+      "last_query_mass_later_labels": 0.9991163611412048,
+      "label_to_paired_input_attention": 0.022878289222717285
+    },
+    {
+      "layer": 8,
+      "head": 5,
+      "last_query_top_tokens": [
+        9,
+        11,
+        7,
+        5,
+        13
+      ],
+      "top_weights": [
+        0.22325670719146729,
+        0.17956851422786713,
+        0.1779601275920868,
+        0.14787542819976807,
+        0.05781952664256096
+      ],
+      "last_query_mass_first12_labels": 0.9109418392181396,
+      "last_query_mass_later_labels": 0.003944206517189741,
+      "label_to_paired_input_attention": 0.015720343217253685
+    },
+    {
+      "layer": 8,
+      "head": 6,
+      "last_query_top_tokens": [
+        4,
+        5,
+        0,
+        1,
+        2
+      ],
+      "top_weights": [
+        0.16925033926963806,
+        0.12222599983215332,
+        0.12182541936635971,
+        0.11394704878330231,
+        0.07883482426404953
+      ],
+      "last_query_mass_first12_labels": 0.4421449899673462,
+      "last_query_mass_later_labels": 0.008946827612817287,
+      "label_to_paired_input_attention": 0.024057338014245033
+    },
+    {
+      "layer": 8,
+      "head": 7,
+      "last_query_top_tokens": [
+        16,
+        17,
+        15,
+        19,
+        12
+      ],
+      "top_weights": [
+        0.3911173939704895,
+        0.13284832239151,
+        0.1067560538649559,
+        0.06367030739784241,
+        0.033957935869693756
+      ],
+      "last_query_mass_first12_labels": 0.39102882146835327,
+      "last_query_mass_later_labels": 0.007512088865041733,
+      "label_to_paired_input_attention": 0.05398310348391533
+    },
+    {
+      "layer": 9,
+      "head": 0,
+      "last_query_top_tokens": [
+        22,
+        20,
+        18,
+        21,
+        16
+      ],
+      "top_weights": [
+        0.23384052515029907,
+        0.19440050423145294,
+        0.05856969952583313,
+        0.038629449903964996,
+        0.033858396112918854
+      ],
+      "last_query_mass_first12_labels": 0.14109568297863007,
+      "last_query_mass_later_labels": 0.08401501178741455,
+      "label_to_paired_input_attention": 0.14864633977413177
+    },
+    {
+      "layer": 9,
+      "head": 1,
+      "last_query_top_tokens": [
+        19,
+        15,
+        18,
+        11,
+        9
+      ],
+      "top_weights": [
+        0.23504284024238586,
+        0.18719004094600677,
+        0.06501879543066025,
+        0.0579422265291214,
+        0.04727105051279068
+      ],
+      "last_query_mass_first12_labels": 0.7313761711120605,
+      "last_query_mass_later_labels": 0.028615277260541916,
+      "label_to_paired_input_attention": 0.03022216632962227
+    },
+    {
+      "layer": 9,
+      "head": 2,
+      "last_query_top_tokens": [
+        17,
+        13,
+        15,
+        11,
+        0
+      ],
+      "top_weights": [
+        0.24236108362674713,
+        0.19171969592571259,
+        0.12922540307044983,
+        0.06210293248295784,
+        0.05849094316363335
+      ],
+      "last_query_mass_first12_labels": 0.8082630634307861,
+      "last_query_mass_later_labels": 0.019064299762248993,
+      "label_to_paired_input_attention": 0.02527446113526821
+    },
+    {
+      "layer": 9,
+      "head": 3,
+      "last_query_top_tokens": [
+        0,
+        11,
+        1,
+        9,
+        5
+      ],
+      "top_weights": [
+        0.1468774527311325,
+        0.09846736490726471,
+        0.09283261746168137,
+        0.08829279243946075,
+        0.08208480477333069
+      ],
+      "last_query_mass_first12_labels": 0.6764535903930664,
+      "last_query_mass_later_labels": 0.030530788004398346,
+      "label_to_paired_input_attention": 0.021202748641371727
+    },
+    {
+      "layer": 9,
+      "head": 4,
+      "last_query_top_tokens": [
+        0,
+        1,
+        3,
+        2,
+        5
+      ],
+      "top_weights": [
+        0.2844557762145996,
+        0.22257983684539795,
+        0.16958093643188477,
+        0.08462415635585785,
+        0.07403514534235
+      ],
+      "last_query_mass_first12_labels": 0.5809006094932556,
+      "last_query_mass_later_labels": 0.006883027032017708,
+      "label_to_paired_input_attention": 0.016610343009233475
+    },
+    {
+      "layer": 9,
+      "head": 5,
+      "last_query_top_tokens": [
+        15,
+        17,
+        19,
+        13,
+        0
+      ],
+      "top_weights": [
+        0.16226661205291748,
+        0.15980422496795654,
+        0.13292887806892395,
+        0.13112272322177887,
+        0.061126481741666794
+      ],
+      "last_query_mass_first12_labels": 0.8089509010314941,
+      "last_query_mass_later_labels": 0.02526271715760231,
+      "label_to_paired_input_attention": 0.020999152213335037
+    },
+    {
+      "layer": 9,
+      "head": 6,
+      "last_query_top_tokens": [
+        9,
+        0,
+        7,
+        5,
+        11
+      ],
+      "top_weights": [
+        0.12467937916517258,
+        0.1196504533290863,
+        0.11645873636007309,
+        0.0925830602645874,
+        0.08099764585494995
+      ],
+      "last_query_mass_first12_labels": 0.7175575494766235,
+      "last_query_mass_later_labels": 0.018099643290042877,
+      "label_to_paired_input_attention": 0.023463474586606026
+    },
+    {
+      "layer": 9,
+      "head": 7,
+      "last_query_top_tokens": [
+        13,
+        0,
+        11,
+        10,
+        1
+      ],
+      "top_weights": [
+        0.18765462934970856,
+        0.07104170322418213,
+        0.0690668523311615,
+        0.06351664662361145,
+        0.0590255931019783
+      ],
+      "last_query_mass_first12_labels": 0.5432336330413818,
+      "last_query_mass_later_labels": 0.015165462158620358,
+      "label_to_paired_input_attention": 0.03296252712607384
+    },
+    {
+      "layer": 10,
+      "head": 0,
+      "last_query_top_tokens": [
+        21,
+        20,
+        23,
+        8,
+        19
+      ],
+      "top_weights": [
+        0.4246969223022461,
+        0.2639954686164856,
+        0.05904483050107956,
+        0.03302162140607834,
+        0.018756810575723648
+      ],
+      "last_query_mass_first12_labels": 0.561225175857544,
+      "last_query_mass_later_labels": 0.05315929278731346,
+      "label_to_paired_input_attention": 0.03793579339981079
+    },
+    {
+      "layer": 10,
+      "head": 1,
+      "last_query_top_tokens": [
+        23,
+        19,
+        0,
+        21,
+        17
+      ],
+      "top_weights": [
+        0.2515595257282257,
+        0.11871271580457687,
+        0.07832860946655273,
+        0.06539421528577805,
+        0.06224682927131653
+      ],
+      "last_query_mass_first12_labels": 0.6823389530181885,
+      "last_query_mass_later_labels": 0.07219381630420685,
+      "label_to_paired_input_attention": 0.028795210644602776
+    },
+    {
+      "layer": 10,
+      "head": 2,
+      "last_query_top_tokens": [
+        22,
+        23,
+        20,
+        21,
+        19
+      ],
+      "top_weights": [
+        0.20997211337089539,
+        0.13150008022785187,
+        0.10914100706577301,
+        0.06862674653530121,
+        0.04650797322392464
+      ],
+      "last_query_mass_first12_labels": 0.33464163541793823,
+      "last_query_mass_later_labels": 0.09015414118766785,
+      "label_to_paired_input_attention": 0.0703086107969284
+    },
+    {
+      "layer": 10,
+      "head": 3,
+      "last_query_top_tokens": [
+        23,
+        21,
+        0,
+        19,
+        17
+      ],
+      "top_weights": [
+        0.14825227856636047,
+        0.12273602187633514,
+        0.09371236711740494,
+        0.0786869078874588,
+        0.052943456918001175
+      ],
+      "last_query_mass_first12_labels": 0.6331022381782532,
+      "last_query_mass_later_labels": 0.12308172881603241,
+      "label_to_paired_input_attention": 0.025232046842575073
+    },
+    {
+      "layer": 10,
+      "head": 4,
+      "last_query_top_tokens": [
+        80,
+        57,
+        67,
+        37,
+        51
+      ],
+      "top_weights": [
+        0.050867825746536255,
+        0.01950329914689064,
+        0.017946206033229828,
+        0.017752742394804955,
+        0.017518218606710434
+      ],
+      "last_query_mass_first12_labels": 0.06434985995292664,
+      "last_query_mass_later_labels": 0.4495471715927124,
+      "label_to_paired_input_attention": 0.12496870756149292
+    },
+    {
+      "layer": 10,
+      "head": 5,
+      "last_query_top_tokens": [
+        23,
+        21,
+        19,
+        25,
+        43
+      ],
+      "top_weights": [
+        0.0930883139371872,
+        0.07057634741067886,
+        0.03952087089419365,
+        0.022127339616417885,
+        0.020888373255729675
+      ],
+      "last_query_mass_first12_labels": 0.27696937322616577,
+      "last_query_mass_later_labels": 0.4954843521118164,
+      "label_to_paired_input_attention": 0.034013520926237106
+    },
+    {
+      "layer": 10,
+      "head": 6,
+      "last_query_top_tokens": [
+        16,
+        18,
+        14,
+        12,
+        22
+      ],
+      "top_weights": [
+        0.10391239821910858,
+        0.09093839675188065,
+        0.08171252906322479,
+        0.0724530965089798,
+        0.05333856865763664
+      ],
+      "last_query_mass_first12_labels": 0.262770414352417,
+      "last_query_mass_later_labels": 0.06197935715317726,
+      "label_to_paired_input_attention": 0.052014000713825226
+    },
+    {
+      "layer": 10,
+      "head": 7,
+      "last_query_top_tokens": [
+        22,
+        20,
+        18,
+        16,
+        14
+      ],
+      "top_weights": [
+        0.1335466355085373,
+        0.12585332989692688,
+        0.0888318195939064,
+        0.07318621873855591,
+        0.06568344682455063
+      ],
+      "last_query_mass_first12_labels": 0.1286316215991974,
+      "last_query_mass_later_labels": 0.044941775500774384,
+      "label_to_paired_input_attention": 0.0664350613951683
+    },
+    {
+      "layer": 11,
+      "head": 0,
+      "last_query_top_tokens": [
+        43,
+        37,
+        77,
+        29,
+        55
+      ],
+      "top_weights": [
+        0.02974921464920044,
+        0.028692390769720078,
+        0.028501825407147408,
+        0.027681201696395874,
+        0.02686120942234993
+      ],
+      "last_query_mass_first12_labels": 0.11780022829771042,
+      "last_query_mass_later_labels": 0.6700913906097412,
+      "label_to_paired_input_attention": 0.04178743436932564
+    },
+    {
+      "layer": 11,
+      "head": 1,
+      "last_query_top_tokens": [
+        0,
+        27,
+        43,
+        63,
+        39
+      ],
+      "top_weights": [
+        0.017667490988969803,
+        0.016459768638014793,
+        0.016360221430659294,
+        0.015564842149615288,
+        0.015510659664869308
+      ],
+      "last_query_mass_first12_labels": 0.14656299352645874,
+      "last_query_mass_later_labels": 0.4104893207550049,
+      "label_to_paired_input_attention": 0.039166439324617386
+    },
+    {
+      "layer": 11,
+      "head": 2,
+      "last_query_top_tokens": [
+        22,
+        23,
+        20,
+        18,
+        21
+      ],
+      "top_weights": [
+        0.03332826495170593,
+        0.028792627155780792,
+        0.021099181845784187,
+        0.016729850322008133,
+        0.016171637922525406
+      ],
+      "last_query_mass_first12_labels": 0.1324445605278015,
+      "last_query_mass_later_labels": 0.36251163482666016,
+      "label_to_paired_input_attention": 0.05022178962826729
+    },
+    {
+      "layer": 11,
+      "head": 3,
+      "last_query_top_tokens": [
+        22,
+        80,
+        23,
+        20,
+        21
+      ],
+      "top_weights": [
+        0.028092287480831146,
+        0.026256483048200607,
+        0.02524654008448124,
+        0.020199576392769814,
+        0.016550574451684952
+      ],
+      "last_query_mass_first12_labels": 0.12073737382888794,
+      "last_query_mass_later_labels": 0.3627251386642456,
+      "label_to_paired_input_attention": 0.0570516362786293
+    },
+    {
+      "layer": 11,
+      "head": 4,
+      "last_query_top_tokens": [
+        0,
+        77,
+        69,
+        1,
+        65
+      ],
+      "top_weights": [
+        0.018689628690481186,
+        0.017776519060134888,
+        0.016745392233133316,
+        0.01672970876097679,
+        0.016539212316274643
+      ],
+      "last_query_mass_first12_labels": 0.1542416214942932,
+      "last_query_mass_later_labels": 0.40170007944107056,
+      "label_to_paired_input_attention": 0.048177365213632584
+    },
+    {
+      "layer": 11,
+      "head": 5,
+      "last_query_top_tokens": [
+        22,
+        20,
+        18,
+        23,
+        21
+      ],
+      "top_weights": [
+        0.13843801617622375,
+        0.11197905987501144,
+        0.08497625589370728,
+        0.07600168138742447,
+        0.06202629208564758
+      ],
+      "last_query_mass_first12_labels": 0.23784862458705902,
+      "last_query_mass_later_labels": 0.14592155814170837,
+      "label_to_paired_input_attention": 0.05463380739092827
+    },
+    {
+      "layer": 11,
+      "head": 6,
+      "last_query_top_tokens": [
+        63,
+        69,
+        75,
+        53,
+        65
+      ],
+      "top_weights": [
+        0.03352537751197815,
+        0.03328472375869751,
+        0.03327590972185135,
+        0.03260952606797218,
+        0.03133086860179901
+      ],
+      "last_query_mass_first12_labels": 0.0964588150382042,
+      "last_query_mass_later_labels": 0.7996253967285156,
+      "label_to_paired_input_attention": 0.03772610053420067
+    },
+    {
+      "layer": 11,
+      "head": 7,
+      "last_query_top_tokens": [
+        75,
+        73,
+        77,
+        79,
+        61
+      ],
+      "top_weights": [
+        0.05089394375681877,
+        0.04932532459497452,
+        0.0490223690867424,
+        0.04754278063774109,
+        0.04387008026242256
+      ],
+      "last_query_mass_first12_labels": 0.013926167041063309,
+      "last_query_mass_later_labels": 0.970132052898407,
+      "label_to_paired_input_attention": 0.01900378242135048
+    }
+  ]
+}

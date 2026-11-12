@@ -1,0 +1,115 @@
+{
+  "source": "Armada checkpoint SHA-256 inventory",
+  "checkpoints": [
+    {
+      "path": "results/investigation_20261109/curriculum_input_default_10k/checkpoint_latest.pt",
+      "bytes": 114237909,
+      "sha256": "2ac8d5a1254eeb81c1dc4f8f35f6561638ce814e0a889d98fdcaff947a0254ee"
+    },
+    {
+      "path": "results/investigation_20261109/initialization_components_d5/bias_only.pt",
+      "bytes": 114230667,
+      "sha256": "19512d527b96d627d6fe6ad2be5caf8b7903613ee60f74082a3f81bf42f26536"
+    },
+    {
+      "path": "results/investigation_20261109/initialization_components_d5/scale_only.pt",
+      "bytes": 114231278,
+      "sha256": "0fe44d88605d56734b8ce4610ba054e739e7df78c43b7ddccc922b1b12833205"
+    },
+    {
+      "path": "results/investigation_20261109/initialization_d5/input_default.pt",
+      "bytes": 114233111,
+      "sha256": "59c9159ad6e1008588b4389426e32acf7961d038b3f83968b5e32d18ceafa8c8"
+    },
+    {
+      "path": "results/investigation_20261109/initialization_d5/input_output_default.pt",
+      "bytes": 114237452,
+      "sha256": "dd7d886b97868b66a91a777510755401eaf38567d957643174f831af22060645"
+    },
+    {
+      "path": "results/investigation_20261109/initialization_d5/original.pt",
+      "bytes": 114230056,
+      "sha256": "37e601557e89930623823f1e3014e6e4bd35ac2c6ecf872b45d133ac74028480"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_latest.pt",
+      "bytes": 114238421,
+      "sha256": "53e38ca2ff214ee92d41f33d467a5a751b6b76b2078d533d35f5e68be90f5e1f"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_step_10000.pt",
+      "bytes": 114237909,
+      "sha256": "2ac8d5a1254eeb81c1dc4f8f35f6561638ce814e0a889d98fdcaff947a0254ee"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_step_100000.pt",
+      "bytes": 114238421,
+      "sha256": "d5561e3b2694b036f9f8e05fc028414adb8c2e38ff13211abaeab45b69c92cef"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_step_250000.pt",
+      "bytes": 114238421,
+      "sha256": "678e632ff22e2dd1c357d0d100826ad292f1397deff5c74b83d97a6abf7fede8"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_step_50000.pt",
+      "bytes": 114238421,
+      "sha256": "e2f21b545ba99de07c152889ce54de31d2002c728add3d01518071ae71ba1cbc"
+    },
+    {
+      "path": "results/linear_input_default_seed0/training/checkpoint_step_500000.pt",
+      "bytes": 114238421,
+      "sha256": "53e38ca2ff214ee92d41f33d467a5a751b6b76b2078d533d35f5e68be90f5e1f"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_latest.pt",
+      "bytes": 114237781,
+      "sha256": "112faceb618d30b89dfee4d277b04c12327d07f48943fd4da4f2ff9a0efc2025"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_step_10000.pt",
+      "bytes": 114237717,
+      "sha256": "cc06e58ef352adb95f90003252eed540e69d54a5a5a966730721d1f3d47f1ab2"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_step_100000.pt",
+      "bytes": 114237781,
+      "sha256": "539b7e8dc86adba91548a1c5bcf422f26fa4f20db1c2eaae5e24f79b64949aa7"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_step_250000.pt",
+      "bytes": 114237781,
+      "sha256": "8877a0540b14b313128989b0022607f32a42e57fd56820b7d718e12c97ff3720"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_step_50000.pt",
+      "bytes": 114237781,
+      "sha256": "74f664fa78aedac83c9b0d26afdfbc3e032a8149f04d0af048e355018f580966"
+    },
+    {
+      "path": "results/linear_seed0/training/checkpoint_step_500000.pt",
+      "bytes": 114237781,
+      "sha256": "112faceb618d30b89dfee4d277b04c12327d07f48943fd4da4f2ff9a0efc2025"
+    },
+    {
+      "path": "results/validation_20261109/benchmark-full-context/checkpoint_latest.pt",
+      "bytes": 114237717,
+      "sha256": "a8f38100d3231caf0cc92df6a35453bd08346c5947cb887c4eee76168cbe6baa"
+    },
+    {
+      "path": "results/validation_20261109/diagnostic_one_dim/checkpoint_latest.pt",
+      "bytes": 1868723,
+      "sha256": "a866be3209d907d37550cb3b423fc49bdaf19af0111a2e1f7bbd019fe6ff10a2"
+    },
+    {
+      "path": "results/validation_20261109/diagnostic_paper_lr/checkpoint_latest.pt",
+      "bytes": 1881205,
+      "sha256": "1fefc1469c0e00179d6009ff0bc0eb7a8d079b659c07d5756fe7f61f7b6f1351"
+    },
+    {
+      "path": "results/validation_20261109/learning-diagnostic/checkpoint_latest.pt",
+      "bytes": 1881205,
+      "sha256": "068eb398abe9b43d7d905e3862346a3f92a9330398da27613b9951ce3078e38d"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{"shift": "iid", "context": 0, "transformer_error": 0.787426460910865}
+{"shift": "iid", "context": 5, "transformer_error": 0.26010589858452704}
+{"shift": "iid", "context": 10, "transformer_error": 0.02902757337596995}
+Matplotlib is building the font cache; this may take a moment.
+{"shift": "noisy", "context": 0, "transformer_error": 0.8473467479489045}
+{"shift": "noisy", "context": 5, "transformer_error": 0.3598613634251251}
+{"shift": "noisy", "context": 10, "transformer_error": 0.1141482938696754}
+{"shift": "subspace", "context": 0, "transformer_error": 0.6774857088475983}
+{"shift": "subspace", "context": 5, "transformer_error": 0.11054435090250792}
+{"shift": "subspace", "context": 10, "transformer_error": 0.04143405262524169}
+{"shift": "repeat", "context": 0, "transformer_error": 0.787426460910865}
+{"shift": "repeat", "context": 5, "transformer_error": 0.02565005904921236}
+{"shift": "repeat", "context": 10, "transformer_error": 0.023709131595751387}

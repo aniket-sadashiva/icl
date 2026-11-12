@@ -1,0 +1,34 @@
+{
+  "transformer__k20": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "least_squares__k20": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "knn__k20": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "averaging__k20": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "transformer__k40": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "least_squares__k40": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "knn__k40": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  },
+  "averaging__k40": {
+    "prompts": 1280,
+    "max_absolute_difference": 0.0
+  }
+}

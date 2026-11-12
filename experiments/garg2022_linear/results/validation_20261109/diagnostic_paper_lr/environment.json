@@ -1,0 +1,8 @@
+{
+  "python": "3.11.5",
+  "torch": "2.9.1+cu128",
+  "cuda": "12.8",
+  "device": "NVIDIA A100 80GB PCIe",
+  "parameters": 151937,
+  "authors_code_accessed": false
+}

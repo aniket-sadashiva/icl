@@ -1,0 +1,29 @@
+...............F                                                         [100%]
+=================================== FAILURES ===================================
+__________________ test_small_training_reduces_held_out_error __________________
+
+tmp_path = PosixPath('/scratch/aniketsadashiva/tmp/icl-2208.01066/pytest/test_small_training_reduces_he0')
+
+    def test_small_training_reduces_held_out_error(tmp_path):
+        config = Config(dimension=5, size='tiny', steps=200, batch_size=32,
+                        curriculum=False, learning_rate=0.001, log_every=100, save_every=200)
+        torch.manual_seed(config.seed)
+        model = InContextTransformer(config.dimension, config.points, config.size)
+        xs, ys, _ = sample_prompt('linear', 128, 11, 5, 'cpu', generator(999))
+        with torch.no_grad():
+            before = (model(xs, ys)[:, -1] - ys[:, -1]).square().mean()
+        train(config, tmp_path, device='cpu', threads=1)
+        model.load_state_dict(load_checkpoint(tmp_path / 'checkpoint_latest.pt')['model'])
+        with torch.no_grad():
+            after = (model(xs, ys)[:, -1] - ys[:, -1]).square().mean()
+>       assert after < 0.8 * before, (before.item(), after.item())
+E       AssertionError: (6.298879623413086, 6.165676116943359)
+E       assert tensor(6.1657) < (0.8 * tensor(6.2989))
+
+tests/test_science.py:149: AssertionError
+----------------------------- Captured stdout call -----------------------------
+{"step": 100, "active_dimension": 5, "points": 11, "loss": 4.984114170074463, "normalizer": 5.0, "seconds_per_step": 0.02544474876485765, "remaining_hours": 0.0007067985768016014}
+{"step": 200, "active_dimension": 5, "points": 11, "loss": 5.118474960327148, "normalizer": 5.0, "seconds_per_step": 0.020993213914334775, "remaining_hours": 0.0}
+=========================== short test summary info ============================
+FAILED tests/test_science.py::test_small_training_reduces_held_out_error - As...
+1 failed, 15 passed in 42.87s

@@ -1,0 +1,166 @@
+{
+  "scope": "Fixed d=5, 11 points, standard 12-layer model with 20 input slots; same backbone, data and Adam settings. Only initialization differs. This is a diagnostic, not a paper replication.",
+  "steps": 4000,
+  "model_seed": 0,
+  "data_seed": 10000,
+  "projection_seed": 9281,
+  "evaluations": [
+    {
+      "step": 0,
+      "seconds": 3.1748786568641663e-06,
+      "variants": {
+        "original": {
+          "last_nmse": 1.1120519638061523,
+          "all_positions_raw_mse": 5.100677490234375
+        },
+        "input_default": {
+          "last_nmse": 1.0953973531723022,
+          "all_positions_raw_mse": 5.069299697875977
+        },
+        "input_output_default": {
+          "last_nmse": 1.0977305173873901,
+          "all_positions_raw_mse": 5.263908386230469
+        }
+      }
+    },
+    {
+      "step": 500,
+      "seconds": 25.07539918459952,
+      "variants": {
+        "original": {
+          "last_nmse": 1.010142207145691,
+          "all_positions_raw_mse": 4.70407247543335
+        },
+        "input_default": {
+          "last_nmse": 0.7731031775474548,
+          "all_positions_raw_mse": 3.9938158988952637
+        },
+        "input_output_default": {
+          "last_nmse": 1.0185428857803345,
+          "all_positions_raw_mse": 4.677416801452637
+        }
+      }
+    },
+    {
+      "step": 1000,
+      "seconds": 49.27553879097104,
+      "variants": {
+        "original": {
+          "last_nmse": 0.8588654398918152,
+          "all_positions_raw_mse": 4.260964393615723
+        },
+        "input_default": {
+          "last_nmse": 0.3683438301086426,
+          "all_positions_raw_mse": 2.7184674739837646
+        },
+        "input_output_default": {
+          "last_nmse": 0.5346779227256775,
+          "all_positions_raw_mse": 3.132084369659424
+        }
+      }
+    },
+    {
+      "step": 2000,
+      "seconds": 95.94895752705634,
+      "variants": {
+        "original": {
+          "last_nmse": 0.8247233629226685,
+          "all_positions_raw_mse": 4.176469326019287
+        },
+        "input_default": {
+          "last_nmse": 0.12240035831928253,
+          "all_positions_raw_mse": 1.9467862844467163
+        },
+        "input_output_default": {
+          "last_nmse": 0.2788103520870209,
+          "all_positions_raw_mse": 2.4009130001068115
+        }
+      }
+    },
+    {
+      "step": 4000,
+      "seconds": 187.3669537520036,
+      "variants": {
+        "original": {
+          "last_nmse": 0.8307976126670837,
+          "all_positions_raw_mse": 4.105041027069092
+        },
+        "input_default": {
+          "last_nmse": 0.0384812131524086,
+          "all_positions_raw_mse": 1.6012042760849
+        },
+        "input_output_default": {
+          "last_nmse": 0.07262441515922546,
+          "all_positions_raw_mse": 1.7751878499984741
+        }
+      }
+    }
+  ],
+  "training_windows": [
+    {
+      "step": 500,
+      "training_loss": {
+        "original": 4.899806976318359,
+        "input_default": 4.786697864532471,
+        "input_output_default": 4.98185396194458
+      }
+    },
+    {
+      "step": 1000,
+      "training_loss": {
+        "original": 4.514396667480469,
+        "input_default": 3.2453465461730957,
+        "input_output_default": 3.7547996044158936
+      }
+    },
+    {
+      "step": 1500,
+      "training_loss": {
+        "original": 4.295941352844238,
+        "input_default": 2.529914617538452,
+        "input_output_default": 2.9445884227752686
+      }
+    },
+    {
+      "step": 2000,
+      "training_loss": {
+        "original": 4.250982761383057,
+        "input_default": 2.1150221824645996,
+        "input_output_default": 2.6223487854003906
+      }
+    },
+    {
+      "step": 2500,
+      "training_loss": {
+        "original": 4.25424861907959,
+        "input_default": 1.8630088567733765,
+        "input_output_default": 2.287883996963501
+      }
+    },
+    {
+      "step": 3000,
+      "training_loss": {
+        "original": 4.217927932739258,
+        "input_default": 1.7393711805343628,
+        "input_output_default": 2.0460057258605957
+      }
+    },
+    {
+      "step": 3500,
+      "training_loss": {
+        "original": 4.208709716796875,
+        "input_default": 1.657673954963684,
+        "input_output_default": 1.8894267082214355
+      }
+    },
+    {
+      "step": 4000,
+      "training_loss": {
+        "original": 4.187162399291992,
+        "input_default": 1.6236212253570557,
+        "input_output_default": 1.8011380434036255
+      }
+    }
+  ],
+  "status": "complete"
+}

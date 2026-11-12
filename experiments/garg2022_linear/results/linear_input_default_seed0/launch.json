@@ -1,0 +1,13 @@
+{
+  "pid": 1378379,
+  "started_unix": 1794264381.9532788,
+  "command": [
+    "/opt/tools/anaconda3/bin/python",
+    "-u",
+    "/scratch/aniketsadashiva/icl-paper-reproduction/scripts/run_input_default.py",
+    "--repo",
+    "/scratch/aniketsadashiva/icl-paper-reproduction"
+  ],
+  "runtime_log": "/scratch/aniketsadashiva/tmp/icl-2208.01066/input_default_pipeline.log",
+  "result_root": "/scratch/aniketsadashiva/icl-paper-reproduction/results/linear_input_default_seed0"
+}

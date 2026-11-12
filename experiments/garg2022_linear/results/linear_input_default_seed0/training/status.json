@@ -1,0 +1,7 @@
+{
+  "status": "trained",
+  "step": 500000,
+  "total_steps": 500000,
+  "checkpoint": "/scratch/aniketsadashiva/icl-paper-reproduction/results/linear_input_default_seed0/training/checkpoint_latest.pt",
+  "updated_unix": 1794279453.9443824
+}

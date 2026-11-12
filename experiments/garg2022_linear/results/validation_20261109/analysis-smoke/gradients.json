@@ -1,0 +1,166 @@
+{
+  "checkpoint_step": 19000,
+  "rows": [
+    {
+      "context": 0,
+      "true_weight": {
+        "mean": 0.06884132884442806,
+        "ci90_low": -0.09846390238963067,
+        "ci90_high": 0.22516725179739294,
+        "prompts": 16
+      },
+      "projected_weight": null
+    },
+    {
+      "context": 1,
+      "true_weight": {
+        "mean": 0.4636671906337142,
+        "ci90_low": 0.368645919393748,
+        "ci90_high": 0.5606626998633146,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.985543854534626,
+        "ci90_low": 0.9818932263180613,
+        "ci90_high": 0.9891172839328647,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 2,
+      "true_weight": {
+        "mean": 0.5969356875866652,
+        "ci90_low": 0.5138071124441922,
+        "ci90_high": 0.6804656761698424,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.9869119748473167,
+        "ci90_low": 0.9820199210196734,
+        "ci90_high": 0.9911744628101588,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 3,
+      "true_weight": {
+        "mean": 0.6315591866150498,
+        "ci90_low": 0.5167497286573053,
+        "ci90_high": 0.7251050774008035,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.8707210347056389,
+        "ci90_low": 0.6786619471386075,
+        "ci90_high": 0.9782159151509404,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 4,
+      "true_weight": {
+        "mean": 0.7772595454007387,
+        "ci90_low": 0.6753826457075774,
+        "ci90_high": 0.8705131576396525,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.9468316808342934,
+        "ci90_low": 0.9080497961491346,
+        "ci90_high": 0.9757615687325597,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 5,
+      "true_weight": {
+        "mean": 0.8398916330188513,
+        "ci90_low": 0.7805731183849275,
+        "ci90_high": 0.8909572041593492,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.8398917503654957,
+        "ci90_low": 0.78057328350842,
+        "ci90_high": 0.8909572340548039,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 6,
+      "true_weight": {
+        "mean": 0.8836457282304764,
+        "ci90_low": 0.8399368209764362,
+        "ci90_high": 0.9246471351012587,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.8836457468569279,
+        "ci90_low": 0.8399368030950427,
+        "ci90_high": 0.9246471544727682,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 7,
+      "true_weight": {
+        "mean": 0.9444909431040287,
+        "ci90_low": 0.9164675924926996,
+        "ci90_high": 0.9691517662256957,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.9444909505546093,
+        "ci90_low": 0.9164676072075963,
+        "ci90_high": 0.9691517723724246,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 8,
+      "true_weight": {
+        "mean": 0.9725033529102802,
+        "ci90_low": 0.9653428290039301,
+        "ci90_high": 0.979750576801598,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.9725033454596996,
+        "ci90_low": 0.9653428390622139,
+        "ci90_high": 0.9797505667433143,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 9,
+      "true_weight": {
+        "mean": 0.9673238657414913,
+        "ci90_low": 0.950335212610662,
+        "ci90_high": 0.9807281089946628,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.9673238433897495,
+        "ci90_low": 0.9503351841121912,
+        "ci90_high": 0.980728100426495,
+        "prompts": 16
+      }
+    },
+    {
+      "context": 10,
+      "true_weight": {
+        "mean": 0.9800918102264404,
+        "ci90_low": 0.9719284603372216,
+        "ci90_high": 0.9884055893868208,
+        "prompts": 16
+      },
+      "projected_weight": {
+        "mean": 0.980091817677021,
+        "ci90_low": 0.9719284754246473,
+        "ci90_high": 0.9884056009352207,
+        "prompts": 16
+      }
+    }
+  ],
+  "note": "Projected gradient cosine is undefined at k=0; reported as null."
+}
