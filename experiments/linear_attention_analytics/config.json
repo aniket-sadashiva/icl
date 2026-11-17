@@ -1,0 +1,23 @@
+{
+  "dimension": 4,
+  "train_context": 31,
+  "heads": 1,
+  "initializations": [0.01, 0.02, 0.04, 0.08, 0.1],
+  "seeds": [10, 11, 12],
+  "train_prompts": 5000,
+  "validation_prompts": 1024,
+  "batch_size": 256,
+  "updates": 12001,
+  "learning_rate": 0.03,
+  "evaluate_every": 25,
+  "checkpoint_every": 100,
+  "fit_initialization": 0.1,
+  "fit_through_update": 2000,
+  "context_evaluation_prompts": 2048,
+  "context_evaluation_seed_offset": 910000,
+  "context_evaluation_maximum": 124,
+  "context_lengths": [4, 8, 31],
+  "context_steps": [0, 100, 200, 300, 400, 500, 600, 700, 800, 900, 1000, 1200, 1400, 1600, 1800, 2000],
+  "device": "cuda",
+  "cpu_cores": 4
+}
