@@ -84,6 +84,15 @@ sweep["metrics"]["test_risk"]                 # [304, 39060]
 
 `python load.py compare SWEEP_A SWEEP_B` reports the largest differences between matching chunks of two sweeps, for example GPU vs. CPU.
 
+## Plotting
+
+```bash
+python plot.py results/<sweep_id>            # ~1 min; writes figures/{main,exploratory}/*.{png,pdf}
+python plot.py results/<sweep_id> --onset-alpha 0.5 --converge-frac 0.9 --only main
+```
+
+`figures/main/` has one figure per question (onset & speed, generalization, persistence, tuning sensitivity), comparing one selected config per optimizer. `figures/exploratory/` covers the whole grid with no selection rule: landscapes, divergence, ε sensitivity, onset vs. convergence, and every run's curve. The selection rule and metric definitions are in the docstring of [plot.py](plot.py) and in `figures/selected_configs.json`.
+
 ## Scope
 
 Task diversity is deferred: every training prompt has its own w. "Persistence" here means stability of the in-context solution over continued training, not a switch to memorizing training tasks. Generalization covers only what Nandan's study measures: held-out prompts and context lengths 4, 8 and 31.

@@ -1,0 +1,67 @@
+{
+  "definitions": "(also printed into selected_configs.json):\n  score        mean of log10(validation risk) over training, averaged on a log-spaced\n               step grid (rewards reaching low risk early and staying there)\n  selection    per optimizer, the hyperparameter combination with the lowest score\n               averaged over all 15 (seed, epsilon) conditions; combos with any\n               diverged run are excluded. Reported numbers use test metrics.\n  onset        first evaluated step with test alpha >= --onset-alpha\n  convergence  first evaluated step where test risk has made --converge-frac of its\n               total drop (risk <= final + (1 - frac) * (initial - final))\n  final        mean over the last 10 evaluations (steps ~39k-50k), so single-step\n               evaluation noise does not masquerade as a difference\n  rise         final test risk / mean test risk over [convergence, 10 x convergence] - 1;\n               > 0 means the solution degraded under continued training",
+  "onset_alpha": 0.5,
+  "converge_frac": 0.9,
+  "selected": {
+    "sgd": {
+      "hyperparameters": {
+        "lr": 0.03,
+        "momentum": 0.9,
+        "weight_decay": 0.0
+      },
+      "score_mean_log10_val_risk": -0.4407437697641229,
+      "runs": 15,
+      "median_test_onset_step": 147.0,
+      "median_test_convergence_step": 164.0,
+      "median_final_test_risk": 0.14431096613407135,
+      "median_final_test_alpha": 0.8465121388435364,
+      "median_rise": -0.03550124300553381
+    },
+    "adam": {
+      "hyperparameters": {
+        "lr": 0.03,
+        "beta1": 0.0,
+        "beta2": 0.999,
+        "eps": 1e-06
+      },
+      "score_mean_log10_val_risk": -0.6050616002606882,
+      "runs": 15,
+      "median_test_onset_step": 16.0,
+      "median_test_convergence_step": 21.0,
+      "median_final_test_risk": 0.14853200316429138,
+      "median_final_test_alpha": 0.8384014368057251,
+      "median_rise": -0.031058175286602818
+    },
+    "adamw": {
+      "hyperparameters": {
+        "lr": 0.03,
+        "beta1": 0.0,
+        "beta2": 0.999,
+        "eps": 1e-06,
+        "weight_decay": 0.0001
+      },
+      "score_mean_log10_val_risk": -0.6050985910859322,
+      "runs": 15,
+      "median_test_onset_step": 16.0,
+      "median_test_convergence_step": 21.0,
+      "median_final_test_risk": 0.14857903122901917,
+      "median_final_test_alpha": 0.8384382128715515,
+      "median_rise": -0.03263103461125383
+    },
+    "muon": {
+      "hyperparameters": {
+        "lr": 0.1,
+        "momentum": 0.0,
+        "nesterov": 0.0,
+        "weight_decay": 0.1
+      },
+      "score_mean_log10_val_risk": -0.6024205538189993,
+      "runs": 15,
+      "median_test_onset_step": 16.0,
+      "median_test_convergence_step": 17.0,
+      "median_final_test_risk": 0.1584349125623703,
+      "median_final_test_alpha": 0.8176220655441284,
+      "median_rise": -0.013685231601810122
+    }
+  }
+}
