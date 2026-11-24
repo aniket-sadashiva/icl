@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Query NMSE at $\kappa=100$. The last four columns use 40 examples. Zeroing and shuffling change the demonstration labels while retaining the original query target. The sign-flipped task reverses both the demonstration labels and the correct query target.}
+\label{tab:conditioning-label-controls}
+\begin{tabular}{lrrrrr}
+\toprule
+Optimizer & No examples & Correct & Zeroed & Shuffled & Sign-flipped task \\
+\midrule
+AdamW & 0.9977 & 0.009095 & 1.016 & 1.589 & 0.009716 \\
+Muon & 0.9954 & 0.001702 & 1.015 & 1.754 & 0.001608 \\
+Momentum SGD & 0.9996 & 0.03919 & 1.015 & 1.437 & 0.03886 \\
+\bottomrule
+\end{tabular}
+\end{table}

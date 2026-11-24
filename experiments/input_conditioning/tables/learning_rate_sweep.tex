@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Validation normalized MSE at 40 examples for each learning rate. Bold marks the selected rate within each optimizer and condition. A dash denotes an untested setting. Momentum SGD at $\kappa=100$ and $10^{-2}$ diverged at update 15 (div.).}
+\label{tab:conditioning-lr}
+\begin{tabular}{lrrrrrr}
+\toprule
+\textbf{AdamW} & $3\!\times\!10^{-6}$ & $10^{-5}$ & $3\!\times\!10^{-5}$ & $10^{-4}$ & $3\!\times\!10^{-4}$ & $10^{-3}$ \\
+\midrule
+$\kappa=1$ & 0.261 & 0.0623 & 0.022 & \textbf{0.0151} & 0.97 & \textemdash \\
+$\kappa=10$ & 0.284 & 0.0333 & \textbf{0.0077} & 0.00986 & \textemdash & \textemdash \\
+$\kappa=100$ & 0.187 & 0.0354 & \textbf{0.00837} & 0.00937 & 0.0151 & 1.13 \\
+\addlinespace[0.4em]
+\midrule
+\textbf{Muon} & $10^{-4}$ & $3\!\times\!10^{-4}$ & $10^{-3}$ & $2\!\times\!10^{-3}$ & $5\!\times\!10^{-3}$ & $10^{-2}$ \\
+\midrule
+$\kappa=1$ & 0.0058 & \textbf{0.00254} & 0.00294 & 0.00366 & 0.00417 & \textemdash \\
+$\kappa=10$ & 0.00443 & 0.00316 & 0.00272 & \textbf{0.00256} & 0.00384 & \textemdash \\
+$\kappa=100$ & 0.00406 & 0.00201 & \textbf{0.00169} & 0.00196 & 0.00674 & 0.895 \\
+\addlinespace[0.4em]
+\midrule
+\textbf{Momentum SGD} & $3\!\times\!10^{-5}$ & $10^{-4}$ & $3\!\times\!10^{-4}$ & $10^{-3}$ & $3\!\times\!10^{-3}$ & $10^{-2}$ \\
+\midrule
+$\kappa=1$ & 0.971 & 0.972 & \textbf{0.969} & 1.1 & \textemdash & \textemdash \\
+$\kappa=10$ & 0.969 & 0.179 & \textbf{0.0381} & 1.13 & \textemdash & \textemdash \\
+$\kappa=100$ & 0.154 & 0.0703 & \textbf{0.0313} & 0.0337 & 0.314 & div. \\
+\bottomrule
+\end{tabular}
+\end{table}

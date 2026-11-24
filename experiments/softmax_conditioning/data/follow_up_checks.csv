@@ -1,0 +1,97 @@
+check,kappa,optimizer,lr,muon_aux_lr,adam_beta2,seed,updates,onset_half,onset_tenth,final_validation
+"onset, 10-update resolution",1,adam,0.0003,,0.999,601,1500,260,180,
+"onset, 10-update resolution",1,adam,0.0003,,0.999,602,1500,340,220,
+"onset, 10-update resolution",1,adam,0.0003,,0.999,603,1500,280,170,
+"onset, 10-update resolution",1,adam,0.001,,0.999,601,1500,280,160,
+"onset, 10-update resolution",1,adam,0.001,,0.999,602,1500,230,120,
+"onset, 10-update resolution",1,adam,0.001,,0.999,603,1500,360,140,
+"onset, 10-update resolution",1,adam,0.003,,0.999,601,1500,930,100,
+"onset, 10-update resolution",1,adam,0.003,,0.999,602,1500,1170,90,
+"onset, 10-update resolution",1,adam,0.003,,0.999,603,1500,1240,90,
+"onset, 10-update resolution",1,muon,0.003,0.001,,601,1500,370,260,
+"onset, 10-update resolution",1,muon,0.003,0.001,,602,1500,380,270,
+"onset, 10-update resolution",1,muon,0.003,0.001,,603,1500,390,260,
+"onset, 10-update resolution",1,muon,0.01,0.001,,601,1500,210,120,
+"onset, 10-update resolution",1,muon,0.01,0.001,,602,1500,210,130,
+"onset, 10-update resolution",1,muon,0.01,0.001,,603,1500,190,120,
+"onset, 10-update resolution",1,muon,0.03,0.001,,601,1500,110,60,
+"onset, 10-update resolution",1,muon,0.03,0.001,,602,1500,140,60,
+"onset, 10-update resolution",1,muon,0.03,0.001,,603,1500,130,60,
+"onset, 10-update resolution",1,muon,0.1,0.001,,601,1500,,30,
+"onset, 10-update resolution",1,muon,0.1,0.001,,602,1500,1250,30,
+"onset, 10-update resolution",1,muon,0.1,0.001,,603,1500,1020,30,
+"onset, 10-update resolution",100,adam,0.0003,,0.999,601,1500,110,40,
+"onset, 10-update resolution",100,adam,0.0003,,0.999,602,1500,150,40,
+"onset, 10-update resolution",100,adam,0.0003,,0.999,603,1500,190,40,
+"onset, 10-update resolution",100,adam,0.001,,0.999,601,1500,80,20,
+"onset, 10-update resolution",100,adam,0.001,,0.999,602,1500,100,20,
+"onset, 10-update resolution",100,adam,0.001,,0.999,603,1500,100,20,
+"onset, 10-update resolution",100,adam,0.003,,0.999,601,1500,90,10,
+"onset, 10-update resolution",100,adam,0.003,,0.999,602,1500,100,10,
+"onset, 10-update resolution",100,adam,0.003,,0.999,603,1500,70,10,
+"onset, 10-update resolution",100,muon,0.003,0.001,,601,1500,220,120,
+"onset, 10-update resolution",100,muon,0.003,0.001,,602,1500,240,120,
+"onset, 10-update resolution",100,muon,0.003,0.001,,603,1500,200,120,
+"onset, 10-update resolution",100,muon,0.01,0.001,,601,1500,110,70,
+"onset, 10-update resolution",100,muon,0.01,0.001,,602,1500,130,70,
+"onset, 10-update resolution",100,muon,0.01,0.001,,603,1500,110,60,
+"onset, 10-update resolution",100,muon,0.03,0.001,,601,1500,60,30,
+"onset, 10-update resolution",100,muon,0.03,0.001,,602,1500,70,30,
+"onset, 10-update resolution",100,muon,0.03,0.001,,603,1500,70,30,
+"onset, 10-update resolution",100,muon,0.1,0.001,,601,1500,40,20,
+"onset, 10-update resolution",100,muon,0.1,0.001,,602,1500,40,20,
+"onset, 10-update resolution",100,muon,0.1,0.001,,603,1500,40,20,
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.0003,0.0001,,501,12000,3500,2100,0.3544076681137085
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.0003,0.0003,,501,12000,2100,1300,0.35529476404190063
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.0003,0.001,,501,12000,1100,700,0.3608887791633606
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.001,0.0001,,501,12000,1800,900,0.3553483486175537
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.001,0.0003,,501,12000,1200,700,0.35720202326774597
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.001,0.001,,501,12000,700,500,0.36234351992607117
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.003,0.0001,,501,12000,900,400,0.3580287992954254
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.003,0.0003,,501,12000,700,400,0.3594287633895874
+"Muon rate x auxiliary rate, 12k updates",1,muon,0.003,0.001,,501,12000,400,300,0.3649117350578308
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.0003,0.0001,,501,12000,2100,1000,0.2627545893192291
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.0003,0.0003,,501,12000,1100,600,0.2641246020793915
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.0003,0.001,,501,12000,500,300,0.2684442102909088
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.001,0.0001,,501,12000,1100,500,0.2632630467414856
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.001,0.0003,,501,12000,700,400,0.2646995484828949
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.001,0.001,,501,12000,400,200,0.2691708505153656
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.003,0.0001,,501,12000,600,300,0.2669827938079834
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.003,0.0003,,501,12000,400,200,0.26845452189445496
+"Muon rate x auxiliary rate, 12k updates",100,muon,0.003,0.001,,501,12000,300,200,0.2715431749820709
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.95,601,1500,310,180,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.95,602,1500,220,130,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.95,603,1500,460,170,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.99,601,1500,280,160,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.99,602,1500,200,120,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.001,,0.99,603,1500,360,140,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.002,,0.999,601,1500,410,110,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.002,,0.999,602,1500,400,80,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.002,,0.999,603,1500,700,200,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.95,601,1500,790,100,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.95,602,1500,1150,90,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.95,603,1500,840,80,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.99,601,1500,710,100,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.99,602,1500,830,90,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.003,,0.99,603,1500,780,80,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.005,,0.999,601,1500,,,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.005,,0.999,602,1500,,,
+"Adam rate and beta2 bracket, 10-update resolution",1,adam,0.005,,0.999,603,1500,,,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.95,601,1500,80,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.95,602,1500,100,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.95,603,1500,100,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.99,601,1500,80,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.99,602,1500,100,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.001,,0.99,603,1500,100,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.002,,0.999,601,1500,100,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.002,,0.999,602,1500,70,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.002,,0.999,603,1500,70,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.95,601,1500,90,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.95,602,1500,90,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.95,603,1500,70,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.99,601,1500,90,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.99,602,1500,90,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.003,,0.99,603,1500,70,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.005,,0.999,601,1500,190,10,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.005,,0.999,602,1500,350,20,
+"Adam rate and beta2 bracket, 10-update resolution",100,adam,0.005,,0.999,603,1500,150,10,
