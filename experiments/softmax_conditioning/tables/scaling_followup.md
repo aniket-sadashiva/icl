@@ -1,16 +1,18 @@
 ## 1. Onset at every update where Adam and Muon are one evaluation apart
 
-Each run replayed over updates 0-300 at every update; every replay reproduces the run's logged evaluations exactly. Onset: the first of two consecutive evaluations with learned fraction >= 0.5.
+Each run replayed at every update (Adam and Muon over updates 0-300, SGD over 0-2,000); every replay reproduces the run's logged evaluations exactly. Onset: the first of two consecutive evaluations with learned fraction >= 0.5.
 
 | d | N | optimizer | every 10 updates (seeds 10, 11, 12) | every update (seeds 10, 11, 12) | median, every update |
 |---|---|---|---|---|---|
 | 4 | 31 | Adam | 80, 90, 80 | 76, 84, 79 | 79 |
 | 4 | 31 | Muon | 70, 70, 70 | 65, 68, 65 | 65 |
+| 4 | 31 | SGD | 1070, 710, 1180 | 1064, 703, 1162 | 1064 |
 | 8 | 127 | Adam | 90, 80, 120 | 86, 79, 114 | 86 |
 | 8 | 127 | Muon | 70, 80, 80 | 68, 73, 76 | 73 |
+| 8 | 127 | SGD | 1580, 1230, 1670 | 1578, 1229, 1665 | 1578 |
 
-Muon lead at (4, 31): every 10 updates 1.14×, every update 1.22×.
-Muon lead at (8, 127): every 10 updates 1.12×, every update 1.18×.
+At (4, 31): Muon lead every 10 updates 1.14×, every update 1.22×. At every update SGD reaches onset 13.5× later than Adam and 16.4× later than Muon.
+At (8, 127): Muon lead every 10 updates 1.12×, every update 1.18×. At every update SGD reaches onset 18.3× later than Adam and 21.6× later than Muon.
 
 ## 2. Onset relative to each run's own level
 
