@@ -1,0 +1,46 @@
+kappa,optimizer,learning_rate,status,validation_nmse,selected,source,trial
+1,AdamW,3e-06,completed,0.2609912601436065,False,new A100,k1-adamw-lr3e-06-h0.999-s501
+1,AdamW,1e-05,completed,0.062313455395730966,False,new A100,k1-adamw-lr1e-05-h0.999-s501
+1,AdamW,3e-05,completed,0.021960466903210518,False,new A100,k1-adamw-lr3e-05-h0.999-s501
+1,AdamW,0.0001,completed,0.015123988072769913,True,prior CPU,k1-adamw-lr0.0001-h0.999-s501
+1,AdamW,0.0003,completed,0.9701399037370322,False,new A100,k1-adamw-lr0.0003-h0.999-s501
+1,Muon,0.0001,completed,0.005795910333900434,False,new A100,k1-muon-lr0.0001-h0.95-s501
+1,Muon,0.0003,completed,0.0025375519621280707,True,new A100,k1-muon-lr0.0003-h0.95-s501
+1,Muon,0.001,completed,0.002943024952214346,False,new A100,k1-muon-lr0.001-h0.95-s501
+1,Muon,0.002,completed,0.003658475311850618,False,new A100,k1-muon-lr0.002-h0.95-s501
+1,Muon,0.005,completed,0.004168857494346085,False,prior CPU,k1-muon-lr0.005-h0.95-s501
+1,Momentum SGD,3e-05,completed,0.9709175563447247,False,new A100,k1-sgd-lr3e-05-h0.9-s501
+1,Momentum SGD,0.0001,completed,0.9717087577676723,False,new A100,k1-sgd-lr0.0001-h0.9-s501
+1,Momentum SGD,0.0003,completed,0.9688544943865991,True,new A100,k1-sgd-lr0.0003-h0.9-s501
+1,Momentum SGD,0.001,completed,1.1020644629179515,False,prior CPU,k1-sgd-lr0.001-h0.9-s501
+10,AdamW,3e-06,completed,0.2842112160549732,False,new A100,k10-adamw-lr3e-06-h0.999-s501
+10,AdamW,1e-05,completed,0.03332827004070295,False,new A100,k10-adamw-lr1e-05-h0.999-s501
+10,AdamW,3e-05,completed,0.0076974932027914274,True,new A100,k10-adamw-lr3e-05-h0.999-s501
+10,AdamW,0.0001,completed,0.009861576010436756,False,prior CPU,k10-adamw-lr0.0001-h0.999-s501
+10,Muon,0.0001,completed,0.0044284300586152625,False,new A100,k10-muon-lr0.0001-h0.95-s501
+10,Muon,0.0003,completed,0.0031570014952664763,False,new A100,k10-muon-lr0.0003-h0.95-s501
+10,Muon,0.001,completed,0.0027223081835509254,False,new A100,k10-muon-lr0.001-h0.95-s501
+10,Muon,0.002,completed,0.002559744830448807,True,new A100,k10-muon-lr0.002-h0.95-s501
+10,Muon,0.005,completed,0.0038397727415201196,False,prior CPU,k10-muon-lr0.005-h0.95-s501
+10,Momentum SGD,3e-05,completed,0.9690523815484995,False,new A100,k10-sgd-lr3e-05-h0.9-s501
+10,Momentum SGD,0.0001,completed,0.17945058134437347,False,new A100,k10-sgd-lr0.0001-h0.9-s501
+10,Momentum SGD,0.0003,completed,0.03808323489492782,True,new A100,k10-sgd-lr0.0003-h0.9-s501
+10,Momentum SGD,0.001,completed,1.1308890885075016,False,prior CPU,k10-sgd-lr0.001-h0.9-s501
+100,AdamW,3e-06,completed,0.1867918844006159,False,new A100,k100-adamw-lr3e-06-h0.999-s501
+100,AdamW,1e-05,completed,0.03542233610768335,False,new A100,k100-adamw-lr1e-05-h0.999-s501
+100,AdamW,3e-05,completed,0.00837162903540114,True,prior CPU,k100-adamw-lr3e-05-h0.999-s501
+100,AdamW,0.0001,completed,0.009371689114254123,False,prior CPU,k100-adamw-lr0.0001-h0.999-s501
+100,AdamW,0.0003,completed,0.015118910750408813,False,prior CPU,k100-adamw-lr0.0003-h0.999-s501
+100,AdamW,0.001,completed,1.1302308176020786,False,prior CPU,k100-adamw-lr0.001-h0.999-s501
+100,Muon,0.0001,completed,0.004058967677997227,False,new A100,k100-muon-lr0.0001-h0.95-s501
+100,Muon,0.0003,completed,0.002011566199685788,False,new A100,k100-muon-lr0.0003-h0.95-s501
+100,Muon,0.001,completed,0.0016879880589121042,True,prior A100,k100-muon-lr0.001-h0.95-s501
+100,Muon,0.002,completed,0.0019643940733502507,False,prior A100,k100-muon-lr0.002-h0.95-s501
+100,Muon,0.005,completed,0.006742236223786025,False,prior A100,k100-muon-lr0.005-h0.95-s501
+100,Muon,0.01,completed,0.8950012342900299,False,prior A100,k100-muon-lr0.01-h0.95-s501
+100,Momentum SGD,3e-05,completed,0.1544985357005615,False,new A100,k100-sgd-lr3e-05-h0.9-s501
+100,Momentum SGD,0.0001,completed,0.07033635493695453,False,new A100,k100-sgd-lr0.0001-h0.9-s501
+100,Momentum SGD,0.0003,completed,0.03130662694769093,True,prior CPU,k100-sgd-lr0.0003-h0.9-s501
+100,Momentum SGD,0.001,completed,0.03365051254212448,False,prior CPU,k100-sgd-lr0.001-h0.9-s501
+100,Momentum SGD,0.003,completed,0.3138066901119885,False,prior CPU,k100-sgd-lr0.003-h0.9-s501
+100,Momentum SGD,0.01,FloatingPointError,,False,prior CPU,k100-sgd-lr0.01-h0.9-s501

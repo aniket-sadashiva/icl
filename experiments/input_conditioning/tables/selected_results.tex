@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\small
+\caption{Selected learning rates and normalized MSE at 40 in-context examples. Bold marks the lowest held-out error in each condition. Intervals are 95\% prompt-bootstrap intervals for the checkpoint trained on seed 501. Device identifies the training hardware.}
+\label{tab:conditioning-selected}
+\begin{tabular}{llrrrrl}
+\toprule
+$\kappa$ & Optimizer & Selected LR & Validation & Held-out & 95\% interval & Device \\
+\midrule
+1 & AdamW & $10^{-4}$ & 0.0151 & 0.0135 & [0.0123, 0.0147] & CPU \\
+ & Muon & $3\!\times\!10^{-4}$ & 0.00254 & \textbf{0.00313} & [0.00275, 0.0036] & A100 \\
+ & Momentum SGD & $3\!\times\!10^{-4}$ & 0.969 & 0.954 & [0.877, 1.04] & A100 \\
+\addlinespace[0.45em]
+10 & AdamW & $3\!\times\!10^{-5}$ & 0.0077 & 0.00732 & [0.00669, 0.00801] & A100 \\
+ & Muon & $2\!\times\!10^{-3}$ & 0.00256 & \textbf{0.00289} & [0.00265, 0.00313] & A100 \\
+ & Momentum SGD & $3\!\times\!10^{-4}$ & 0.0381 & 0.037 & [0.0336, 0.0406] & A100 \\
+\addlinespace[0.45em]
+100 & AdamW & $3\!\times\!10^{-5}$ & 0.00837 & 0.00909 & [0.00834, 0.00988] & CPU \\
+ & Muon & $10^{-3}$ & 0.00169 & \textbf{0.0017} & [0.00156, 0.00186] & A100 \\
+ & Momentum SGD & $3\!\times\!10^{-4}$ & 0.0313 & 0.0392 & [0.0358, 0.0426] & CPU \\
+\bottomrule
+\end{tabular}
+\end{table}
