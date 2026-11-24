@@ -1,0 +1,3659 @@
+{
+  "plan": {
+    "schema": 1,
+    "study": "one-layer paired-token softmax attention; not exact Garg reproduction",
+    "width": 256,
+    "heads": 8,
+    "initialization_std": 0.05,
+    "batch_size": 128,
+    "evaluation_prompts": 2048,
+    "cores": 4,
+    "steps": 12000,
+    "pilot_steps": 3000,
+    "eval_every": 100,
+    "pilot_seed": 9,
+    "main_seeds": [
+      10,
+      11,
+      12
+    ],
+    "pilot_anchors": [
+      [
+        8,
+        31
+      ],
+      [
+        32,
+        63
+      ]
+    ],
+    "dimension_sweep": [
+      4,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "dimension_sweep_N": 31,
+    "context_sweep": [
+      3,
+      7,
+      11,
+      17,
+      31,
+      47,
+      63,
+      127
+    ],
+    "context_sweep_d": 8,
+    "learning_rates": {
+      "sgd": [
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0
+      ],
+      "adam": [
+        0.0001,
+        0.0003,
+        0.001,
+        0.003,
+        0.01
+      ],
+      "muon": [
+        0.003,
+        0.01,
+        0.03,
+        0.1,
+        0.3
+      ]
+    },
+    "muon_aux_lr": 0.001
+  },
+  "runs": [
+    {
+      "run_id": "747448d869cd4d4166ba1083d6240c49289108868a596f05caf9338d702ad944",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.03
+        }
+      }
+    },
+    {
+      "run_id": "3458bbe489ad9344b67f7ae1d6eee627565408d5a91c9bc4d7b823fd5f0dd973",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.03
+        }
+      }
+    },
+    {
+      "run_id": "5d1c25d8d051a27e799025b1c173353e91efce07c06db60ebc55715bb67bca33",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.1
+        }
+      }
+    },
+    {
+      "run_id": "b490ac4f7f088b552acc9bb7dfd6bb6294ebe1d75f55f47f082c140ef3126676",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.1
+        }
+      }
+    },
+    {
+      "run_id": "3a816888827acac3e231ac8922078df407a321a0be24d4d3d69ab24c96403c95",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "e4ef190e5a9c542c8d78aefe15c9a4ce6794d1bdb864c7b5c624259de7b7675f",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "e20273045fa348dbfdd1254319e5aa5939fe0f27d9f5ebca090f06d5a27c0c8e",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "3fb0e48a60c2058359fa18869d8738c04cfa50794fe6bbc862ce9a37057c686d",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 1.0
+        }
+      }
+    },
+    {
+      "run_id": "e94b7d4714a20535ae026170147994d92a43e35b5543cfe90ac247b212eb098d",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 3.0
+        }
+      }
+    },
+    {
+      "run_id": "7f8370168ba46f6a80d18e735108adaab365c2f3982f9002b7f41acfb192777e",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 3.0
+        }
+      }
+    },
+    {
+      "run_id": "759567a5baf3433d428f8bc22aad1ce868058baf617aaec01ad553573f6dbfce",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0001
+        }
+      }
+    },
+    {
+      "run_id": "1c06276901daecde601ee949af2e141b56638ee128810f234a6091c86dd69e64",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0001
+        }
+      }
+    },
+    {
+      "run_id": "43bfed8308b2ea9a56db8c36c1dd110bb8dd68ddb355fbba81d63bf2aa6d1397",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "6e2cb543ee86e8f800ab9040898b3fd4bd01dcafb36d7527d31bb054b9cc4e5e",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "a2fab8c68c092aa7637130ab8ffee4905329f91eb15ffc4789a19a1eeb80d276",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "acf35758d7f857a391352485e22961d1a0e860fb3b14bd06f71104e217ec2300",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "0252026a8c89be99a4ccdfd367fa1836874fc5de547b3406e767dc7921cc0241",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.003
+        }
+      }
+    },
+    {
+      "run_id": "c306929d93213c9a7be1f865fb61ff00ab28c46e11fd4fd35d6bb1eb123614bf",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.003
+        }
+      }
+    },
+    {
+      "run_id": "3b573714204efa704706e5b7de4660bfc6cdb635c6b63fbee7817a955f5affdd",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "run_id": "fc2393c927ee8c1c2dc8ffcae74fca20196bba122def774e064e62effb6b6670",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.01
+        }
+      }
+    },
+    {
+      "run_id": "baf49ef7a34c4ead6f329c6ee6dd81b4c12501e91d89d98a2d3f874ae65cd3a8",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.003,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "eb9e606a4b5404141df0f4ef65107b9b1ee250b3310e0497a627b3fecb4a62a0",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.003,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "668af2f3ab1c2763b234dae29ce00444883a0839bb088c3e2e2ad59f74b92404",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "9d32b758529af4ef94c62d59fe28cdfede3ce78b5a6487ed2c11d6ab3e5aa76e",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "2e0cea7ce6688d0c4253d2c17dd8ded0ee8458bfc3f6874232ce1327524db88a",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.03,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "bbc6741666fbe75a8edac503a7e48ca059a2a0b30f294161ffaeea96493a0a43",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.03,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "c2b8f24905ce6f301f5a406c0a52cd8f67a88a981d5d95c6a9ae19e64b1ba528",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.1,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "ce2bbb117a433f3353b14415f05f6c4c8dcc04ce59f2923ea11bf8447b07db6f",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.1,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "b32ba5e08d280fec1d3086097654f5e2bcd3124bde462319297373d365ffe80c",
+      "phase": "pilot",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 990831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.3,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "a0a4b79f23fbfa0bb7a38dd0c803c7426bd202d1e83cf94917ab8f79a93398a2",
+      "phase": "pilot",
+      "config": {
+        "d": 32,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300009,
+        "data_seed": 10108009,
+        "evaluation_seed": 993263,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.3,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "b76256379e2113d82b7a7658bb2a5e40178b5a7aa365d3410e56566202e79a8f",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "639dda06878d0ce6dd9c097edf881f0c5bedd19f80cdec1fa022c1c2ea43044b",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "e6c3db4cb097097941243ae3e938243b776c09d1c149cd81fabd02b2150f2e64",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "5ee70904f9148b848d2215101ff65910ab8d6e67da58894a60454f60d5188cfa",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "8c574203f359c7588217395d5a64e46359966b5c662b36a3661cde4345eadf8a",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "e04cf12a986ea631047f61e11b1d76398223a708067677563397b3edc9dfb440",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "62aaf1bb902aa92b39decbe3d8f628ab93036c642d0053bdc7878b2b633b789e",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "8ffd7e43cf6dbf1bdb9c78d8e15c63f611dbe054e60983fc28a2383a3b5449ae",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "1ae51fbb091707bde922db116f007a51da1c373859d606170b516c4921c42ee1",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "89eb358ddcaaf4e840045a19b119297ee1aebe4c12a1daaea9758bb0a6f9fb61",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "28780b219df4171bc7b70fd1ad92a34db082ec501892e788d7eb38e9ee83e87b",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "f9520dfa24d90e1614fc6740442e64ac9a715a6473a926f4909294f58ab97c9b",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "18719f5bdbbbadbdd21a6bb0eece2db81ba5416c4f1a2af08f6200a58839aae8",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "2e50b52d9483ffb7c43bb552b1255f7bfbb8ae751e198e7f12ddea9567f5e816",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "738d5c2bcd83ca2523fe04b92467b11935281b5c2a550dab44c057588950b2ed",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "667c20ecf77a5998e0465a809d4310a827fbbef3df9867183ed8f2e71af29bbd",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "722b5bcb2445f957db87c041cbadc49cfe135eb9b041e2fe3691d8743cb386e3",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "0a7f24ce70b64c6b6dc2041e7fae9bdf90f50001db22e42e8e02b0e3d02d86c3",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "74fe8b7c8d3dee59f39cc3f2a4cd130a3d9b9f2d73a4c6246d825963429b9d72",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "ff04906a5a71efc44b0f6b7355ddf897fc899a65910f912591ea350e0e338660",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "b06225fc9a9d6ad0f20c51ce6417b9c017ef82dd9e6b59c7dc9fd55f7cf44a19",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "18cba6a45edf0acc90c5a353e4a703e13a534454b1fa01693ea6c7a42ce3e8e6",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "be8a394113b6b1a1a4119c57c34165b181e27e6d2c9083d9ae5cd3d42165d05d",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "5d6980c00f9f10c995d84e129a72be356e837f53f4f8028a9aca6a606409c23a",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "0c2f347dc88385b7997a7b2b4319ff88fc2b7d035c193c044e0de53f452099e4",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "70bc7c14bac548763257a83cf23dd8ffe0b70394dad3d1f7e6944ef66c3c71ca",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "ff7219721f24ee919d09c06f9f76130b3a393c4263f42d2dce99576bc32e4ef5",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "9eb6bd8d299f5ece37db3a4c8b08ec7f2fe70c72c230dfec4175ec9351b149a8",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1001631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "f4b2609fd9ca53a064db62a7d8ef93156b2f645c200814ff09c74cb24798c1a2",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1011631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "6378f3bf6cc0fa54f50be382f797b0ee3cfdecef51d6c4bf32ee4a85a5460f65",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1021631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "ca9401fa910002d82b346b0005656352983cc7c90fe81b73b742883b8334a7ae",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1003231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "452ec2d35b4fb6eab38c66aeb17a2a3ab568d646b0046e23400c9f97dbcf3d5a",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1013231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "19a31361aa7840e0a08f408e9de1af2ddd98fc9d2b20809bb1f678d65547d480",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1023231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "5306ab1ee4d49a7d80129d12856b7040e1e5a10e30a9cfa9a7a1f3cc79ffafc4",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1006431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "b35dbd707ab3bb7ca3e55eac9071f63238d462e22770cb70082495f2d4915c42",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1016431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "e706a9ba93dcaae78679714304f963b53c4a1129c0805b1ac2af386aa9cd3f66",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1026431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "31c0979dd8c8aaa21443c29bfbce446b96757067bcba096dd3d2532d47c78373",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1012831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "9bc3084d9474f3dcb7cd3edf531760b81112befebe2b32dabe0e43d8b8d4b79a",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1022831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "78a1934318abdb3499f8e2073db8447cdd393624b232186deb2c9d5b9552a447",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1032831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "sgd",
+          "lr": 0.3
+        }
+      }
+    },
+    {
+      "run_id": "f3e0cf7f116efad6265f429695dd25c00bd334373ca60ae0b99cad4ea1be6c51",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "07eb026501040650950e575bb6adf0008b3bd6e939e09289e44a0457bdcd252a",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "9ff33503ef4aa59f342e7b72eef20ac5106691cf8a467548c648b2f0f809994a",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "1b6a650ae911edef612ad5e5420beeb32d1aa3b0941edf4ae9183e295be6dc98",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "834ff947321d3ae067a5a044f4f8c61e5f2bae32526255ab26040423f462daa0",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "672bda75c6f29f2fb21e8bbc6304c4c5bf5e753f1eea2c9afb787cf11946a2fc",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "5eba6d3f7cb265a193d5c209aebc3b531187662688523c37afa03a757c8641e4",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "910f106909c809444102433367d74fc40bc02c505a7509005b47c189e3e00906",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "a23e9fe0935a1e03306901d1260f88b1f105a49038d7ca8bbb60a8ede6d99f32",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "e84f667d6f94dd111717837a18440ae4686537ec7d694e11f52c8b10f6a5193a",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "cd65bfec821039fdd30aac59bbdfe00e8b35f3f065160d2877506914f126abb0",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "df4b4ac9662ceac7f6379bf3e35a031b56b40c6e1d8688d7983aaa492cf5443f",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "6a5194683b5610430cb32d5b415bb029a886fa0e97d342cb66adf26e4c72488d",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "b36a74cb7ec23a1bfcc204afc4d92aaf3dcce7840878dca4f57c4e36a32c1913",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "087bc69f3200e4805899a388be6b0f558127936dfa9317e8c859ea4416ffe345",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "2bcf2b09be415d4bf43b934600ae80d3f4b277e2e2eb9ef3cf11f158633b6d27",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "bb4b34bf01184cb95716cddcbe2c0e088c5ad570ae2270c70eb4528fb927de0c",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "e897625309429126a6b42a1f74398ad248c962fd0f703c78111a562cd0820c0e",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "15bc5b53aa82490837c58e9846a4b9f73cff3f59b1846026c6d2ccdeca6badff",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "3aebd450f9fe1d664e5e4ac05a8b643823c30538ee58f90c5364e9e419b65a9b",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "b90084af887e907584dbb91ab85edaed597ee629a0e59af398e145ce682917b3",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "f4b9c5986b48eb222ca5d22ed4d32c10052e39de266bc02844cc95c21807e162",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "791c689f2e75ee3beb535f37ceb2740221cc44462098d6c9253f3ff2064fee3e",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "23597c0e8850181cb48cd8c3ef6c60ff71cba1d1aa1831ff53a6b9dc9d4e6483",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "779aa8d0b888f53576b807373ee9f1acd119c245c284b7eded52779fbcb99506",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "babb2c5291f4d9b100cf0032155933947b46ebe8d3d583688eeab8ad650ad055",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "e87ff81c1da9b1c200e9abeb59111268b86100f358575d0300f7cf6130c744e6",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "5a389ece4f32a58a1f512f60090f759ac87b6932eace4215c150bdc8deaf5474",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1001631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "2241497ca531f9ffc0f8cbe33c40c5e0becda91cb3178d1d9f084c219789b63f",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1011631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "c1ecace355966cf7f26f0780789fc67e27062c5d94af2e1cbecf8cc469ffcb26",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1021631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "333632a99274c747bb72bc67a23ab5c8545e46289aae5143507603e719be3fa2",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1003231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "bf6671079589f6c4630fd0b0d0117460a1b61427bf4ccc6ec88c92ca0304619f",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1013231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "700cde9a3f69a7dc15a6ae286f7c8b386802d7948e68efe78775c9b4413102ad",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1023231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "a18d68d9f0dad786648659cc9b2c6de2090f7c3a51fc66cb6ae874c4b0cfb394",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1006431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "f50128ce75f4b4b3a097d00332ca683342ab2a779f9c151aa7b6a2d5baccefd6",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1016431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "113583e01e79fdcb25ef8d33c0c0b442f2c0c876fe4ffcf20a44019e12ac5df2",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1026431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "550003fc8551b272c2c9054794bf5bda94e67841093a9c1a8138e2b2610c67cc",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1012831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "3b4baeccd90c3d0726f71c694f309ea9a0fd181f41995c36832597e6d6623be7",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1022831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "91f070f381c35e44736d6170ea8c58e72ad54c6e7ba541df719783944202502d",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1032831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "adam",
+          "lr": 0.0003
+        }
+      }
+    },
+    {
+      "run_id": "49ffec8f5555365b0cf350438c1481137c98480cccb122503a9a568593c7a883",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "305df09776e4b5e542d5a16df351f5c52f3b940e5128e34f4ab45856d9bd2a93",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "18e8f2c375243902ebfdfd73a3612a7781465ff2a8778e9fa51aea7dbc8cb253",
+      "phase": "axes",
+      "config": {
+        "d": 4,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "f580835fbd7bb6b665b81d63cd02f168a914d7405a8c83fbe520019224d27fc3",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "02ca04c0dd93f82adeb5bb13bb158ae2016aa0adfb551be0da86c0abbdfd88b9",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7417005086a21e5837d06a35bc3113645551709de91e8f94d6e9bf38fa6139c6",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 3,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020803,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "43f67f244fc1eab87597e1c14f7cfc8968c7ccc287c31c418861c92ea352e258",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "c5854b613312484e20c672c7ea03b6088a3c39ba23b2fc96946ff31feb30abef",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "83330f97b8cbc4f2285b9c0ece8fde4d600e5ac231cdd8e89b3206c8da52e31a",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 7,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020807,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "22896937849ca7617a7739d972d5b3b2fc0bce9a48214085cf393fbe267e236e",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7d6b0e2cb73f20d4bdf9ad1eed5ab2a61eca08009c1abd5deb8af6c7e936115c",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "44d3c15cfed8a6ca1b171609b9114bd16d5db2857da6323bb7262af83ba1dac0",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 11,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020811,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "e296a99943040e4ff3458d873bc0e95fde406431e49afed4d32b397e51cae573",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7c4764ca54ceaba2d3012b8d1ac159f8e6c79c8396d460f364a2948b235f1ff9",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7e144ad45c5ee0b6a450ef258926a13288139e61e318a61d6b2c9ee04861c375",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 17,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020817,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "e9967cf7550f6df887c5ab5bc0d10b99442e922ce35cb16f140ce10b9e04b9da",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "e8c0f967b985f4641e600f71b7bc5c9dc91fd7e3d6bb5f4d952f47a920f125c7",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "ffd87dc4ba4e65b5e94a41235bc71e90b13d487c6e836f61dcdef2b0ed46486f",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "3808bfc66b6a2f52e378082fff04cc55781a0c12fdd22f28f588ca882b4810ab",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "92ab333d41545c35a6e04e30703489277dc5b8db5373bd6d93bc0e1c27c943eb",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "ced5ec9ae2edf992911a0797f184e0b15912e92fe3b7d8d7ed6d35318756496d",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 47,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020847,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "5c169abfa1e29cb2a81a7873d60dfefeac2a41807fe1585de7bb9957def5b9d1",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "6f133e3256b253e0cd48c7310d3af11a32cf8c6f32243c8e765ea871c3a9fc79",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "728568ed097d38e26db1fd041cf267f77b250384508baaaacc08e6cfe7fc6214",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 63,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020863,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "e7ad009202dba798ee01c43b0adb319280b13cd01965bfa0ee83e7e53a6012e0",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1000927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "cc0a2a9e264e90aa09a57237711a47440d5be66c6e8b91919f9d595fbeee741c",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1010927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "8dfe0025b0fc478178e9f25f6cb945f00010a8f0b2981493c921c335421a6be9",
+      "phase": "axes",
+      "config": {
+        "d": 8,
+        "N": 127,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1020927,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "1e894f4ae8d18b8ccc85d2aa196603343b3db648d5088e1dc86bbf8ae4f0efd6",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1001631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "67a8ec20d40ddb61d1e188fb92fd20a4ae960a8deb6762c2bfd1c2a72b94573a",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1011631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "33307a464da53fd1e925b37613702e09ebd7f05a8fff992ee57d1f2b44eb7b7d",
+      "phase": "axes",
+      "config": {
+        "d": 16,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1021631,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "294a44c18ad6df8cafdf0b2aeaea3c31bea328b4eecc2c30512bf31242a58720",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1003231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7387c5c2e6a3922c62b1c6e760a14857e9fec254a65f5716a7952631fbb30dc4",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1013231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "c438c320537ade2f88625ee148d0382067104831baeb916e3aa7bf785529f59e",
+      "phase": "axes",
+      "config": {
+        "d": 32,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1023231,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "c10d85fbfc6a2405948ca7ab75d0d034cf92ddcf8e91d318e984980842199291",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1006431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "7fc950da8bf2362de5ed8b1148b733c7cea6b9fbc24dd26de28a0e9a90954251",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1016431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "d908166319f51192a62633527d728c72539ec81a246a65a5ca860e3e2af36a5d",
+      "phase": "axes",
+      "config": {
+        "d": 64,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1026431,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "571173e93219a0f552a3715969144e436e0e7d23a6e174841f37022b3218bc84",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300010,
+        "data_seed": 10120010,
+        "evaluation_seed": 1012831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "c00ba9287c4b46e600b0179ab35568d2f1c9762b02312acfb27beec75ef8ff15",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300011,
+        "data_seed": 10132011,
+        "evaluation_seed": 1022831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    },
+    {
+      "run_id": "f1f0d1db3b5819c8ca35b45516c068e709dd6570b8b30677dcb9373c81168eea",
+      "phase": "axes",
+      "config": {
+        "d": 128,
+        "N": 31,
+        "width": 256,
+        "heads": 8,
+        "init": 0.05,
+        "model_seed": 300012,
+        "data_seed": 10144012,
+        "evaluation_seed": 1032831,
+        "batch_size": 128,
+        "evaluation_prompts": 2048,
+        "cores": 4,
+        "steps": 12000,
+        "eval_every": 100,
+        "device": "cuda",
+        "optimizer": {
+          "name": "muon",
+          "lr": 0.01,
+          "aux_lr": 0.001
+        }
+      }
+    }
+  ],
+  "locked_rates": {
+    "sgd": 0.3,
+    "adam": 0.0003,
+    "muon": 0.01
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "normalized_mse": 0.14032220840454102,
+  "baseline_mse": 1.0077486038208008,
+  "bayes_mse": 3.876369203111105e-15,
+  "learned_fraction": 0.8607567548751831,
+  "label_effect": 0.8667516708374023,
+  "step": 12000,
+  "processed_prompts": 1536000,
+  "seconds": 158.07892222423106,
+  "run_id": "728568ed097d38e26db1fd041cf267f77b250384508baaaacc08e6cfe7fc6214"
+}

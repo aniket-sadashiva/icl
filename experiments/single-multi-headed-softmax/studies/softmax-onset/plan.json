@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "study": "one-layer paired-token softmax attention; not exact Garg reproduction",
+  "width": 256,
+  "heads": 8,
+  "initialization_std": 0.05,
+  "batch_size": 128,
+  "evaluation_prompts": 2048,
+  "cores": 4,
+  "steps": 12000,
+  "pilot_steps": 3000,
+  "eval_every": 100,
+  "pilot_seed": 9,
+  "main_seeds": [10, 11, 12],
+  "pilot_anchors": [[8, 31], [32, 63]],
+  "dimension_sweep": [4, 8, 16, 32, 64, 128],
+  "dimension_sweep_N": 31,
+  "context_sweep": [3, 7, 11, 17, 31, 47, 63, 127],
+  "context_sweep_d": 8,
+  "learning_rates": {
+    "sgd": [0.03, 0.1, 0.3, 1.0, 3.0],
+    "adam": [0.0001, 0.0003, 0.001, 0.003, 0.01],
+    "muon": [0.003, 0.01, 0.03, 0.1, 0.3]
+  },
+  "muon_aux_lr": 0.001
+}
