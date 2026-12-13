@@ -1,0 +1,69 @@
+{
+"k1-adam": {
+"timed": 20,
+"all_half": 384.0,
+"all_half_seeds": [
+384.0,
+592.0,
+336.0
+],
+"slope_vs_lambda": null,
+"weakest_timed": 20
+},
+"k1-muon": {
+"timed": 20,
+"all_half": 224.0,
+"all_half_seeds": [
+272.0,
+224.0,
+224.0
+],
+"slope_vs_lambda": null,
+"weakest_timed": 20
+},
+"k10-adam": {
+"timed": 20,
+"all_half": 6600.0,
+"all_half_seeds": [
+5600.0,
+7600.0,
+6600.0
+],
+"slope_vs_lambda": -1.82,
+"weakest_timed": 20
+},
+"k10-muon": {
+"timed": 20,
+"all_half": 1376.0,
+"all_half_seeds": [
+1376.0,
+1232.0,
+1600.0
+],
+"slope_vs_lambda": -1.11,
+"weakest_timed": 20
+},
+"k100-adam": {
+"timed": 13,
+"all_half": 6200.0,
+"all_half_seeds": [
+6600.0,
+5400.0,
+6200.0
+],
+"slope_vs_lambda": -1.68,
+"weakest_timed": 13
+},
+"k100-muon": {
+"timed": 13,
+"all_half": 864.0,
+"all_half_seeds": [
+1184.0,
+864.0,
+848.0
+],
+"slope_vs_lambda": -1.0,
+"weakest_timed": 13
+}
+}
+late error vs floor (timed directions): largest |difference| 0.127; runs ending >0.02 below the floor: 0

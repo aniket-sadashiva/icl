@@ -1,0 +1,3 @@
+mu=0.95: plain gain 6.245 (closed form 6.245, simulated 6.241); Nesterov gain 5.736 (simulated 5.733); Muon/Adam factor plain 3.12, Nesterov 2.87
+mu=0.6: plain gain 2.000 (closed form 2.000, simulated 2.002); Nesterov gain 1.504 (simulated 1.504); Muon/Adam factor plain 1.00, Nesterov 0.75
+mu=0.2: plain gain 1.225 (closed form 1.225, simulated 1.224); Nesterov gain 1.041 (simulated 1.040); Muon/Adam factor plain 0.61, Nesterov 0.52

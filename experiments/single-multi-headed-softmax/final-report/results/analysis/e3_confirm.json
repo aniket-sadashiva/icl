@@ -1,0 +1,764 @@
+{
+ "measured": {
+  "muon-0.03": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.03,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.03-m0.2-aux1e-05-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.43513602018356323,
+    "relative": 768.0,
+    "early": 0.27241044676303866,
+    "absolute": {
+     "0.1": 400.0,
+     "0.2": 720.0,
+     "0.3": 1712.0,
+     "0.4": 5680.0
+    },
+    "final": 0.42990660667419434,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.03,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.03-m0.2-aux1e-05-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.4290752410888672,
+    "relative": 864.0,
+    "early": 0.2870527867078781,
+    "absolute": {
+     "0.1": 448.0,
+     "0.2": 816.0,
+     "0.3": 1472.0,
+     "0.4": 4544.0
+    },
+    "final": 0.4207378625869751,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.03,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.03-m0.2-aux1e-05-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.4481956958770752,
+    "relative": 704.0,
+    "early": 0.2987362872362137,
+    "absolute": {
+     "0.1": 432.0,
+     "0.2": 592.0,
+     "0.3": 1264.0,
+     "0.4": 4112.0
+    },
+    "final": 0.44223445653915405,
+    "evaluations": 821
+   }
+  ],
+  "muon-0.01": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.01,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.5231643915176392,
+    "relative": 1680.0,
+    "early": 0.25025673186779024,
+    "absolute": {
+     "0.1": 1008.0,
+     "0.2": 1296.0,
+     "0.3": 1936.0,
+     "0.4": 3104.0
+    },
+    "final": 0.5252574682235718,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.01,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.5176190733909607,
+    "relative": 1664.0,
+    "early": 0.23693673837184906,
+    "absolute": {
+     "0.1": 1056.0,
+     "0.2": 1360.0,
+     "0.3": 2096.0,
+     "0.4": 3840.0
+    },
+    "final": 0.5145424604415894,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.01,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.5311906933784485,
+    "relative": 1584.0,
+    "early": 0.26189553999900816,
+    "absolute": {
+     "0.1": 992.0,
+     "0.2": 1232.0,
+     "0.3": 1888.0,
+     "0.4": 3024.0
+    },
+    "final": 0.5309390425682068,
+    "evaluations": 821
+   }
+  ],
+  "muon-0.001": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.001,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.001-m0.2-aux1e-05-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.5693238973617554,
+    "relative": 12200.0,
+    "early": 0.000309337854385376,
+    "absolute": {
+     "0.1": 8600.0,
+     "0.2": 10400.0,
+     "0.3": 12800.0,
+     "0.4": 16800.0
+    },
+    "final": 0.5715102553367615,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.001,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.001-m0.2-aux1e-05-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.5715761780738831,
+    "relative": 12800.0,
+    "early": -0.00016214776039123535,
+    "absolute": {
+     "0.1": 8600.0,
+     "0.2": 10400.0,
+     "0.3": 13400.0,
+     "0.4": 19000.0
+    },
+    "final": 0.5728503465652466,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "muon",
+    "lr": 0.001,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-muon-lr0.001-m0.2-aux1e-05-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.575287938117981,
+    "relative": 11600.0,
+    "early": -0.0016892999410629272,
+    "absolute": {
+     "0.1": 8200.0,
+     "0.2": 10000.0,
+     "0.3": 11800.0,
+     "0.4": 16000.0
+    },
+    "final": 0.5740399360656738,
+    "evaluations": 821
+   }
+  ],
+  "adam-0.0003": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0003,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.49855512380599976,
+    "relative": 3808.0,
+    "early": 0.09313771641254424,
+    "absolute": {
+     "0.1": 2144.0,
+     "0.2": 3104.0,
+     "0.3": 4368.0,
+     "0.4": 6976.0
+    },
+    "final": 0.5044494271278381,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0003,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.4957449436187744,
+    "relative": 3424.0,
+    "early": 0.10418755435943604,
+    "absolute": {
+     "0.1": 2080.0,
+     "0.2": 2832.0,
+     "0.3": 4144.0,
+     "0.4": 6128.0
+    },
+    "final": 0.48582130670547485,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0003,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.5062377452850342,
+    "relative": 2912.0,
+    "early": 0.12834782481193543,
+    "absolute": {
+     "0.1": 1952.0,
+     "0.2": 2576.0,
+     "0.3": 3472.0,
+     "0.4": 5616.0
+    },
+    "final": 0.5094019174575806,
+    "evaluations": 821
+   }
+  ],
+  "adam-0.0001": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0001,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.5538612604141235,
+    "relative": 3728.0,
+    "early": 0.0942197436094284,
+    "absolute": {
+     "0.1": 2352.0,
+     "0.2": 2976.0,
+     "0.3": 4016.0,
+     "0.4": 5200.0
+    },
+    "final": 0.5571715831756592,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0001,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.5509002804756165,
+    "relative": 3456.0,
+    "early": 0.10151017498970032,
+    "absolute": {
+     "0.1": 2336.0,
+     "0.2": 2832.0,
+     "0.3": 3856.0,
+     "0.4": 5712.0
+    },
+    "final": 0.5454913377761841,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 0.0001,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.5594191551208496,
+    "relative": 3472.0,
+    "early": 0.09282050704956055,
+    "absolute": {
+     "0.1": 2480.0,
+     "0.2": 2960.0,
+     "0.3": 3744.0,
+     "0.4": 5328.0
+    },
+    "final": 0.5590624213218689,
+    "evaluations": 821
+   }
+  ],
+  "adam-3e-05": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 3e-05,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.5721065402030945,
+    "relative": 6704.0,
+    "early": 0.0022887309789657593,
+    "absolute": {
+     "0.1": 5008.0,
+     "0.2": 5696.0,
+     "0.3": 7152.0,
+     "0.4": 9400.0
+    },
+    "final": 0.570648193359375,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 3e-05,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.5737872123718262,
+    "relative": 6880.0,
+    "early": 0.004505367517471314,
+    "absolute": {
+     "0.1": 4688.0,
+     "0.2": 5328.0,
+     "0.3": 7056.0,
+     "0.4": 10600.0
+    },
+    "final": 0.5718511343002319,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "adam",
+    "lr": 3e-05,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.579177975654602,
+    "relative": 6848.0,
+    "early": 0.001487065076828003,
+    "absolute": {
+     "0.1": 4992.0,
+     "0.2": 5648.0,
+     "0.3": 7056.0,
+     "0.4": 10000.0
+    },
+    "final": 0.577129065990448,
+    "evaluations": 821
+   }
+  ],
+  "sgd-0.01": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.01,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.01-m0.95-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.2068677544593811,
+    "relative": 26400.0,
+    "early": -0.0014273076057434082,
+    "absolute": {
+     "0.1": 24800.0,
+     "0.2": 33200.0,
+     "0.3": null,
+     "0.4": null
+    },
+    "final": 0.21255922317504883,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.01,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.01-m0.95-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.18900281190872192,
+    "relative": 18800.0,
+    "early": -0.002093068599700928,
+    "absolute": {
+     "0.1": 18800.0,
+     "0.2": 37200.0,
+     "0.3": null,
+     "0.4": null
+    },
+    "final": 0.17716407775878906,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.01,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.01-m0.95-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.18513596057891846,
+    "relative": 21000.0,
+    "early": -0.002497899055480957,
+    "absolute": {
+     "0.1": 22000.0,
+     "0.2": 34600.0,
+     "0.3": null,
+     "0.4": null
+    },
+    "final": 0.1889328956604004,
+    "evaluations": 821
+   }
+  ],
+  "sgd-0.003": [
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.003,
+    "seed": 10,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.003-m0.95-B64-s10-steps72000",
+    "status": "completed",
+    "level": 0.4143742322921753,
+    "relative": 37200.0,
+    "early": -0.0004044973850250244,
+    "absolute": {
+     "0.1": 32400.0,
+     "0.2": 37200.0,
+     "0.3": 43000.0,
+     "0.4": 61000.0
+    },
+    "final": 0.4223902225494385,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.003,
+    "seed": 11,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.003-m0.95-B64-s11-steps72000",
+    "status": "completed",
+    "level": 0.39181119203567505,
+    "relative": 30200.0,
+    "early": -0.001196038246154785,
+    "absolute": {
+     "0.1": 26600.0,
+     "0.2": 30400.0,
+     "0.3": 35600.0,
+     "0.4": 53000.0
+    },
+    "final": 0.39645564556121826,
+    "evaluations": 821
+   },
+   {
+    "d": 64,
+    "N": 40,
+    "opt": "sgd",
+    "lr": 0.003,
+    "seed": 12,
+    "steps": 72000,
+    "device": "cpu",
+    "folder": "/scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211/results/cpu-sweeps/runs/d64-N40-sgd-lr0.003-m0.95-B64-s12-steps72000",
+    "status": "completed",
+    "level": 0.389723539352417,
+    "relative": 30800.0,
+    "early": -0.0019748564958572386,
+    "absolute": {
+     "0.1": 28200.0,
+     "0.2": 34000.0,
+     "0.3": 42800.0,
+     "0.4": 64200.0
+    },
+    "final": 0.3960096836090088,
+    "evaluations": 821
+   }
+  ]
+ },
+ "comparisons": [
+  {
+   "label": "original settings (tuned at d = 20)",
+   "adam_lr": 0.0003,
+   "muon_lr": 0.03,
+   "relative": {
+    "adam": 3424.0,
+    "muon": 768.0,
+    "ratio": 4.458333333333333,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.2": {
+    "adam": 2832.0,
+    "muon": 720.0,
+    "ratio": 3.933333333333333,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.3": {
+    "adam": 4144.0,
+    "muon": 1472.0,
+    "ratio": 2.8152173913043477,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.4": {
+    "adam": 6128.0,
+    "muon": 4544.0,
+    "ratio": 1.3485915492957747,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "levels": [
+    0.49855512380599976,
+    0.43513602018356323
+   ]
+  },
+  {
+   "label": "criterion A (early learning)",
+   "adam_lr": 0.0001,
+   "muon_lr": 0.03,
+   "relative": {
+    "adam": 3472.0,
+    "muon": 768.0,
+    "ratio": 4.520833333333333,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.2": {
+    "adam": 2960.0,
+    "muon": 720.0,
+    "ratio": 4.111111111111111,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.3": {
+    "adam": 3856.0,
+    "muon": 1472.0,
+    "ratio": 2.619565217391304,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.4": {
+    "adam": 5328.0,
+    "muon": 4544.0,
+    "ratio": 1.1725352112676057,
+    "muon_first": 2,
+    "adam_first": 1,
+    "tie": 0,
+    "other": 0
+   },
+   "levels": [
+    0.5538612604141235,
+    0.43513602018356323
+   ]
+  },
+  {
+   "label": "criterion B (final level)",
+   "adam_lr": 3e-05,
+   "muon_lr": 0.001,
+   "relative": {
+    "adam": 6848.0,
+    "muon": 12200.0,
+    "ratio": 0.5613114754098361,
+    "muon_first": 0,
+    "adam_first": 3,
+    "tie": 0,
+    "other": 0
+   },
+   "0.2": {
+    "adam": 5648.0,
+    "muon": 10400.0,
+    "ratio": 0.5430769230769231,
+    "muon_first": 0,
+    "adam_first": 3,
+    "tie": 0,
+    "other": 0
+   },
+   "0.3": {
+    "adam": 7056.0,
+    "muon": 12800.0,
+    "ratio": 0.55125,
+    "muon_first": 0,
+    "adam_first": 3,
+    "tie": 0,
+    "other": 0
+   },
+   "0.4": {
+    "adam": 10000.0,
+    "muon": 16800.0,
+    "ratio": 0.5952380952380952,
+    "muon_first": 0,
+    "adam_first": 3,
+    "tie": 0,
+    "other": 0
+   },
+   "levels": [
+    0.5737872123718262,
+    0.5715761780738831
+   ]
+  },
+  {
+   "label": "Adam A vs Muon 0.01 (deviation)",
+   "adam_lr": 0.0001,
+   "muon_lr": 0.01,
+   "relative": {
+    "adam": 3472.0,
+    "muon": 1664.0,
+    "ratio": 2.0865384615384617,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.2": {
+    "adam": 2960.0,
+    "muon": 1296.0,
+    "ratio": 2.2839506172839505,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.3": {
+    "adam": 3856.0,
+    "muon": 1936.0,
+    "ratio": 1.9917355371900827,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "0.4": {
+    "adam": 5328.0,
+    "muon": 3104.0,
+    "ratio": 1.7164948453608246,
+    "muon_first": 3,
+    "adam_first": 0,
+    "tie": 0,
+    "other": 0
+   },
+   "levels": [
+    0.5538612604141235,
+    0.5231643915176392
+   ]
+  }
+ ],
+ "best": {
+  "adam-relative": [
+   3424.0,
+   0.0003
+  ],
+  "muon-relative": [
+   768.0,
+   0.03
+  ],
+  "adam-0.2": [
+   2832.0,
+   0.0003
+  ],
+  "muon-0.2": [
+   720.0,
+   0.03
+  ],
+  "adam-0.3": [
+   3856.0,
+   0.0001
+  ],
+  "muon-0.3": [
+   1472.0,
+   0.03
+  ],
+  "adam-0.4": [
+   5328.0,
+   0.0001
+  ],
+  "muon-0.4": [
+   3104.0,
+   0.01
+  ]
+ }
+}

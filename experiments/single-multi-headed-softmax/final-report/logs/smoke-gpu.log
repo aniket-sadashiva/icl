@@ -1,0 +1,4 @@
+15:14:15 2 jobs (e3scan), 2 at a time
+15:16:06 d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s501-smoke200 completed
+15:16:06 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s501-smoke200 completed
+15:16:10 all jobs done

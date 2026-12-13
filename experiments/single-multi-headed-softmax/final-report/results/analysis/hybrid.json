@@ -1,0 +1,218 @@
+{
+ "1": {
+  "adam": {
+   "onsets": [
+    432.0,
+    592.0,
+    384.0
+   ],
+   "onset": {
+    "median": 432.0,
+    "low": 384.0,
+    "high": 592.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6263525485992432,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 352.0,
+    "low": 288.0,
+    "high": 528.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "hybrid": {
+   "onsets": [
+    432.0,
+    480.0,
+    400.0
+   ],
+   "onset": {
+    "median": 432.0,
+    "low": 400.0,
+    "high": 480.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6310663223266602,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 336.0,
+    "low": 288.0,
+    "high": 384.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "muon": {
+   "onsets": [
+    304.0,
+    256.0,
+    240.0
+   ],
+   "onset": {
+    "median": 256.0,
+    "low": 240.0,
+    "high": 304.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6228025555610657,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 192.0,
+    "low": 192.0,
+    "high": 208.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "verdict": "nearer Adam: the read-in/read-out settings do not explain Muon's lead"
+ },
+ "10": {
+  "adam": {
+   "onsets": [
+    304.0,
+    400.0,
+    352.0
+   ],
+   "onset": {
+    "median": 352.0,
+    "low": 304.0,
+    "high": 400.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6690778732299805,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 6600.0,
+    "low": 5600.0,
+    "high": 7600.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "hybrid": {
+   "onsets": [
+    320.0,
+    400.0,
+    352.0
+   ],
+   "onset": {
+    "median": 352.0,
+    "low": 320.0,
+    "high": 400.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6738784313201904,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 7600.0,
+    "low": 7200.0,
+    "high": 9200.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "muon": {
+   "onsets": [
+    208.0,
+    192.0,
+    208.0
+   ],
+   "onset": {
+    "median": 208.0,
+    "low": 192.0,
+    "high": 208.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.6690734028816223,
+   "weakest_direction": 20,
+   "weakest": {
+    "median": 1376.0,
+    "low": 1232.0,
+    "high": 1600.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "verdict": "nearer Adam: the read-in/read-out settings do not explain Muon's lead"
+ },
+ "100": {
+  "adam": {
+   "onsets": [
+    144.0,
+    208.0,
+    160.0
+   ],
+   "onset": {
+    "median": 160.0,
+    "low": 144.0,
+    "high": 208.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.7287962436676025,
+   "weakest_direction": 13,
+   "weakest": {
+    "median": 6200.0,
+    "low": 5400.0,
+    "high": 6600.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "hybrid": {
+   "onsets": [
+    160.0,
+    208.0,
+    176.0
+   ],
+   "onset": {
+    "median": 176.0,
+    "low": 160.0,
+    "high": 208.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.7317122220993042,
+   "weakest_direction": 13,
+   "weakest": {
+    "median": 8600.0,
+    "low": 7400.0,
+    "high": 9800.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "muon": {
+   "onsets": [
+    96.0,
+    112.0,
+    112.0
+   ],
+   "onset": {
+    "median": 112.0,
+    "low": 96.0,
+    "high": 112.0,
+    "reached": 3,
+    "of": 3
+   },
+   "final": 0.7303839921951294,
+   "weakest_direction": 13,
+   "weakest": {
+    "median": 848.0,
+    "low": 784.0,
+    "high": 1184.0,
+    "reached": 3,
+    "of": 3
+   }
+  },
+  "verdict": "nearer Adam: the read-in/read-out settings do not explain Muon's lead"
+ }
+}

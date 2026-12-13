@@ -1,0 +1,58 @@
+{
+ "batch_size": 64,
+ "anchor": {
+  "d": 20,
+  "N": 40
+ },
+ "ylabel": "prompts to ICL onset",
+ "runs": [
+  {
+   "d": 64,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 1766400,
+   "level": 0.1953190565109253
+  }
+ ],
+ "points": [
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": null,
+   "N": null,
+   "seeds": 0,
+   "learned": 0,
+   "median": null,
+   "low": null,
+   "high": null,
+   "level": null
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": null,
+   "N": null,
+   "seeds": 0,
+   "learned": 0,
+   "median": null,
+   "low": null,
+   "high": null,
+   "level": null
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 64,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 1766400,
+   "low": 1766400,
+   "high": 1766400,
+   "level": 0.1953190565109253
+  }
+ ],
+ "problems": []
+}
