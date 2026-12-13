@@ -1,0 +1,233 @@
+{
+ "schema": 1,
+ "study": "bracketing the batch-size grid: for every condition, optimizer and batch size, every hyperparameter of the best setting gets a value tried below and above it, then the best is confirmed on three seeds; one-layer softmax model, all on CPUs",
+ "requested": "2026-12-06 by the user: redo the hyperparameter sweep so that each best setting has at least one setting before and one after it, on the CPUs of armada1, armada2 and armada3; the next step compares the optimizers at the same batch size, so every batch size is bracketed and confirmed separately",
+ "base_plan": "studies/softmax-batch-grid/plan.json: model, data, training settings, score and seeds are the same, and its finished runs count as done (prior)",
+ "prior": "studies/softmax-batch-bracket/prior.json",
+ "root": "/scratch/aniketsadashiva/icl-softmax-conditioning/experiments/single-multi-headed-softmax/artifacts/softmax-batch-bracket",
+ "hosts": [
+  "armada1",
+  "armada2",
+  "armada3"
+ ],
+ "conditions": [
+  1,
+  10,
+  100
+ ],
+ "batch_sizes": [
+  16,
+  32,
+  64,
+  128,
+  256,
+  512
+ ],
+ "training": {
+  "examples": 1536000,
+  "eval": {
+   "fine_every": 1024,
+   "fine_until": 256000,
+   "every": 12800
+  },
+  "scaling_eval": {
+   "fine_every": 1024,
+   "fine_until": 512000,
+   "every": 12800
+  },
+  "data_stride": 100000,
+  "threads": 2
+ },
+ "training_notes": "examples = 12,000 updates at batch 128; every evaluation point is a whole number of updates for every batch size; the training data seed of seed s is 10,000,000 + s * (data_stride + 1) + update, so seeds never share prompts even at 48,000 updates; batch 16 trains 96,000 updates, within data_stride + 1",
+ "score_examples": 256000,
+ "criterion": "per condition, optimizer and batch size, the setting with the highest learned fraction averaged over the first 256,000 training prompts (trapezoid over the evaluations every 1,024 prompts), as in the finished grid; diverged runs are ineligible; ties go to the lower learning rate, then to the lower ladder positions",
+ "rule": "the neighbourhood of a setting is every combination of one ladder step down, the same value and one step up in each hyperparameter (27 settings for Adam and Muon, 9 for SGD); the best setting is the one with the highest score (learned fraction averaged over the first score_examples prompts, or over the whole run for the columns whole_run_score lists); its neighbourhood must be complete, and when a neighbour beats it the neighbourhood moves to the new best; a column is bracketed when its best's neighbourhood is complete, the best is not at the end of a ladder (natural limits aside: momentum 0 and plan limits) and no tuning run of the column is still running; a bracketed column's best is retrained on the confirmation seeds",
+ "tune_seed": 501,
+ "confirm_seeds": [
+  601,
+  602,
+  603
+ ],
+ "ladders": {
+  "adam": {
+   "lr": [
+    3e-06,
+    1e-05,
+    3e-05,
+    0.0001,
+    0.0003,
+    0.001,
+    0.002,
+    0.003,
+    0.006,
+    0.01,
+    0.03
+   ],
+   "beta1": [
+    0.0,
+    0.2,
+    0.6,
+    0.8,
+    0.9,
+    0.95,
+    0.98,
+    0.99
+   ],
+   "beta2": [
+    0.8,
+    0.9,
+    0.95,
+    0.99,
+    0.999,
+    0.9999,
+    0.99999,
+    0.999999
+   ]
+  },
+  "muon": {
+   "lr": [
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.2,
+    0.4,
+    1.0
+   ],
+   "momentum": [
+    0.0,
+    0.2,
+    0.6,
+    0.8,
+    0.9,
+    0.95,
+    0.98,
+    0.99,
+    0.995
+   ],
+   "aux_lr": [
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1
+   ]
+  },
+  "sgd": {
+   "lr": [
+    0.0003,
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3,
+    1.0,
+    3.0
+   ],
+   "momentum": [
+    0.0,
+    0.9,
+    0.95,
+    0.98,
+    0.99
+   ]
+  }
+ },
+ "ladders_note": "each ladder holds the finished grid's values plus at least two steps beyond them on each side (SGD momentum stops at 0); learning rates step by about 3x, momentum and beta steps halve or double 1 - value; a best at the end of a ladder is reported for a person to extend it and is not confirmed; extended 2026-12-06 05:30 PST: Muon momentum gained 0 (no momentum, a natural floor like SGD's) below 0.2 after the best of kappa 1, Muon, batch 64 moved to 0.2; extended 2026-12-06 06:40 PST: Adam beta2 gained 0.999999 above 0.99999 after the best of kappa 100, Adam, batch 16 moved to 0.99999 (by 0.0001 in score); 0.999999 is the last value job ids can hold (6 significant digits: 0.9999999 would read as 1); extended 2026-12-06 07:20 PST: Adam beta1 gained 0 (see limits_note)",
+ "start_from": {
+  "16": 32
+ },
+ "start_note": "batch 16 is new (Muon's best batch size was 32, the smallest tried); its search starts from the finished grid's best setting at batch 32",
+ "partition": {
+  "armada1": [
+   "k1-muon-B16",
+   "k100-muon-B32",
+   "k10-muon-B64",
+   "k1-muon-B128",
+   "k100-muon-B256",
+   "k10-muon-B512",
+   "k1-adam-B16",
+   "k100-adam-B32",
+   "k10-adam-B64",
+   "k1-adam-B128",
+   "k100-adam-B256",
+   "k10-adam-B512",
+   "k1-sgd-B16",
+   "k100-sgd-B32",
+   "k10-sgd-B64",
+   "k1-sgd-B128",
+   "k100-sgd-B256",
+   "k10-sgd-B512"
+  ],
+  "armada2": [
+   "k10-muon-B16",
+   "k1-muon-B32",
+   "k100-muon-B64",
+   "k10-muon-B128",
+   "k1-muon-B256",
+   "k100-muon-B512",
+   "k10-adam-B16",
+   "k1-adam-B32",
+   "k100-adam-B64",
+   "k10-adam-B128",
+   "k1-adam-B256",
+   "k100-adam-B512",
+   "k10-sgd-B16",
+   "k1-sgd-B32",
+   "k100-sgd-B64",
+   "k10-sgd-B128",
+   "k1-sgd-B256",
+   "k100-sgd-B512"
+  ],
+  "armada3": [
+   "k100-muon-B16",
+   "k10-muon-B32",
+   "k1-muon-B64",
+   "k100-muon-B128",
+   "k10-muon-B256",
+   "k1-muon-B512",
+   "k100-adam-B16",
+   "k10-adam-B32",
+   "k1-adam-B64",
+   "k100-adam-B128",
+   "k10-adam-B256",
+   "k1-adam-B512",
+   "k100-sgd-B16",
+   "k10-sgd-B32",
+   "k1-sgd-B64",
+   "k100-sgd-B128",
+   "k10-sgd-B256",
+   "k1-sgd-B512"
+  ]
+ },
+ "partition_note": "each host owns one third of every (optimizer, batch size) pair, one condition each, so the expensive small-batch Muon columns are spread evenly; each host works in its own local_root and the folders are merged into root at the end, as in the finished grid",
+ "slots": {
+  "armada1": 56,
+  "armada2": 56,
+  "armada3": 48
+ },
+ "local_root": "/var/tmp/aniketsadashiva-icl/results/softmax-batch-bracket",
+ "limits": {
+  "adam": {
+   "beta1": [
+    0.0
+   ],
+   "beta2": [
+    0.999999
+   ]
+  }
+ },
+ "limits_note": "2026-12-06 07:20 PST: natural limits end a ladder without being reported (besides momentum 0, which the code always treats as one). Adam beta1 0 is no first-moment averaging. Adam beta2 0.999999 is the beta2 -> 1 limit: job ids hold 6 significant digits, so nothing between it and 1 can be named, and over at most 96,000 updates its bias-corrected second moment is within about 10% of the plain running mean of squared gradients. At batch 16 the scores were flat to 1e-4 from beta2 0.9999 up (kappa 10 and 100) when the bests reached these values.",
+ "whole_run_score": [
+  [
+   1,
+   "sgd"
+  ]
+ ],
+ "whole_run_score_note": "2026-12-06, the user's decision: at kappa = 1 SGD learns only after about 400,000 prompts, so over the first score_examples prompts nearly every SGD setting scores within +-0.003 of zero (noise) and the picks were random (batch 16 picked a setting that never learns while lr 0.003, momentum 0.9 reaches onset at 461k prompts). These columns rank by the learned fraction averaged over the whole run (training.examples prompts); every other column keeps score_examples. prior.json carries the finished grid's whole-run scores (score_whole)."
+}

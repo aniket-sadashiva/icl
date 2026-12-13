@@ -1,0 +1,6 @@
+#!/bin/bash
+T=/scratch/aniketsadashiva/tmp/scaling-d20n40
+. /scratch/aniketsadashiva/icl-optimizer-study/conditioning-sweep-20261122/hp-sweep-20261123/mps-armada.env
+cd /scratch/aniketsadashiva/icl-softmax-conditioning/experiments/single-multi-headed-softmax
+export PYTHONPATH=src PYTHONDONTWRITEBYTECODE=1
+exec /scratch/aniketsadashiva/icl-optimizer-study/.venv/bin/python -u $T/run_sgd64_x3.py $T/results-x3

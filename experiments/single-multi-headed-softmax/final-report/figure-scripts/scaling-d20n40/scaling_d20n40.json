@@ -1,0 +1,679 @@
+{
+ "batch_size": 64,
+ "anchor": {
+  "d": 20,
+  "N": 40
+ },
+ "ylabel": "prompts to ICL onset",
+ "runs": [
+  {
+   "d": 16,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 14336,
+   "level": 0.6602548360824585
+  },
+  {
+   "d": 16,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 10240,
+   "level": 0.6551660299301147
+  },
+  {
+   "d": 16,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 301056,
+   "level": 0.6127126216888428
+  },
+  {
+   "d": 20,
+   "N": 10,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 31744,
+   "level": 0.547633171081543
+  },
+  {
+   "d": 20,
+   "N": 10,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 16384,
+   "level": 0.5438823103904724
+  },
+  {
+   "d": 20,
+   "N": 10,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 742400,
+   "level": 0.4800405502319336
+  },
+  {
+   "d": 20,
+   "N": 160,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 15360,
+   "level": 0.8640823364257812
+  },
+  {
+   "d": 20,
+   "N": 160,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 9216,
+   "level": 0.864007294178009
+  },
+  {
+   "d": 20,
+   "N": 160,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 417792,
+   "level": 0.824273407459259
+  },
+  {
+   "d": 20,
+   "N": 20,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 23552,
+   "level": 0.43146008253097534
+  },
+  {
+   "d": 20,
+   "N": 20,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 13312,
+   "level": 0.43052154779434204
+  },
+  {
+   "d": 20,
+   "N": 20,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 550400,
+   "level": 0.3665590286254883
+  },
+  {
+   "d": 20,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 19456,
+   "level": 0.6275153756141663
+  },
+  {
+   "d": 20,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 11264,
+   "level": 0.6200064420700073
+  },
+  {
+   "d": 20,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 440320,
+   "level": 0.5662727355957031
+  },
+  {
+   "d": 20,
+   "N": 80,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 16384,
+   "level": 0.7756970524787903
+  },
+  {
+   "d": 20,
+   "N": 80,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 11264,
+   "level": 0.773337721824646
+  },
+  {
+   "d": 20,
+   "N": 80,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 422912,
+   "level": 0.7220789194107056
+  },
+  {
+   "d": 32,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 33792,
+   "level": 0.4903455376625061
+  },
+  {
+   "d": 32,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 16384,
+   "level": 0.47568994760513306
+  },
+  {
+   "d": 32,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 472064,
+   "level": 0.36882102489471436
+  },
+  {
+   "d": 4,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 4096,
+   "level": 0.8728561401367188
+  },
+  {
+   "d": 4,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 6144,
+   "level": 0.8728427290916443
+  },
+  {
+   "d": 4,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 130048,
+   "level": 0.8683415055274963
+  },
+  {
+   "d": 64,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 179200,
+   "level": 0.4736914038658142
+  },
+  {
+   "d": 64,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 48128,
+   "level": 0.41537928581237793
+  },
+  {
+   "d": 64,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": null,
+   "level": 0.017040789127349854
+  },
+  {
+   "d": 8,
+   "N": 40,
+   "optimizer": "adam",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 6144,
+   "level": 0.8094444274902344
+  },
+  {
+   "d": 8,
+   "N": 40,
+   "optimizer": "muon",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 7168,
+   "level": 0.8106873631477356
+  },
+  {
+   "d": 8,
+   "N": 40,
+   "optimizer": "sgd",
+   "batch_size": 64,
+   "seed": 10,
+   "onset": 215040,
+   "level": 0.7985821962356567
+  }
+ ],
+ "points": [
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 4,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 6144,
+   "low": 6144,
+   "high": 6144,
+   "level": 0.8728427290916443
+  },
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 8,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 7168,
+   "low": 7168,
+   "high": 7168,
+   "level": 0.8106873631477356
+  },
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 16,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 10240,
+   "low": 10240,
+   "high": 10240,
+   "level": 0.6551660299301147
+  },
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 11264,
+   "low": 11264,
+   "high": 11264,
+   "level": 0.6200064420700073
+  },
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 32,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 16384,
+   "low": 16384,
+   "high": 16384,
+   "level": 0.47568994760513306
+  },
+  {
+   "axis": "d",
+   "optimizer": "muon",
+   "d": 64,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 48128,
+   "low": 48128,
+   "high": 48128,
+   "level": 0.41537928581237793
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 4,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 4096,
+   "low": 4096,
+   "high": 4096,
+   "level": 0.8728561401367188
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 8,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 6144,
+   "low": 6144,
+   "high": 6144,
+   "level": 0.8094444274902344
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 16,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 14336,
+   "low": 14336,
+   "high": 14336,
+   "level": 0.6602548360824585
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 19456,
+   "low": 19456,
+   "high": 19456,
+   "level": 0.6275153756141663
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 32,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 33792,
+   "low": 33792,
+   "high": 33792,
+   "level": 0.4903455376625061
+  },
+  {
+   "axis": "d",
+   "optimizer": "adam",
+   "d": 64,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 179200,
+   "low": 179200,
+   "high": 179200,
+   "level": 0.4736914038658142
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 4,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 130048,
+   "low": 130048,
+   "high": 130048,
+   "level": 0.8683415055274963
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 8,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 215040,
+   "low": 215040,
+   "high": 215040,
+   "level": 0.7985821962356567
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 16,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 301056,
+   "low": 301056,
+   "high": 301056,
+   "level": 0.6127126216888428
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 440320,
+   "low": 440320,
+   "high": 440320,
+   "level": 0.5662727355957031
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 32,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 472064,
+   "low": 472064,
+   "high": 472064,
+   "level": 0.36882102489471436
+  },
+  {
+   "axis": "d",
+   "optimizer": "sgd",
+   "d": 64,
+   "N": 40,
+   "seeds": 1,
+   "learned": 0,
+   "median": null,
+   "low": null,
+   "high": null,
+   "level": 0.017040789127349854
+  },
+  {
+   "axis": "N",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 10,
+   "seeds": 1,
+   "learned": 1,
+   "median": 16384,
+   "low": 16384,
+   "high": 16384,
+   "level": 0.5438823103904724
+  },
+  {
+   "axis": "N",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 20,
+   "seeds": 1,
+   "learned": 1,
+   "median": 13312,
+   "low": 13312,
+   "high": 13312,
+   "level": 0.43052154779434204
+  },
+  {
+   "axis": "N",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 11264,
+   "low": 11264,
+   "high": 11264,
+   "level": 0.6200064420700073
+  },
+  {
+   "axis": "N",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 80,
+   "seeds": 1,
+   "learned": 1,
+   "median": 11264,
+   "low": 11264,
+   "high": 11264,
+   "level": 0.773337721824646
+  },
+  {
+   "axis": "N",
+   "optimizer": "muon",
+   "d": 20,
+   "N": 160,
+   "seeds": 1,
+   "learned": 1,
+   "median": 9216,
+   "low": 9216,
+   "high": 9216,
+   "level": 0.864007294178009
+  },
+  {
+   "axis": "N",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 10,
+   "seeds": 1,
+   "learned": 1,
+   "median": 31744,
+   "low": 31744,
+   "high": 31744,
+   "level": 0.547633171081543
+  },
+  {
+   "axis": "N",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 20,
+   "seeds": 1,
+   "learned": 1,
+   "median": 23552,
+   "low": 23552,
+   "high": 23552,
+   "level": 0.43146008253097534
+  },
+  {
+   "axis": "N",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 19456,
+   "low": 19456,
+   "high": 19456,
+   "level": 0.6275153756141663
+  },
+  {
+   "axis": "N",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 80,
+   "seeds": 1,
+   "learned": 1,
+   "median": 16384,
+   "low": 16384,
+   "high": 16384,
+   "level": 0.7756970524787903
+  },
+  {
+   "axis": "N",
+   "optimizer": "adam",
+   "d": 20,
+   "N": 160,
+   "seeds": 1,
+   "learned": 1,
+   "median": 15360,
+   "low": 15360,
+   "high": 15360,
+   "level": 0.8640823364257812
+  },
+  {
+   "axis": "N",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 10,
+   "seeds": 1,
+   "learned": 1,
+   "median": 742400,
+   "low": 742400,
+   "high": 742400,
+   "level": 0.4800405502319336
+  },
+  {
+   "axis": "N",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 20,
+   "seeds": 1,
+   "learned": 1,
+   "median": 550400,
+   "low": 550400,
+   "high": 550400,
+   "level": 0.3665590286254883
+  },
+  {
+   "axis": "N",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 40,
+   "seeds": 1,
+   "learned": 1,
+   "median": 440320,
+   "low": 440320,
+   "high": 440320,
+   "level": 0.5662727355957031
+  },
+  {
+   "axis": "N",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 80,
+   "seeds": 1,
+   "learned": 1,
+   "median": 422912,
+   "low": 422912,
+   "high": 422912,
+   "level": 0.7220789194107056
+  },
+  {
+   "axis": "N",
+   "optimizer": "sgd",
+   "d": 20,
+   "N": 160,
+   "seeds": 1,
+   "learned": 1,
+   "median": 417792,
+   "low": 417792,
+   "high": 417792,
+   "level": 0.824273407459259
+  }
+ ],
+ "problems": []
+}

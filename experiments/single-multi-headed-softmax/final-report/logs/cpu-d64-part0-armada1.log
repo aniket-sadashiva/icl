@@ -1,0 +1,14 @@
+16:35:08 12 jobs (d64 part 0/2), 12 at a time
+17:07:16 d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+17:07:20 d64-N40-sgd-lr0.01-m0.95-B64-s11-steps72000 completed
+17:07:44 d64-N40-sgd-lr0.01-m0.95-B64-s10-steps72000 completed
+17:07:46 d64-N40-sgd-lr0.01-m0.95-B64-s12-steps72000 completed
+17:07:59 d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+17:08:03 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+17:08:09 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+17:08:17 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s10-steps72000 completed
+17:09:35 d64-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s10-steps72000 completed
+17:51:19 d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s12-steps72000 completed
+17:52:22 d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s10-steps72000 completed
+17:53:21 d64-N40-muon-lr0.01-m0.2-aux1e-05-B64-s11-steps72000 completed
+17:53:21 all jobs done

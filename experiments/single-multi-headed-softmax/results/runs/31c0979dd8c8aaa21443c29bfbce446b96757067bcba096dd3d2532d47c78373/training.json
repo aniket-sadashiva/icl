@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "config": {
+    "d": 128,
+    "N": 31,
+    "width": 256,
+    "heads": 8,
+    "init": 0.05,
+    "model_seed": 300010,
+    "data_seed": 10120010,
+    "evaluation_seed": 1012831,
+    "batch_size": 128,
+    "evaluation_prompts": 2048,
+    "cores": 4,
+    "steps": 12000,
+    "eval_every": 100,
+    "device": "cuda",
+    "optimizer": {
+      "name": "sgd",
+      "lr": 0.3
+    }
+  },
+  "source_hashes": {
+    "src/icl/softmax_onset/model.py": "1e33248c29b7f2f1c34072cceb64e8208bc5cc72911fb75ee0cb6bb22e7c8131",
+    "src/icl/softmax_onset/data.py": "1197d51ef107cb84573423e37f80597ac0c8c9da6bd40d8432e1976d2d6cc8fa",
+    "src/icl/softmax_onset/train.py": "27d8d8009c087d313fee3509199a03bb1877fbe40edc4e938ad3de5f8c07044f",
+    "src/icl/registry.py": "84327322b9d01904a4b151f9ad7d347b49a0090ec5ae61801995072944e0aaf9",
+    "src/icl/experiments/resources.py": "221acfcfa4072736792435b28dbdf11f5cc7de33f8be29b171e1035fe30e02e7",
+    "third_party/Muon/muon.py": "2479665a90124f62e4df557816665851ca317e42fcfda2af1da02c1f44ab5f3d"
+  },
+  "lock_sha256": "7be7dd521daa2143ee6ab693111c5a2acf6d8f10b011704a15eb1b7a20a141de"
+}

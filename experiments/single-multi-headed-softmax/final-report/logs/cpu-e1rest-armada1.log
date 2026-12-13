@@ -1,0 +1,20 @@
+16:35:08 18 jobs (e1rest), 18 at a time
+16:50:08 d20-N10-sgd-lr0.01-m0.95-B64-s12-steps72000 completed
+16:50:24 d20-N10-sgd-lr0.01-m0.95-B64-s11-steps72000 completed
+16:51:24 d20-N10-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+16:51:32 d20-N10-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+16:53:42 d20-N20-sgd-lr0.01-m0.95-B64-s12-steps72000 completed
+16:54:46 d20-N20-sgd-lr0.01-m0.95-B64-s11-steps72000 completed
+16:58:32 d20-N20-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+16:59:09 d20-N20-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+17:04:29 d32-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+17:06:15 d32-N40-sgd-lr0.01-m0.95-B64-s11-steps72000 completed
+17:06:27 d32-N40-sgd-lr0.01-m0.95-B64-s12-steps72000 completed
+17:07:58 d32-N40-adam-lr0.0003-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+17:38:07 d20-N10-muon-lr0.03-m0.2-aux1e-05-B64-s12-steps72000 completed
+17:40:16 d20-N10-muon-lr0.03-m0.2-aux1e-05-B64-s11-steps72000 completed
+17:41:15 d20-N20-muon-lr0.03-m0.2-aux1e-05-B64-s11-steps72000 completed
+17:41:54 d20-N20-muon-lr0.03-m0.2-aux1e-05-B64-s12-steps72000 completed
+17:48:10 d32-N40-muon-lr0.03-m0.2-aux1e-05-B64-s12-steps72000 completed
+17:50:40 d32-N40-muon-lr0.03-m0.2-aux1e-05-B64-s11-steps72000 completed
+17:50:40 all jobs done

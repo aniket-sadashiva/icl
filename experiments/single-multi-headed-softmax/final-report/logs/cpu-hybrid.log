@@ -1,0 +1,11 @@
+15:17:14 9 jobs, 9 at a time
+15:26:09 k100-adamhyb-lr0.0003-b1_0.8-b2_0.999999-B64-s601-auxlr0.0001-auxb0.9_0.95 completed
+15:26:12 k1-adamhyb-lr0.0003-b1_0.6-b2_0.9999-B64-s602-auxlr1e-05-auxb0.9_0.95 completed
+15:26:13 k10-adamhyb-lr0.0003-b1_0.6-b2_0.99999-B64-s603-auxlr0.0001-auxb0.9_0.95 completed
+15:26:13 k100-adamhyb-lr0.0003-b1_0.8-b2_0.999999-B64-s602-auxlr0.0001-auxb0.9_0.95 completed
+15:26:13 k1-adamhyb-lr0.0003-b1_0.6-b2_0.9999-B64-s603-auxlr1e-05-auxb0.9_0.95 completed
+15:26:13 k10-adamhyb-lr0.0003-b1_0.6-b2_0.99999-B64-s601-auxlr0.0001-auxb0.9_0.95 completed
+15:26:14 k10-adamhyb-lr0.0003-b1_0.6-b2_0.99999-B64-s602-auxlr0.0001-auxb0.9_0.95 completed
+15:26:17 k1-adamhyb-lr0.0003-b1_0.6-b2_0.9999-B64-s601-auxlr1e-05-auxb0.9_0.95 completed
+15:26:31 k100-adamhyb-lr0.0003-b1_0.8-b2_0.999999-B64-s603-auxlr0.0001-auxb0.9_0.95 completed
+15:26:31 all jobs done

@@ -1,0 +1,8 @@
+15:46:15 9 jobs (e3confirmlist), 5 at a time
+16:03:20 d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s10-steps72000 completed
+16:03:35 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+16:05:22 d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s12-steps72000 completed
+16:05:34 d64-N40-adam-lr0.0001-b1_0.6-b2_0.9999-B64-s11-steps72000 completed
+16:05:35 d64-N40-adam-lr3e-05-b1_0.6-b2_0.9999-B64-s10-steps72000 completed
+/opt/tools/anaconda3/lib/python3.11/multiprocessing/resource_tracker.py:224: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "optimizer-icl"
+version = "0.1.0"
+description = "Shared, reproducible experiments on optimizer-driven ICL emergence"
+requires-python = ">=3.11,<3.12"
+dependencies = ["torch==2.7.1", "numpy==2.3.4", "matplotlib==3.10.7", "transformers==4.40.2", "scikit-learn==1.7.2", "xgboost==3.1.1", "tqdm==4.67.1", "pyyaml==6.0.3"]
+
+[dependency-groups]
+dev = ["pytest==8.4.2"]
+
+[project.scripts]
+icl = "icl.cli:main"
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu126"
+explicit = true
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/icl"]

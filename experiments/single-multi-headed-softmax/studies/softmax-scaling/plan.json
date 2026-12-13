@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "study": "Nandan's dimension and context-length axes (isotropic inputs, kappa = 1) rerun with our tuned settings, evaluated every 10 updates",
+  "base_plan": "studies/softmax-conditioning/plan.json supplies the model (width 256, 8 heads), batch 128, validation and held-out prompts, and the seed formulas",
+  "kappa": 1,
+  "axes": [[4, 31], [8, 3], [8, 7], [8, 11], [8, 17], [8, 31], [8, 47], [8, 63], [8, 127], [16, 31], [32, 31], [64, 31], [128, 31]],
+  "axes_source": "the 'axes' phase of Nandan's results/softmax-onset/onset-summary.json: d = 4..128 at N = 31, and N = 3..127 at d = 8",
+  "seeds": [10, 11, 12],
+  "seeds_source": "Nandan's seeds; with the same seed formulas and GPU model, each run starts from the same weights and sees the same data as his run of that seed",
+  "steps": 12000,
+  "eval_every": 10,
+  "checkpoint_every": 1000,
+  "heldout_contexts": [0, 5, 10, 20, 40],
+  "heldout_note": "the training context length N is added to these; lengths above N are skipped",
+  "settings": {
+    "adam": {"lr": 0.0003, "beta1": 0.9, "beta2": 0.999},
+    "muon": {"lr": 0.03, "momentum": 0.9, "aux_lr": 0.0001},
+    "sgd": {"lr": 0.03, "momentum": 0.95}
+  },
+  "settings_source": "the fast winners of the kappa = 1 grid (d = 20, N = 40): most learned over the first 2,000 updates among 72 settings on seed 501, confirmed on seeds 601-605 (artifacts/softmax-conditioning-grid)",
+  "nandan_settings": {"adam": {"lr": 0.0003}, "muon": {"lr": 0.01, "momentum": 0.95, "aux_lr": 0.001}, "sgd": {"lr": 0.3, "momentum": 0.0}},
+  "device": "NVIDIA A100 80GB PCIe, as in Nandan's runs",
+  "concurrency": 6
+}

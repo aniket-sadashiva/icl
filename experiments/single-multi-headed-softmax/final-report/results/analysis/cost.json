@@ -1,0 +1,324 @@
+{
+ "timing": {
+  "cpu-armada1-d20-sgd": {
+   "device": "cpu",
+   "d": 20,
+   "N": 40,
+   "optimizer": "sgd",
+   "ms_per_update": 11.569085001945496,
+   "repeats": [
+    11.836005844175816,
+    11.47681886330247,
+    11.569085001945496
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 0,
+   "load": [
+    2.78,
+    8.34,
+    6.89
+   ],
+   "threads": 2
+  },
+  "cpu-armada1-d20-adam": {
+   "device": "cpu",
+   "d": 20,
+   "N": 40,
+   "optimizer": "adam",
+   "ms_per_update": 11.82170082628727,
+   "repeats": [
+    11.985974907875061,
+    11.82170082628727,
+    11.812995783984661
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 0,
+   "load": [
+    2.63,
+    7.95,
+    6.79
+   ],
+   "threads": 2
+  },
+  "cpu-armada1-d20-muon": {
+   "device": "cpu",
+   "d": 20,
+   "N": 40,
+   "optimizer": "muon",
+   "ms_per_update": 48.68574692308903,
+   "repeats": [
+    48.68574692308903,
+    48.64618120342493,
+    48.808268170803785
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 2013265920,
+   "load": [
+    2.37,
+    6.61,
+    6.41
+   ],
+   "threads": 2
+  },
+  "cpu-armada1-d64-sgd": {
+   "device": "cpu",
+   "d": 64,
+   "N": 40,
+   "optimizer": "sgd",
+   "ms_per_update": 12.211899608373642,
+   "repeats": [
+    12.195994731038809,
+    12.241377554833889,
+    12.211899608373642
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 0,
+   "load": [
+    2.26,
+    6.31,
+    6.32
+   ],
+   "threads": 2
+  },
+  "cpu-armada1-d64-adam": {
+   "device": "cpu",
+   "d": 64,
+   "N": 40,
+   "optimizer": "adam",
+   "ms_per_update": 12.74995832145214,
+   "repeats": [
+    12.74995832145214,
+    12.750256236642599,
+    12.71268117800355
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 0,
+   "load": [
+    2.19,
+    6.03,
+    6.23
+   ],
+   "threads": 2
+  },
+  "cpu-armada1-d64-muon": {
+   "device": "cpu",
+   "d": 64,
+   "N": 40,
+   "optimizer": "muon",
+   "ms_per_update": 49.518070198595524,
+   "repeats": [
+    49.50301780924201,
+    49.54767715185881,
+    49.518070198595524
+   ],
+   "warmup": 50,
+   "steps": 500,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 2013265920,
+   "load": [
+    2.05,
+    5.08,
+    5.87
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d20-sgd": {
+   "device": "cuda",
+   "d": 20,
+   "N": 40,
+   "optimizer": "sgd",
+   "ms_per_update": 2.0214475840330124,
+   "repeats": [
+    3.14021772518754,
+    1.8464527558535337,
+    2.0214475840330124
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 0,
+   "load": [
+    17.17,
+    16.55,
+    12.71
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d20-adam": {
+   "device": "cuda",
+   "d": 20,
+   "N": 40,
+   "optimizer": "adam",
+   "ms_per_update": 2.54165880382061,
+   "repeats": [
+    2.720805429853499,
+    2.54165880382061,
+    2.08800452016294
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 0,
+   "load": [
+    16.99,
+    16.54,
+    12.77
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d20-muon": {
+   "device": "cuda",
+   "d": 20,
+   "N": 40,
+   "optimizer": "muon",
+   "ms_per_update": 6.000201532617211,
+   "repeats": [
+    5.7612293576821685,
+    6.000201532617211,
+    6.00091343279928
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2178514944,
+   "flops_optimizer_step": 2013265920,
+   "load": [
+    16.8,
+    16.55,
+    12.91
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d64-sgd": {
+   "device": "cuda",
+   "d": 64,
+   "N": 40,
+   "optimizer": "sgd",
+   "ms_per_update": 2.278162904083729,
+   "repeats": [
+    2.669676319696009,
+    2.278162904083729,
+    1.9181962367147207
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 0,
+   "load": [
+    16.92,
+    16.58,
+    12.99
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d64-adam": {
+   "device": "cuda",
+   "d": 64,
+   "N": 40,
+   "optimizer": "adam",
+   "ms_per_update": 2.1937943464145064,
+   "repeats": [
+    2.1937943464145064,
+    2.2522875480353832,
+    2.1754646003246307
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 0,
+   "load": [
+    17.42,
+    16.72,
+    13.09
+   ],
+   "threads": 2
+  },
+  "gpu-armada-d64-muon": {
+   "device": "cuda",
+   "d": 64,
+   "N": 40,
+   "optimizer": "muon",
+   "ms_per_update": 5.932546876370907,
+   "repeats": [
+    6.374657000415027,
+    5.7794574946165085,
+    5.932546876370907
+   ],
+   "warmup": 300,
+   "steps": 2000,
+   "flops_forward_backward": 2296741888,
+   "flops_optimizer_step": 2013265920,
+   "load": [
+    17.1,
+    16.74,
+    13.25
+   ],
+   "threads": 2
+  }
+ },
+ "kappa_sweep": {
+  "k1-muon": {
+   "onset": 256.0,
+   "seconds_cpu-armada1": 12.463551212310792,
+   "seconds_gpu-armada": 1.5360515923500062,
+   "gflop": 1073.095901184
+  },
+  "k1-adam": {
+   "onset": 432.0,
+   "seconds_cpu-armada1": 5.106974756956101,
+   "seconds_gpu-armada": 1.0979966032505035,
+   "gflop": 941.118455808
+  },
+  "k1-sgd": {
+   "onset": 8200.0,
+   "seconds_cpu-armada1": 94.86649701595306,
+   "seconds_gpu-armada": 16.575870189070702,
+   "gflop": 17863.8225408
+  },
+  "k10-muon": {
+   "onset": 208.0,
+   "seconds_cpu-armada1": 10.126635360002517,
+   "seconds_gpu-armada": 1.2480419187843799,
+   "gflop": 871.890419712
+  },
+  "k10-adam": {
+   "onset": 352.0,
+   "seconds_cpu-armada1": 4.161238690853119,
+   "seconds_gpu-armada": 0.8946638989448548,
+   "gflop": 766.837260288
+  },
+  "k10-sgd": {
+   "onset": 2224.0,
+   "seconds_cpu-armada1": 25.729645044326784,
+   "seconds_gpu-armada": 4.49569942688942,
+   "gflop": 4845.017235456
+  },
+  "k100-muon": {
+   "onset": 112.0,
+   "seconds_cpu-armada1": 5.452803655385971,
+   "seconds_gpu-armada": 0.6720225716531276,
+   "gflop": 469.479456768
+  },
+  "k100-adam": {
+   "onset": 160.0,
+   "seconds_cpu-armada1": 1.891472132205963,
+   "seconds_gpu-armada": 0.40666540861129763,
+   "gflop": 348.56239104
+  },
+  "k100-sgd": {
+   "onset": 640.0,
+   "seconds_cpu-armada1": 7.404214401245117,
+   "seconds_gpu-armada": 1.293726453781128,
+   "gflop": 1394.24956416
+  }
+ }
+}

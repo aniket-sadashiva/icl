@@ -1,0 +1,29 @@
+Adam ÷ Muon, time until every included direction has closed the given fraction of its gap
+gap closed          directions included     floor | k=1   k=10  k=100
+       30% floor ≤ 0.5 (strictly learnable)    theory |   1.9   4.0   4.2
+       50% floor ≤ 0.5 (strictly learnable)    theory |   1.7   3.3   3.8
+       80% floor ≤ 0.5 (strictly learnable)    theory |   1.2   2.6   1.8
+       30%                  floor ≤ 0.6    theory |   1.9   4.6   7.1
+       50%                  floor ≤ 0.6    theory |   1.7   3.7   5.9
+       80%                  floor ≤ 0.6    theory |   1.2   1.8   2.1
+       30%     floor ≤ 0.7 (as plotted)    theory |   1.9   4.7   7.4
+       50%     floor ≤ 0.7 (as plotted)    theory |   1.7   4.8   7.2
+       80%     floor ≤ 0.7 (as plotted)    theory |   1.2   0.9   0.8
+       30% floor ≤ 0.5 (strictly learnable) empirical |   1.9   4.2   4.1
+       50% floor ≤ 0.5 (strictly learnable) empirical |   1.7   3.3   3.6
+       80% floor ≤ 0.5 (strictly learnable) empirical |   1.6   2.6   3.0
+       30%                  floor ≤ 0.6 empirical |   1.9   4.5   6.7
+       50%                  floor ≤ 0.6 empirical |   1.7   3.8   6.3
+       80%                  floor ≤ 0.6 empirical |   1.6   2.6   4.8
+       30%     floor ≤ 0.7 (as plotted) empirical |   1.9   5.2   7.4
+       50%     floor ≤ 0.7 (as plotted) empirical |   1.7   5.3   7.3
+       80%     floor ≤ 0.7 (as plotted) empirical |   1.6   3.0   5.3
+
+Adam ÷ Muon half-gap time by direction strength (theory floor), pooled over κ and seeds (median, n):
+  variance  2.0-9   : median 1.00, Muon faster in 8/18 direction-seed pairs, slower in 1
+  variance  1.0-2.0 : median 1.67, Muon faster in 82/87 direction-seed pairs, slower in 0
+  variance  0.6-1.0 : median 2.52, Muon faster in 18/18 direction-seed pairs, slower in 0
+  variance 0.35-0.6 : median 3.43, Muon faster in 21/21 direction-seed pairs, slower in 0
+  variance  0.2-0.35: median 5.50, Muon faster in 15/15 direction-seed pairs, slower in 0
+
+(command: cd /scratch/aniketsadashiva/tmp/poster-20261206/floor && . /scratch/aniketsadashiva/tmp/poster-20261206/env.sh && python -I floor_robustness.py poster_b64_directions.json; script sha256 401b93b23f70b75a5afd536eb1c87d5be8cfe9b96f4345aa1f23023b6d7a2e29)

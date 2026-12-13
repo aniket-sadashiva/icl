@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "study": "hyperparameter grid for Adam, Muon and SGD with fine-resolution, direction-by-direction learning; one-layer softmax model",
+  "base_plan": "studies/softmax-conditioning/plan.json supplies the model, data, evaluation and seed formulas",
+  "conditions": [
+    {"kappa": 100, "rotate": false},
+    {"kappa": 10, "rotate": false},
+    {"kappa": 1, "rotate": false}
+  ],
+  "dropped": "kappa=100 rotated was removed on 2026-11-23 at about 23:00 at the user's request, with its grid partly run; its runs stay in outcomes/ and are not analysed",
+  "steps": 12000,
+  "fine_until": 2000,
+  "fine_every": 10,
+  "tune_seed": 501,
+  "confirm_seeds": [601, 602, 603, 604, 605],
+  "grids": {
+    "adam": {"lr": [0.0001, 0.0003, 0.001, 0.002, 0.003], "beta1": [0.9, 0.95], "beta2": [0.95, 0.99, 0.999]},
+    "muon": {"lr": [0.003, 0.01, 0.03, 0.1, 0.2], "momentum": [0.9, 0.95, 0.98], "aux_lr": [0.0001, 0.001]},
+    "sgd": {"lr": [0.003, 0.01, 0.03, 0.1], "momentum": [0.0, 0.9, 0.95]}
+  },
+  "criteria": {
+    "fast": "the softmax-onset pilot score on the first 2,000 updates: 0.7 x time-average of the Bayes-relative learned fraction + 0.3 x its value at update 2,000; higher is better",
+    "accurate": "lowest final validation MSE/d at update 12,000"
+  },
+  "ties": "fast: lower learning rate, then earlier grid order; accurate: lower learning rate, then earlier grid order",
+  "eligibility": "diverged runs are ineligible; a grid with an infrastructure failure selects nothing until a person clears it"
+}

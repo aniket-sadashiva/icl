@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "study": "hyperparameter grid with batch size, every run seeing the same number of training prompts, then confirmation and Nandan's dimension and context-length sweeps; one-layer softmax model, all on CPUs",
+  "requested": "2026-12-03 by the user: rerun all sweeps, add batch size for all three optimizers, three seeds, on armada2 and armada3 CPUs; equal examples per run (not equal updates); tune on one seed and confirm on three",
+  "base_plan": "studies/softmax-conditioning/plan.json supplies the model (width 256, 8 heads, init 0.05), d = 20, N = 40, the validation, probe and held-out prompts, and the model and validation seed formulas",
+  "root": "/scratch/aniketsadashiva/icl-softmax-conditioning/experiments/single-multi-headed-softmax/artifacts/softmax-batch-grid",
+  "hosts": ["armada2", "armada3"],
+  "conditions": [1, 10, 100],
+  "batch_sizes": [32, 64, 128, 256, 512],
+  "training": {
+    "examples": 1536000,
+    "eval": {"fine_every": 1024, "fine_until": 256000, "every": 12800},
+    "scaling_eval": {"fine_every": 1024, "fine_until": 512000, "every": 12800},
+    "data_stride": 100000,
+    "threads": 2
+  },
+  "training_notes": "examples = 12,000 updates at batch 128; every evaluation point is a whole number of updates for every batch size; the training data seed of seed s is 10,000,000 + s * (data_stride + 1) + update, so seeds never share prompts even at 48,000 updates",
+  "score_examples": 256000,
+  "criterion": "per condition and optimizer, the grid setting (batch size included) with the highest learned fraction averaged over the first 256,000 training prompts (trapezoid over the evaluations every 1,024 prompts); diverged runs are ineligible; ties go to the lower learning rate, then to earlier grid order",
+  "tune_seed": 501,
+  "confirm_seeds": [601, 602, 603],
+  "grids": {
+    "adam": {"lr": [0.0001, 0.0003, 0.001, 0.002, 0.003], "beta1": [0.9, 0.95], "beta2": [0.95, 0.99, 0.999]},
+    "muon": {"lr": [0.003, 0.01, 0.03, 0.1, 0.2], "momentum": [0.9, 0.95, 0.98], "aux_lr": [0.0001, 0.001]},
+    "sgd": {"lr": [0.003, 0.01, 0.03, 0.1], "momentum": [0.0, 0.9, 0.95]}
+  },
+  "scaling": {
+    "kappa": 1,
+    "axes": [[4, 31], [8, 3], [8, 7], [8, 11], [8, 17], [8, 31], [8, 47], [8, 63], [8, 127], [16, 31], [32, 31], [64, 31], [128, 31]],
+    "axes_source": "the axes phase of Nandan's results/softmax-onset/onset-summary.json",
+    "seeds": [10, 11, 12],
+    "heldout_contexts": [0, 5, 10, 20, 40],
+    "settings": "the kappa = 1 selections of this grid (d = 20, N = 40), batch size included"
+  },
+  "partition": {
+    "armada2": ["k1-muon", "k1-adam", "k1-sgd", "scaling", "k10-adam", "k10-sgd", "k100-sgd"],
+    "armada3": ["k10-muon", "k100-muon", "k100-adam"]
+  },
+  "slots": {"armada2": 56, "armada3": 48},
+  "local_root": "/var/tmp/aniketsadashiva-icl/results/softmax-batch-grid",
+  "partition_note": "the shared /scratch folder answered single operations in 1-16 s from both hosts on 2026-12-03, so each host works in its own local_root on a fixed set of (condition, optimizer) blocks and the results are merged into root at the end; the sweeps need all three kappa = 1 selections, so they run on the host that owns the kappa = 1 blocks; armada3 runs 48 rather than 56 because another user's job uses about 13 of its cores; the split balances estimated CPU time (Muon's orthogonalization costs the same at any batch size, so its small-batch runs dominate)"
+}

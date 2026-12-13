@@ -1,0 +1,7 @@
+# Three-seed Figs. 2-3 and the shared-threshold figure in the report's style (2026-12-12)
+- Script: scripts/make_report_scaling_3seeds.py (sha256 0cbfa755f74623a3e6db23fbe6d1370639e340fee1729bcac1c0913fc7a1719c), adapted from tmp/poster-20261206/report/make_report_scaling.py (the one-seed Figs. 2-3): same layout, fonts, colours, tick labels and SGD fit rule, plus range bars over seeds 10-12.
+- Data: results/analysis/sweep_points.json (sha256 45f1daba7afe96677958290110e72428633e9f5a57d48e5d8432c4c6ddf4f2d1), from scripts/analyze.py sweeps.
+- Command: cd /scratch/aniketsadashiva/icl-optimizer-study/final-revision-20261211 && .venv python -I scripts/make_report_scaling_3seeds.py results/analysis/sweep_points.json figures/report-style > figures/report-style/fits.json
+- fits.json: SGD fit amplitudes and measured/fit ratios used in the Fig. 2-3 captions. Exponents in the text: results/analysis/sweep_exponents.txt (scripts/sweep_exponents.py).
+- Used in paper-overleaf-20261212/edited/figures/ (scaling_dim_onset_3seeds.pdf = Fig. 2, scaling_context_onset_3seeds.pdf = Fig. 3, scaling_shared_threshold_and_level.pdf = appendix 7.7).
+- 2026-12-12 (later): scaling_onset_3seeds.pdf = Figs. 2 and 3 combined side by side (one 5.5 x 2.35 in figure, shared legend, panels (a) dimension, (b) context), by scripts/make_scaling_side_by_side.py (sha256 15027d2381713e6564d2998d980adb7fb8ddd0edc0edca16a76d9b19a678d572) from the same sweep_points.json; fits identical to fits.json. Tested in paper-overleaf-20261212/v3-fig/ (the team's v3 with this figure).

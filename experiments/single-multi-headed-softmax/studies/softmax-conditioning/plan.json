@@ -1,0 +1,89 @@
+{
+  "schema": 1,
+  "study": "input conditioning (kappa) on the one-layer, eight-head softmax model of studies/softmax-onset; model, evaluator and Adam/Muon settings unchanged",
+  "d": 20,
+  "N": 40,
+  "conditions": [
+    {
+      "kappa": 100,
+      "rotate": false
+    },
+    {
+      "kappa": 1,
+      "rotate": false
+    },
+    {
+      "kappa": 10,
+      "rotate": false
+    },
+    {
+      "kappa": 100,
+      "rotate": true
+    }
+  ],
+  "rotation": "rotate=true: x = Q diag(sqrt(spectrum)) g with a fixed random orthogonal Q (seed rotation_seed), so the covariance eigen-directions are not the coordinate axes; per-direction errors are then measured along those eigen-directions",
+  "rotation_seed": 8128,
+  "spectrum": "diagonal input covariance, log-spaced eigenvalues from 1 down to 1/kappa, rescaled to trace d, largest first; kappa=1 reproduces softmax_onset.data.prompts exactly",
+  "width": 256,
+  "heads": 8,
+  "initialization_std": 0.05,
+  "batch_size": 128,
+  "steps": 12000,
+  "eval_every": 100,
+  "evaluation_prompts": 2048,
+  "direction_probe_prompts": 512,
+  "sweep_seed": 501,
+  "confirm_seeds": [
+    601,
+    602,
+    603
+  ],
+  "learning_rates": {
+    "sgd": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ],
+    "adam": [
+      0.0001,
+      0.0003,
+      0.001,
+      0.003,
+      0.01
+    ],
+    "muon": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3
+    ]
+  },
+  "sgd_momentum": 0.9,
+  "adam": "torch.optim.Adam, betas (0.9, 0.999), eps 1e-8, no weight decay (softmax_onset.train.optimizer_for)",
+  "muon": "third_party/Muon SingleDeviceMuonWithAuxAdam: Q/K/V/output with momentum 0.95, read-in/read-out with Adam at muon_aux_lr, betas (0.9, 0.95) (softmax_onset.train.optimizer_for)",
+  "muon_aux_lr": 0.001,
+  "boundary_rule": "if a block's best rate is at an end of its grid, one more rate is tried just beyond that end",
+  "selection": "lowest final validation MSE/d at N=40 on the sweep seed; ties to the lower rate; diverged runs are ineligible; a block with an infrastructure failure selects nothing until a person clears it",
+  "heldout": {
+    "seed": 290501,
+    "prompts": 2048,
+    "contexts": [
+      0,
+      5,
+      10,
+      20,
+      40
+    ],
+    "label_controls": [
+      "correct",
+      "zeroed",
+      "shuffled"
+    ]
+  },
+  "concurrency_per_gpu": 6,
+  "max_attempts": 3,
+  "device": "NVIDIA A100 80GB PCIe"
+}
